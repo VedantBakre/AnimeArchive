@@ -241,8 +241,8 @@ body {
 /* Stats dashboard styling */
 .stats-dashboard {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 14px;
 }
 
 .stat-card {
@@ -371,7 +371,7 @@ body {
 
 #search-box {
   width: 100%;
-  padding: 16px 16px 16px 50px;
+  padding: 16px 46px 16px 50px;
   border-radius: var(--border-radius-lg);
   border: 1px solid var(--glass-border);
   background-color: var(--surface-color);
@@ -387,6 +387,46 @@ body {
   border-color: var(--accent-color);
   background-color: var(--card-color);
   box-shadow: 0 0 0 4px var(--accent-light);
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%) scale(0.75);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  background-color: rgba(176, 137, 104, 0.14);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-fast), transform var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.dark-theme .search-clear-btn {
+  background-color: rgba(197, 157, 111, 0.16);
+}
+
+.search-clear-btn.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(-50%) scale(1);
+}
+
+.search-clear-btn:hover {
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.search-clear-btn:active {
+  transform: translateY(-50%) scale(0.94);
 }
 
 .filter-tabs {
@@ -2401,6 +2441,12 @@ input:checked + .slider::before {
 
 
 /* --- Media Queries (Responsive Styling) --- */
+@media (max-width: 1160px) {
+  .stats-dashboard {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
 @media (max-width: 1024px) {
   .app-container {
     padding: 24px 16px 120px 16px;
@@ -2455,6 +2501,7 @@ input:checked + .slider::before {
     gap: 16px;
   }
   .stats-dashboard {
+    grid-template-columns: repeat(2, 1fr);
     gap: 8px;
   }
   .stat-card {

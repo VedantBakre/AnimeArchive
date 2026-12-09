@@ -43,6 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
     settingsPanel: document.getElementById('settings-panel'),
     
     // Stats Dashboard
+    statEntries: document.getElementById('stat-entries'),
     statTotal: document.getElementById('stat-total'),
     statPending: document.getElementById('stat-pending'),
     statMovies: document.getElementById('stat-movies'),
@@ -53,6 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Search & Filters
     searchBox: document.getElementById('search-box'),
+    searchClearBtn: document.getElementById('search-clear-btn'),
     filterTabs: document.querySelectorAll('.filter-tab'),
     sortSelect: document.getElementById('sort-select'),
     animeGrid: document.getElementById('anime-grid'),
@@ -375,6 +377,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     // Set text in UI with animation
+    if (DOM.statEntries) animateValue(DOM.statEntries, 0, total, 1500);
     animateValue(DOM.statTotal, 0, watchedAnimes.length, 1500);
     animateValue(DOM.statPending, 0, pendingAnimes, 1500);
     animateValue(DOM.statMovies, 0, movies, 1500);
@@ -609,12 +612,37 @@ document.addEventListener('DOMContentLoaded', () => {
     renderGrid();
   }
 
+  function updateSearchClearVisibility() {
+    if (!DOM.searchClearBtn || !DOM.searchBox) return;
+    const hasText = DOM.searchBox.value.length > 0;
+    DOM.searchClearBtn.classList.toggle('visible', hasText);
+    DOM.searchClearBtn.setAttribute('aria-hidden', String(!hasText));
+    DOM.searchClearBtn.tabIndex = hasText ? 0 : -1;
+  }
+
+  function clearSearch(refocus = true) {
+    if (!DOM.searchBox) return;
+    clearTimeout(debounceTimeout);
+    DOM.searchBox.value = '';
+    state.searchQuery = '';
+    updateSearchClearVisibility();
+    filterAndSearch();
+    if (refocus) DOM.searchBox.focus();
+  }
+
   DOM.searchBox.addEventListener('input', (e) => {
     state.searchQuery = e.target.value;
+    updateSearchClearVisibility();
     // 100ms Debounce
     clearTimeout(debounceTimeout);
     debounceTimeout = setTimeout(filterAndSearch, 100);
   });
+
+  if (DOM.searchClearBtn) {
+    DOM.searchClearBtn.addEventListener('click', () => clearSearch(true));
+  }
+
+  updateSearchClearVisibility();
 
   DOM.sortSelect.addEventListener('change', (e) => {
     state.sortBy = e.target.value;
@@ -885,6 +913,7 @@ document.addEventListener('DOMContentLoaded', () => {
           closeDetailModal();
           DOM.searchBox.value = genre;
           state.searchQuery = genre;
+          updateSearchClearVisibility();
           filterAndSearch();
           // Scroll to grid
           document.querySelector('.controls-section').scrollIntoView({ behavior: 'smooth' });
@@ -1777,7 +1806,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const activeTag = document.activeElement ? document.activeElement.tagName : '';
     const isInputActive = ['INPUT', 'SELECT', 'TEXTAREA'].includes(activeTag);
 
-    // ESC: close detail popup, shortcuts modal, or exit full immersion mode
+    // ESC: close detail popup, shortcuts modal, exit atmosphere, or clear active search
     if (e.key === 'Escape') {
       if (DOM.shortcutsModal.classList.contains('active')) {
         closeShortcutsModal();
@@ -1785,6 +1814,8 @@ document.addEventListener('DOMContentLoaded', () => {
         closeDetailModal();
       } else if (state.activeAtmosphere !== 'none') {
         exitAtmosphere();
+      } else if (document.activeElement === DOM.searchBox && DOM.searchBox.value.length > 0) {
+        clearSearch(true);
       }
     }
 

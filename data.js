@@ -1463,7 +1463,7 @@ const animeList = [
     "japaneseName": "薬屋のひとりごと (Kusuriya no Hitorigoto)",
     "type": "Series",
     "rating": 8.9,
-    "myRating": "N/A",
+    "myRating": "11/10",
     "feedback": null,
     "seasons": 2,
     "episodes": 24,
@@ -1482,8 +1482,8 @@ const animeList = [
       "assets/posters/the-apothecary-diaries/1.webp",
       "assets/posters/the-apothecary-diaries/2.webp"
     ],
-    "status": "Pending",
-    "fav": false,
+    "status": "Watched",
+    "fav": true,
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
@@ -2026,7 +2026,7 @@ const animeList = [
     "japaneseName": "チェンソーマン (Chainsaw Man)",
     "type": "Series",
     "rating": 8.51,
-    "myRating": "N/A",
+    "myRating": "10/10",
     "feedback": null,
     "seasons": 2,
     "episodes": 12,
@@ -2044,7 +2044,7 @@ const animeList = [
     "posters": [
       "assets/posters/chainsaw-man/1.webp"
     ],
-    "status": "Pending",
+    "status": "Watched",
     "fav": false,
     "moviesCount": 1,
     "ovasCount": null,

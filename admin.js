@@ -266,9 +266,19 @@ document.addEventListener('DOMContentLoaded', () => {
       animeList[entryIndex].status = newStatus;
       animeList[entryIndex].feedback = newFeedback;
 
+      // Auto-favorite when rated 11/10
+      const ratingNum = parseFloat((newRating || '').split('/')[0]);
+      if (!isNaN(ratingNum) && ratingNum >= 11) {
+        animeList[entryIndex].fav = true;
+      }
+
       // Reflect directly in the open modal UI
       document.getElementById('modal-meta-my-rating').textContent = newRating || '-';
       document.getElementById('modal-thoughts-text').textContent = newFeedback ? `"${newFeedback}"` : '"No thoughts recorded yet."';
+      const modalFavHeart = document.getElementById('modal-fav-heart');
+      if (modalFavHeart) {
+        modalFavHeart.classList.toggle('active', Boolean(animeList[entryIndex].fav));
+      }
 
       // Construct file content
       const fileContent = constructDataJs();

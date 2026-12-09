@@ -679,7 +679,7 @@ const animeList = [
     "japaneseName": "ダンダダン (Dandadan)",
     "type": "Series",
     "rating": 8.6,
-    "myRating": "8/10",
+    "myRating": "7/10",
     "feedback": "Wildly Entertaining",
     "seasons": 1,
     "episodes": 12,

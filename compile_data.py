@@ -95,6 +95,20 @@ def norm(val):
         return ''
     return str(val).strip()
 
+def is_max_fav_rating(rating_val):
+    """Return True when a personal rating is 11/10 (auto-favorite threshold)."""
+    s = norm(rating_val).replace('\\', '/')
+    if not s:
+        return False
+    if s in ('11/10', '11'):
+        return True
+    if '/' in s:
+        try:
+            return float(s.split('/', 1)[0].strip()) >= 11.0
+        except ValueError:
+            return False
+    return False
+
 # --- Step 3: Parse Excel and apply sync logic ---
 if not os.path.exists(xlsx_path):
     print(f"[Error] Could not find {xlsx_path}!")
@@ -255,7 +269,7 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
     elif feedback_source == 'excel-wins-over-admin':
         print(f"  [Sync] '{name}' — Excel feedback wins (admin had different)")
 
-    # Track cells that need to be written back to Excel (admin wins → update Excel)
+    # Track cells that need to be written back to Excel (admin wins or auto-fav → update Excel)
     writeback = {}
     if rating_source == 'admin' and norm(final_rating) != norm(my_rating):
         writeback['My Rating'] = final_rating
@@ -263,6 +277,15 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
         writeback['Status'] = final_status
     if feedback_source == 'admin' and norm(final_feedback) != norm(feedback_from_excel):
         writeback['Feedback'] = final_feedback
+
+    # Auto-favorite any 11/10 entry and sync Fav='Yes' back to Excel if needed
+    if is_max_fav_rating(final_rating):
+        if not fav:
+            print(f"  [Auto-Fav] '{name}' — rated {norm(final_rating)}, marking Favorite")
+        fav = True
+        if norm(entry.get('Fav')).lower() != 'yes':
+            writeback['Fav'] = 'Yes'
+
     if writeback:
         excel_writebacks[row_idx] = writeback
 

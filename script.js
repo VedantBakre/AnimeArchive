@@ -949,8 +949,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     DOM.modalMetaEpisodes.textContent = anime.episodes || '-';
     DOM.modalMetaRuntime.textContent = anime.runtime ? `${anime.runtime} mins` : '-';
-    DOM.modalMetaStudio.textContent = anime.studio || '-';
-    DOM.modalMetaDirector.textContent = anime.director || '-';
+    setClickableMeta(DOM.modalMetaStudio, anime.studio, 'Filter by studio');
+    setClickableMeta(DOM.modalMetaDirector, anime.director, 'Filter by director');
 
     // Synopsis
     if (anime.description) {
@@ -1009,15 +1009,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const tag = document.createElement('span');
         tag.className = 'genre-tag genre-chip';
         tag.textContent = genre;
-        tag.addEventListener('click', () => {
-          closeDetailModal();
-          DOM.searchBox.value = genre;
-          state.searchQuery = genre;
-          updateSearchClearVisibility();
-          filterAndSearch();
-          // Scroll to grid
-          document.querySelector('.controls-section').scrollIntoView({ behavior: 'smooth' });
-        });
+        tag.addEventListener('click', () => searchFromDetailModal(genre));
         DOM.modalGenresContainer.appendChild(tag);
       });
     }
@@ -1192,6 +1184,49 @@ document.addEventListener('DOMContentLoaded', () => {
   function nextAnimeEntry() {
     switchAnimeEntry('next');
   }
+
+  function searchFromDetailModal(query) {
+    const q = (query || '').trim();
+    if (!q || q === '-') return;
+    closeDetailModal();
+    DOM.searchBox.value = q;
+    state.searchQuery = q;
+    updateSearchClearVisibility();
+    filterAndSearch();
+    document.querySelector('.controls-section').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function setClickableMeta(el, value, label) {
+    if (!el) return;
+    const text = (value || '').trim();
+    el.textContent = text || '-';
+    if (text) {
+      el.classList.add('meta-clickable');
+      el.dataset.searchValue = text;
+      el.title = `${label}: ${text}`;
+      el.setAttribute('role', 'button');
+      el.tabIndex = 0;
+    } else {
+      el.classList.remove('meta-clickable');
+      delete el.dataset.searchValue;
+      el.removeAttribute('title');
+      el.removeAttribute('role');
+      el.removeAttribute('tabindex');
+    }
+  }
+
+  [DOM.modalMetaStudio, DOM.modalMetaDirector].forEach(el => {
+    if (!el) return;
+    el.addEventListener('click', () => {
+      if (el.dataset.searchValue) searchFromDetailModal(el.dataset.searchValue);
+    });
+    el.addEventListener('keydown', (e) => {
+      if ((e.key === 'Enter' || e.key === ' ') && el.dataset.searchValue) {
+        e.preventDefault();
+        searchFromDetailModal(el.dataset.searchValue);
+      }
+    });
+  });
 
   // Bind detail popup events
   DOM.modalCloseBtn.addEventListener('click', closeDetailModal);

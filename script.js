@@ -2089,6 +2089,302 @@ document.addEventListener('DOMContentLoaded', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
+  // --- 16. Interactive Cursive Particle Title (Scan Intro + Pointer Repel) ---
+  function initParticleTitle() {
+    const canvas = document.getElementById('particle-title-canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const CONFIG = {
+      text: 'Anime Archive',
+      density: 3,
+      particleSize: 2.6,
+      scatter: 120,
+      gatherDuration: 1800,
+      stagger: 360,
+      repelRadius: 90,
+      pointerRepel: 24,
+      burstStrength: 0.8,
+    };
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let particles = [];
+    let width = 0;
+    let height = 0;
+    let dpr = 1;
+    let minX = 0;
+    let maxX = 1;
+    let introStart = performance.now();
+    let rafId = null;
+    let isVisible = true;
+    const pointer = { x: -9999, y: -9999, active: false };
+    let colors = { base: '#2C2724', accent: '#B08968' };
+
+    function hexToRgb(hex) {
+      const clean = hex.trim().replace('#', '');
+      if (clean.length === 3) {
+        return [
+          parseInt(clean[0] + clean[0], 16),
+          parseInt(clean[1] + clean[1], 16),
+          parseInt(clean[2] + clean[2], 16),
+        ];
+      }
+      if (clean.length === 6) {
+        return [
+          parseInt(clean.slice(0, 2), 16),
+          parseInt(clean.slice(2, 4), 16),
+          parseInt(clean.slice(4, 6), 16),
+        ];
+      }
+      return null;
+    }
+
+    function parseCssColor(val, fallback) {
+      if (!val) return fallback;
+      const v = val.trim();
+      if (v.startsWith('#')) return hexToRgb(v) || fallback;
+      const m = v.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/i);
+      if (m) return [+m[1], +m[2], +m[3]];
+      return fallback;
+    }
+
+    function refreshThemeColors() {
+      const bodyStyles = getComputedStyle(document.body);
+      const rootStyles = getComputedStyle(document.documentElement);
+      colors.base = parseCssColor(bodyStyles.getPropertyValue('--text-primary'), [44, 39, 36]);
+      colors.accent = parseCssColor(
+        rootStyles.getPropertyValue('--accent-color') || bodyStyles.getPropertyValue('--accent-color'),
+        [176, 137, 104]
+      );
+    }
+
+    function mixRgb(a, b, t) {
+      const clamped = Math.max(0, Math.min(1, t));
+      const r = Math.round(a[0] + (b[0] - a[0]) * clamped);
+      const g = Math.round(a[1] + (b[1] - a[1]) * clamped);
+      const bl = Math.round(a[2] + (b[2] - a[2]) * clamped);
+      return `rgb(${r},${g},${bl})`;
+    }
+
+    function buildParticles(resetIntro = true) {
+      const rect = canvas.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      width = Math.round(rect.width);
+      height = Math.round(rect.height);
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const fontSize = Math.min(104, Math.max(50, Math.round(width * 0.115)));
+      const offscreen = document.createElement('canvas');
+      offscreen.width = width;
+      offscreen.height = height;
+      const octx = offscreen.getContext('2d');
+      octx.clearRect(0, 0, width, height);
+      octx.font = `700 ${fontSize}px "Caveat", cursive`;
+      octx.textAlign = 'center';
+      octx.textBaseline = 'middle';
+      octx.fillStyle = '#000';
+      octx.fillText(CONFIG.text, width / 2, height / 2 + 2);
+
+      if (reducedMotion) {
+        particles = [];
+        drawStatic();
+        return;
+      }
+
+      const imgData = octx.getImageData(0, 0, width, height).data;
+      const nextParticles = [];
+      minX = width;
+      maxX = 0;
+
+      for (let y = 0; y < height; y += CONFIG.density) {
+        for (let x = 0; x < width; x += CONFIG.density) {
+          const alpha = imgData[(y * width + x) * 4 + 3];
+          if (alpha > 95) {
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            const angle = Math.random() * Math.PI * 2;
+            const dist = (0.35 + Math.random() * 0.65) * CONFIG.scatter;
+            nextParticles.push({
+              tx: x,
+              ty: y,
+              sx: x + Math.cos(angle) * dist * 0.45,
+              sy: y + Math.sin(angle) * dist,
+              x,
+              y,
+              vx: 0,
+              vy: 0,
+              heat: 0,
+              delay: 0,
+            });
+          }
+        }
+      }
+
+      const spanX = Math.max(1, maxX - minX);
+      nextParticles.forEach(p => {
+        p.delay = ((p.tx - minX) / spanX) * CONFIG.stagger;
+      });
+
+      particles = nextParticles;
+      if (resetIntro) {
+        introStart = performance.now();
+      }
+    }
+
+    function drawStatic() {
+      ctx.clearRect(0, 0, width, height);
+      const fontSize = Math.min(104, Math.max(50, Math.round(width * 0.115)));
+      ctx.font = `700 ${fontSize}px "Caveat", cursive`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = `rgb(${colors.base[0]},${colors.base[1]},${colors.base[2]})`;
+      ctx.fillText(CONFIG.text, width / 2, height / 2 + 2);
+    }
+
+    function tick(now) {
+      if (!isVisible || document.hidden || reducedMotion) {
+        rafId = null;
+        return;
+      }
+
+      ctx.clearRect(0, 0, width, height);
+      const elapsed = now - introStart;
+      const totalIntro = CONFIG.gatherDuration + CONFIG.stagger;
+      const inIntro = elapsed < totalIntro;
+      const scanProgress = Math.min(1, Math.max(0, elapsed / (CONFIG.gatherDuration * 0.85)));
+      const scanX = minX + (maxX - minX) * scanProgress;
+
+      // Subtle sweeping scan line during intro
+      if (inIntro && scanProgress > 0.01 && scanProgress < 0.99) {
+        const grad = ctx.createLinearGradient(scanX - 18, 0, scanX + 4, 0);
+        grad.addColorStop(0, `rgba(${colors.accent[0]},${colors.accent[1]},${colors.accent[2]},0)`);
+        grad.addColorStop(1, `rgba(${colors.accent[0]},${colors.accent[1]},${colors.accent[2]},0.45)`);
+        ctx.fillStyle = grad;
+        ctx.fillRect(scanX - 18, height * 0.14, 22, height * 0.72);
+      }
+
+      const size = CONFIG.particleSize;
+      const half = size / 2;
+      const rSq = CONFIG.repelRadius * CONFIG.repelRadius;
+
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        let alpha = 1;
+
+        if (inIntro) {
+          const localT = Math.min(1, Math.max(0, (elapsed - p.delay) / (CONFIG.gatherDuration * 0.62)));
+          if (localT <= 0) continue;
+          const easeOut = 1 - Math.pow(1 - localT, 3);
+          p.x = p.sx + (p.tx - p.sx) * easeOut;
+          p.y = p.sy + (p.ty - p.sy) * easeOut;
+          alpha = Math.min(1, localT * 1.4);
+          p.heat = Math.max(p.heat * 0.92, localT < 0.88 ? (1 - localT) * 1.15 : 0);
+        } else {
+          if (pointer.active) {
+            const dx = p.x - pointer.x;
+            const dy = p.y - pointer.y;
+            const d2 = dx * dx + dy * dy;
+            if (d2 < rSq && d2 > 0.01) {
+              const dist = Math.sqrt(d2);
+              const force = (1 - dist / CONFIG.repelRadius) * (CONFIG.pointerRepel * 0.22);
+              p.vx += (dx / dist) * force;
+              p.vy += (dy / dist) * force;
+              p.heat = Math.min(1, p.heat + 0.35);
+            }
+          }
+
+          // Spring back toward target position
+          p.vx += (p.tx - p.x) * 0.09;
+          p.vy += (p.ty - p.y) * 0.09;
+          p.vx *= 0.82;
+          p.vy *= 0.82;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.heat *= 0.92;
+        }
+
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = p.heat > 0.04 ? mixRgb(colors.base, colors.accent, p.heat) : `rgb(${colors.base[0]},${colors.base[1]},${colors.base[2]})`;
+        ctx.fillRect(p.x - half, p.y - half, size, size);
+      }
+
+      ctx.globalAlpha = 1;
+      rafId = requestAnimationFrame(tick);
+    }
+
+    function startLoop() {
+      if (!rafId && isVisible && !document.hidden && !reducedMotion) {
+        rafId = requestAnimationFrame(tick);
+      }
+    }
+
+    function updatePointer(clientX, clientY) {
+      const rect = canvas.getBoundingClientRect();
+      pointer.x = clientX - rect.left;
+      pointer.y = clientY - rect.top;
+      pointer.active = true;
+    }
+
+    canvas.addEventListener('pointermove', (e) => updatePointer(e.clientX, e.clientY));
+    canvas.addEventListener('pointerleave', () => { pointer.active = false; });
+    canvas.addEventListener('click', (e) => {
+      if (reducedMotion) return;
+      const rect = canvas.getBoundingClientRect();
+      const cx = e.clientX - rect.left;
+      const cy = e.clientY - rect.top;
+      particles.forEach(p => {
+        const dx = p.x - cx;
+        const dy = p.y - cy;
+        const dist = Math.max(12, Math.hypot(dx, dy));
+        const power = (CONFIG.burstStrength * 420) / dist;
+        p.vx += (dx / dist) * power + (Math.random() - 0.5) * 3;
+        p.vy += (dy / dist) * power + (Math.random() - 0.5) * 3;
+        p.heat = 1;
+      });
+    });
+
+    // Observe theme & atmosphere color changes
+    const colorObserver = new MutationObserver(() => {
+      refreshThemeColors();
+      if (reducedMotion) drawStatic();
+    });
+    colorObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    colorObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+
+    // Pause animation when scrolled out of view
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        isVisible = entries[0].isIntersecting;
+        if (isVisible) startLoop();
+      }, { threshold: 0.05 });
+      io.observe(canvas);
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) startLoop();
+    });
+
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => buildParticles(false), 150);
+    });
+
+    refreshThemeColors();
+    const readyFonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    readyFonts.then(() => {
+      buildParticles(true);
+      startLoop();
+    });
+  }
+
+  initParticleTitle();
+
   // Surprise Me Button
   DOM.surpriseMeBtn.addEventListener('click', () => {
     if (filteredAnimeList.length === 0) return;

@@ -164,16 +164,17 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 48px;
+  margin-bottom: 32px;
   border-bottom: 1px solid var(--glass-border);
-  padding-bottom: 24px;
+  padding-bottom: 18px;
 }
 
 .logo {
+  display: block;
   font-family: var(--font-ui);
   font-weight: 700;
-  font-size: 2rem;
-  letter-spacing: -0.5px;
+  font-size: 1.25rem;
+  letter-spacing: -0.3px;
   color: var(--text-primary);
 }
 
@@ -215,11 +216,53 @@ body {
 }
 
 /* --- Hero & Stats Section --- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .hero-section {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 28px;
   margin-bottom: 48px;
+}
+
+.hero-particle-title {
+  width: 100%;
+  height: 122px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  margin-bottom: -12px;
+}
+
+#particle-title-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: pan-y;
+}
+
+@media (max-width: 768px) {
+  .hero-particle-title {
+    height: 88px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-particle-title {
+    height: 74px;
+  }
 }
 
 .hero-quote {

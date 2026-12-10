@@ -131,7 +131,7 @@ const animeList = [
     "runtime": 112,
     "studio": "CoMix Wave Films",
     "director": "Makoto Shinkai",
-    "description": "Two teenagers share a profound, magical connection upon discovering they are swapping bodies.",
+    "description": "Mitsuha Miyamizu, a high school girl, yearns to live the life of a boy in the bustling city of Tokyo—a dream that stands in stark contrast to her present life in the countryside. Meanwhile in the city, Taki Tachibana lives a busy life as a high school student while juggling his part-time job and hopes for a future in architecture. One day, Mitsuha awakens in a room that is not her own and suddenly finds herself living the dream life in Tokyo—but in Taki's body! Elsewhere, Taki finds himself living Mitsuha's life in the humble countryside. In pursuit of an answer to this strange phenomenon, they begin to search for one another. Kimi no Na wa. revolves around Mitsuha and Taki's actions, which begin to have a dramatic impact on each other's lives, weaving them into a fabric held together by fate and circumstance.",
     "genres": [
       "Drama",
       "Romance",
@@ -164,7 +164,7 @@ const animeList = [
     "runtime": 122,
     "studio": "CoMix Wave Films",
     "director": "Makoto Shinkai",
-    "description": "A young girl teams up with a mysterious young man to close magical doors causing disasters across Japan.",
+    "description": "The story follows Suzume, a 17-year-old girl from a quiet Kyushu town who meets a young man looking for a door. They find a door within ruins in the mountain, and Suzume opens it. Soon, more doors begin to open around Japan, bringing disasters from the other side. The film depicts Suzume's liberation and growth, as she closes the doors that are causing disaster.",
     "genres": [
       "Action",
       "Adventure",
@@ -196,7 +196,7 @@ const animeList = [
     "runtime": 108,
     "studio": "Studio VOLN",
     "director": "Shin'ichirou Ushijima",
-    "description": "An aloof boy discovers his popular classmate is secretly suffering from a fatal pancreatic illness.",
+    "description": "Spring time in April and the last of the cherry blossoms are still in bloom. The usually aloof bookworm with no interest in others comes across a book in a hospital waiting room. Handwritten on the cover are the words: \"Living with Dying.\" He soon discovers that it is a diary kept by his very popular and genuinely cheerful classmate, Sakura Yamauchi, who reveals to him that she is secretly suffering from a pancreatic illness and only has a limited time left. It is at this moment that she gains just one more person to share her secret. Trying to maintain a normal life as much as possible, Sakura is determined to live her life to the fullest until the very last day. As her free spirit and unpredictable actions throw him for a loop, his heart begins to gradually change.",
     "genres": [
       "Drama",
       "Romance"
@@ -227,7 +227,7 @@ const animeList = [
     "runtime": 112,
     "studio": "CoMix Wave Films",
     "director": "Makoto Shinkai",
-    "description": "A runaway high school boy in Tokyo meets a girl who has the power to manipulate the weather.",
+    "description": "High school student Hodaka leaves his home on an isolated island and moves to Tokyo, but he immediately becomes broke. He lives his days in isolation, but finally finds a job as a writer for a shady occult magazine. After he starts his job, the weather has been rainy day after day. In a corner of the crowded and busy city, Hodaka meets a young woman named Hina. Due to certain circumstances, Hina and her younger brother live together, but have a cheerful and sturdy life. Hina also has a certain power: the power to stop the rain and clear the sky.",
     "genres": [
       "Drama",
       "Romance",
@@ -259,7 +259,7 @@ const animeList = [
     "runtime": 46,
     "studio": "CoMix Wave Films",
     "director": "Makoto Shinkai",
-    "description": "A student aspiring to be a shoemaker and a mysterious older woman find solace in each other on rainy mornings.",
+    "description": "Some people revel and play in the rain; others dread it and hide at the first drop. For high school student Takao, a summer shower is a source of artistic inspiration… but when he skips school in order to sketch in a rainy garden, Takao finds an even greater muse in Yukino, an older woman who seems adrift in the world. Despite the difference in their ages and lives, they strike up a comfortable relationship that slowly evolves as they randomly meet in the same garden whenever it rains. But with the rainy season coming to a close, Takao wonders if there's enough time left to put his feelings into actions and words.",
     "genres": [
       "Drama",
       "Romance"
@@ -289,7 +289,7 @@ const animeList = [
     "runtime": 24,
     "studio": "CloverWorks",
     "director": "Masashi Ishihama",
-    "description": "Two seemingly very different high schoolers discover each other's hidden sides and form a close bond.",
+    "description": "A secret life is the one thing they have in common. At school, Hori is a prim and perfect social butterfly, but the truth is she's a brash homebody. Meanwhile, under a gloomy facade, Miyamura hides a gentle heart, along with piercings and tattoos. In a chance meeting, they both reveal a side they've never shown. Could this blossom into something new?",
     "genres": [
       "Comedy",
       "Romance",
@@ -321,7 +321,7 @@ const animeList = [
     "runtime": 24,
     "studio": "ufotable",
     "director": "Haruo Sotozaki",
-    "description": "A kind-hearted boy becomes a demon slayer to avenge his family and cure his demon-turned sister.",
+    "description": "It is the Taisho Period in Japan. Tanjiro, a kindhearted boy who sells charcoal for a living, finds his family slaughtered by a demon. To make matters worse, his younger sister Nezuko, the sole survivor, has been transformed into a demon herself. Though devastated by this grim reality, Tanjiro resolves to become a “demon slayer” so that he can turn his sister back into a human, and kill the demon that massacred his family.",
     "genres": [
       "Action",
       "Fantasy"
@@ -414,7 +414,7 @@ const animeList = [
     "runtime": 22,
     "studio": "A-1 Pictures",
     "director": "Kyouhei Ishiguro",
-    "description": "A piano prodigy who lost his ability to hear the piano meets a free-spirited violinist who brings color back to his life.",
+    "description": "Kousei Arima is a child prodigy known as the \"Human Metronome\" for playing the piano with precision and perfection. Guided by a strict mother and rigorous training, Kousei dominates every competition he enters, earning the admiration of his musical peers and praise from audiences. When his mother suddenly passes away, the subsequent trauma makes him unable to hear the sound of a piano, and he never takes the stage thereafter. Nowadays, Kousei lives a quiet and unassuming life as a junior high school student alongside his friends Tsubaki Sawabe and Ryouta Watari. While struggling to get over his mother's death, he continues to cling to music. His monochrome life turns upside down the day he encounters the eccentric violinist Kaori Miyazono, who thrusts him back into the spotlight as her accompanist. Through a little lie, these two young musicians grow closer together as Kaori tries to fill Kousei's world with color.",
     "genres": [
       "Drama",
       "Romance",
@@ -447,7 +447,7 @@ const animeList = [
     "runtime": 83,
     "studio": "CLAP",
     "director": "Tomohisa Taguchi",
-    "description": "Two teenagers investigate a mysterious tunnel that can grant wishes, but at a heavy cost of time.",
+    "description": "Urashima Tunnel - Once you enter that tunnel, you can get whatever you want, but at a price. Kaoru Tohno, who seems to have an elusive personality and traumatic past, and Anzu Hanashiro, who is struggling to reconcile her ideal image and true-to-heart attitude, team up to investigate the Urashima Tunnel and get what they want. This is an unforgettable summer story of nostalgia and sprinting in a remote countryside.",
     "genres": [
       "Drama",
       "Romance",
@@ -479,7 +479,7 @@ const animeList = [
     "runtime": 96,
     "studio": "Science SARU",
     "director": "Masaaki Yuasa",
-    "description": "A surfer and a firefighter fall in love, but tragedy strikes, leading to supernatural encounters.",
+    "description": "Upon entering university, Hinako moves to a coastal town. She loves surfing, and when she's on the waves she's fearless, but still feels uncertain about her future. When a fire wreaks havoc in the town, Hinako encounters young firefighter Minato. As they surf and spend more time together, Hinako feels drawn to someone like Minato who devotes himself to helping other people. Hinako also holds a special place in Minato's heart.",
     "genres": [
       "Drama",
       "Romance",
@@ -510,7 +510,7 @@ const animeList = [
     "runtime": 63,
     "studio": "CoMix Wave Films",
     "director": "Makoto Shinkai",
-    "description": "A poignant tale of two childhood friends drifting apart over time and distance.",
+    "description": "Tohno Takaki and Shinohara Akari, two very close friends and classmates, are torn apart when Akari's family is transferred to another region of Japan due to her family's job. Despite separation, they continue to keep in touch through mail. When Takaki finds out that his family is also moving, he decides to meet with Akari one last time. As years pass by, they continue down their own paths, their distance slowly growing wider and their contact with one another fades. Yet, they keep remembering one another and the times they have shared together, wondering if they will have the chance to meet once again.",
     "genres": [
       "Drama",
       "Romance"
@@ -540,7 +540,7 @@ const animeList = [
     "runtime": 24,
     "studio": "CloverWorks",
     "director": "Souichi Masui",
-    "description": "A high schooler helps girls suffering from \"Puberty Syndrome,\" starting with a forgotten teen actress.",
+    "description": "There's a rumor about a mysterious phenomenon called \"puberty syndrome.\" For example, Sakuta Azusagawa is a high school student who suddenly sees a bunny girl appear in front of him. The girl is actually a girl named Mai Sakurajima, who is Sakuta's upperclassman who is also a famous actress who has gone on hiatus from the entertainment industry. For some reason, the people around Mai cannot see her bunny-girl figure. Sakuta sets out to solve this mystery, and as he spends time with Mai, he learns her secret feelings. Other heroines who have \"puberty syndrome\" start to appear in front of Sakuta.",
     "genres": [
       "Drama",
       "Romance",
@@ -624,7 +624,7 @@ const animeList = [
     "runtime": 24,
     "studio": "CloverWorks",
     "director": "Keisuke Shinohara",
-    "description": "A doll-artisan enthusiast helps his popular classmate create cosplay outfits, blossoming into a sweet romance.",
+    "description": "High schooler Wakana Gojou cares about one thing: making Hina dolls. With nobody to share his obsession, he has trouble finding friends—or even holding conversation. But after the school’s most popular girl, Marin Kitagawa, reveals a secret of her own, he discovers a new purpose for his sewing skills. Together, they’ll make her cosplay dreams come true!",
     "genres": [
       "Comedy",
       "Romance",
@@ -656,7 +656,7 @@ const animeList = [
     "runtime": 45,
     "studio": "Brain's Base",
     "director": "Takahiro Omori",
-    "description": "A young girl befriends a forest spirit who will disappear forever if touched by a human.",
+    "description": "The story of Hotarubi no Mori e centers around Hotaru, a little girl who gets lost in an enchanted forest where apparitions reside. A young boy, Gin, appears before Hotaru, but she cannot touch him for fear of making him disappear.",
     "genres": [
       "Drama",
       "Romance",
@@ -687,7 +687,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Science SARU",
     "director": "Fuga Yamashiro",
-    "description": "Two eccentric high schoolers get entangled in insane battles involving ghosts and aliens.",
+    "description": "This is a story about Momo, a high school girl who comes from a family of spirit mediums, and her classmate Okarun, an occult fanatic. After Momo rescues Okarun from being bullied, they begin talking. However, an argument ensues between them since Momo believes in ghosts but denies aliens exist, and Okarun believes in aliens but denies ghosts exist. To prove to each other what they believe in is real, Momo goes to an abandoned hospital where a UFO has been spotted and Okarun goes to a tunnel rumored to be haunted. To their surprise, they each encounter overwhelming paranormal activities that transcend comprehension. Amid these predicaments, Momo awakens her hidden power and Okarun gains the power of a curse to overcome these new dangers! Their fateful love begins as well!? The story of the occult battle and adolescence starts! Notes: - Worldwide premiere of Episode 1 before the Japanese television premiere occurred at Anime Expo July 6, 2024. - Episodes 1-3 titled as DAN DA DAN: FIRST ENCOUNTER was pre-screened in advance in theaters on August 31, 2024 in Asia, September 7, 2024 in Europe and September 13, 2024 in North America. The regular TV broadcast began October 4, 2024.",
     "genres": [
       "Action",
       "Comedy",
@@ -720,7 +720,7 @@ const animeList = [
     "runtime": 142,
     "studio": "Studio Colorido / Studio Chromato",
     "director": "Shingo Yamashita",
-    "description": "A beautifully animated reimagining of the classic Japanese folktale of the Bamboo Cutter.",
+    "description": "A tale of otherworldly beauty and celestial secrets unfolds in this new take on Japan’s oldest folktale. Inspired by The Tale of the Bamboo Cutter, the film reimagines Japan’s oldest folktale with a modern touch by integrating music, fantasy, and contemporary animation. Set in the virtual realm of Tsukuyomi, the story unfolds as a live performance marrying original music with Yamashita’s signature style of polished visuals, emotive pacing, and dynamic 3D camerawork to boldly transform this classic tale for a new generation.",
     "genres": [
       "Fantasy",
       "Drama",
@@ -752,7 +752,7 @@ const animeList = [
     "runtime": 102,
     "studio": "Bakken Record",
     "director": "Jun Matsumoto",
-    "description": "A sci-fi romance exploring parallel universes and the choices that define true love.",
+    "description": "While struggling to make friends after his parents’ divorce, Koyomi Takasaki meets Kazune Takigawa, but apparently, they already have. Kazune reveals that she’s from World Line 85, an alternate universe in which she and Koyomi are lovers. But in a reality where moving between dimensions is natural, could Koyomi be the one from another world?",
     "genres": [
       "Romance",
       "Sci-Fi"
@@ -782,7 +782,7 @@ const animeList = [
     "runtime": 102,
     "studio": "TMS Entertainment",
     "director": "Ken'ichi Kasai",
-    "description": "The companion piece to \"To Every You\", showing the alternate universe path of love and sacrifice.",
+    "description": "Koyomi Hidaka and Shiori Sato meet at his father’s research center and begin to fall in love, but so do their parents, who eventually marry. To avoid becoming stepsiblings, they decide to run away to a parallel universe. Traveling between dimensions is common in their world, but not without repercussions. Does a universe exist for the young couple, and what will it cost them to find it?",
     "genres": [
       "Romance",
       "Sci-Fi"
@@ -812,7 +812,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Trigger",
     "director": "Hiroyuki Imaishi",
-    "description": "A street kid survives in a technology-obsessed city of the future by becoming a mercenary outlaw.",
+    "description": "Cyberpunk: Edgerunners tells a standalone, 10-episode story about a street kid trying to survive in a technology and body modification-obsessed city of the future. Having everything to lose, he chooses to stay alive by becoming an edgerunner—a mercenary outlaw also known as a cyberpunk. Note: The first episode received a pre-screening at Anime Expo on July 2, 2022. The first 3 dubbed episodes were streamed on Twitch as part of a co-stream promotion on September 12, a day before the show’s premiere.",
     "genres": [
       "Action",
       "Sci-Fi",
@@ -845,7 +845,7 @@ const animeList = [
     "runtime": 40,
     "studio": "Fortiche Production",
     "director": "Pascal Charrue",
-    "description": "Set in the League of Legends universe, two sisters fight on rival sides of a war between two cities.",
+    "description": "Amidst the escalating conflict between the utopian, technologically advanced city of Piltover and its oppressed, destitute underbelly of Zaun, two sisters—Vi and Powder (later known as Jinx)—find themselves on opposite sides of a war over magical technologies and clashing convictions. As the invention of Hextech threatens to tip the delicate balance of power, their fractured bond collides with political intrigue, crime syndicates, and the unstoppable forces reshaping both cities.",
     "genres": [
       "Action",
       "Animation",
@@ -879,7 +879,7 @@ const animeList = [
     "runtime": 130,
     "studio": "Kyoto Animation",
     "director": "Naoko Yamada",
-    "description": "A former bully seeks redemption by trying to befriend the deaf girl he tormented in elementary school.",
+    "description": "After transferring into a new school, a deaf girl, Shouko Nishimiya, is bullied by the popular Shouya Ishida. As Shouya continues to bully Shouko, the class turns its back on him. Shouko transfers and Shouya grows up as an outcast. Alone and depressed, the regretful Shouya finds Shouko to make amends.",
     "genres": [
       "Drama",
       "Award Winning"
@@ -910,7 +910,7 @@ const animeList = [
     "runtime": 88,
     "studio": "Studio Ghibli",
     "director": "Isao Takahata",
-    "description": "A heartbreaking story of two siblings struggling to survive in Japan during the final months of WWII.",
+    "description": "In the aftermath of a World War II bombing, two orphaned children struggle to survive in the Japanese countryside. To Seita and his four-year-old sister, the helplessness and indifference of their countrymen is even more painful than the enemy raids. Through desperation, hunger and grief, these children's lives are as heartbreakingly fragile as their spirit and love is inspiring.",
     "genres": [
       "Drama"
     ],
@@ -939,7 +939,7 @@ const animeList = [
     "runtime": 119,
     "studio": "A-1 Pictures",
     "director": "Tatsuyuki Nagai",
-    "description": "A girl who lost her voice magically after traumatizing her family learns to express herself through music.",
+    "description": "Jun is a girl whose words have been sealed away. She was once a very happy girl, but because of a certain thing she said when she was very young, her family was torn apart. One day, the egg fairy appeared in front of her and sealed away her ability to talk in order to stop her from hurting anybody else. Since this traumatic experience, Jun lives in the shadows away from the limelight. But, one day, she is nominated to become an executive member of the \"community outreach council.\" On top of that, Jun is also appointed to play the main lead in their musical...",
     "genres": [
       "Drama",
       "Romance"
@@ -970,7 +970,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Wit Studio / MAPPA",
     "director": "Tetsuro Araki / Yuichiro Hayashi",
-    "description": "Humanity fights for survival against terrifying giant humanoids known as Titans.",
+    "description": "Several hundred years ago, humans were nearly exterminated by titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for the pleasure rather than as a food source. A small percentage of humanity survived by walling themselves in a city protected by extremely high walls, even taller than the biggest of titans. Flash forward to the present and the city has not seen a titan in over 100 years. Teenage boy Eren and his foster sister Mikasa witness something horrific as the city walls are destroyed by a colossal titan that appears out of thin air. As the smaller titans flood the city, the two kids watch in horror as their mother is eaten alive. Eren vows that he will murder every single titan and take revenge for all of mankind.",
     "genres": [
       "Action",
       "Drama",
@@ -1059,7 +1059,7 @@ const animeList = [
     "runtime": 23,
     "studio": "P.A. Works",
     "director": "Toshiya Shinohara",
-    "description": "Childhood friends from a sea village must attend school on the surface, causing friction and romance.",
+    "description": "Since long ago, human civilization had lived on the ocean floor. However, there were many humans who wanted to live above the surface and they moved to land creating a fundamental separation between the two. After their school closes down, four 14-year-old middle school students from the sea village, Shioshishio, have to attend Mihama Middle School on the surface. What follows is their struggles to adjust to a new environment and the relationships between the sea and land people, while dealing with their own newfound feelings that have just started appearing with the end of their childhood.",
     "genres": [
       "Drama",
       "Romance",
@@ -1090,7 +1090,7 @@ const animeList = [
     "runtime": 25,
     "studio": "Kyoto Animation",
     "director": "Yasuhiro Takemoto",
-    "description": "An energy-conserving high schooler joins the classic literature club and solves everyday mysteries.",
+    "description": "High school freshman Houtarou Oreki has but one goal: to lead a gray life while conserving as much energy as he can. Unfortunately, his peaceful days come to an end when his older sister, Tomoe, forces him to save the memberless Classics Club from disbandment. Luckily, Oreki's predicament seems to be over when he heads to the clubroom and discovers that his fellow first-year, Eru Chitanda, has already become a member. However, despite his obligation being fulfilled, Oreki finds himself entangled by Chitanda's curious and bubbly personality, soon joining the club of his own volition. Soon enough, the club's membership grows to four, as Oreki's friends Satoshi Fukube and Mayaka Ibara join. Driven by Chitanda's insatiable curiosity, the members of the Classics Club solve the trivial yet intriguing mysteries that permeate their daily lives.",
     "genres": [
       "Mystery",
       "Slice of Life"
@@ -1121,7 +1121,7 @@ const animeList = [
     "runtime": 24,
     "studio": "A-1 Pictures / Trigger / CloverWorks",
     "director": "Atsushi Nishigori",
-    "description": "In a post-apocalyptic future, children pilot giant mechs to defend humanity against monstrous threats.",
+    "description": "The distant future: Humanity established the mobile fort city, Plantation, upon the ruined wasteland. Within the city were pilot quarters, Mistilteinn, otherwise known as the “Birdcage.” That is where the children live... Their only mission in life was the fight. Their enemies are the mysterious giant organisms known as Kyoryu. The children operate robots known as FRANXX in order to face these still unseen enemies. Among them was a boy who was once called a child prodigy: Code number 016, Hiro. One day, a mysterious girl called Zero Two appears in front of Hiro. “I’ve found you, my Darling.”",
     "genres": [
       "Action",
       "Drama",
@@ -1153,7 +1153,7 @@ const animeList = [
     "runtime": 25,
     "studio": "White Fox",
     "director": "Masaharu Watanabe",
-    "description": "A young man is transported to a fantasy world with the ability to rewind time upon his death.",
+    "description": "In the story, Subaru Natsuki is an ordinary high school student who is lost in an alternate world, where he is rescued by a beautiful, silver-haired girl. He stays near her to return the favor, but the destiny she is burdened with is more than Subaru can imagine. Enemies attack one by one, and both of them are killed. He then finds out he has the power to rewind death, back to the time he first came to this world. But only he remembers what has happened since. Notes: - The first episode aired with a runtime of ~50 minutes as opposed to the standard 25 minute long episode. - In the Winter 2020 season, Re:ZERO was rebroadcast and re-edited to fit into an hour time-slot. This edit included the first OVA and added slight modifications to certain scenes throughout. It also added an additional scene at the end of the final episode.",
     "genres": [
       "Drama",
       "Fantasy",
@@ -1225,7 +1225,7 @@ const animeList = [
     "runtime": 90,
     "studio": "Shaft",
     "director": "Akiyuki Shinbo / Nobuyuki Takeuchi",
-    "description": "A group of friends explore the nature of fireworks while a boy uses a mysterious orb to alter time.",
+    "description": "The film is set on one day during summer vacation, and follows a group of boys who try to view a fireworks display from the town lighthouse to see if they look round or flat when viewed from the side. Meanwhile, one of the boys, Norimichi, receives an invitation from his crush Nazuna to run away with her.",
     "genres": [
       "Drama",
       "Romance",
@@ -1256,7 +1256,7 @@ const animeList = [
     "runtime": 98,
     "studio": "Graphinica",
     "director": "Tomohiko Itou",
-    "description": "A high schooler travels back in time to help his past self correct a mistake and save his love.",
+    "description": "In Kyoto in the year 2027, Naomi Katagaki, a male high school student encounters a person who is claiming to be Naomi from 10 years in the future. Together, they must change the future and save a classmate, Ruri, whom the younger Naomi starts to date in three months.",
     "genres": [
       "Sci-Fi",
       "Drama",
@@ -1287,7 +1287,7 @@ const animeList = [
     "runtime": 40,
     "studio": "Flat Studio",
     "director": "loundraw",
-    "description": "Three troubled teens seek out an urban legend known as the Summer Ghost to find answers about life and death.",
+    "description": "Tomoya, Aoi, and Ryou are high school students who met online. An urban legend speaks of a \"summer ghost,\" a spirit girl who appears when fireworks are set off. Tomoya cannot live the life he envisioned for himself. Aoi cannot find her place in the world. Ryou has his once shining future suddenly pulled away. Each has their own reason for needing to meet the summer ghost. On a summer night when life and death cross paths, where will each of their emotions take them?",
     "genres": [
       "Drama",
       "Supernatural"
@@ -1317,7 +1317,7 @@ const animeList = [
     "runtime": 58,
     "studio": "Studio Durian",
     "director": "Kiyotaka Oshiyama",
-    "description": "A beautiful, emotional one-shot about the complicated rivalry and friendship of two aspiring manga artists.",
+    "description": "Ayumu Fujino is a fourth grader who draws a manga strip for the school newspaper. Her art makes her the star of the class, but one day she's told that Kyomoto, a student who refuses to come to school, would also like to submit a manga for the paper...",
     "genres": [
       "Drama",
       "Avant Garde"
@@ -1347,7 +1347,7 @@ const animeList = [
     "runtime": 24,
     "studio": "WIT Studio / MAPPA",
     "director": "Shuhei Yabuta",
-    "description": "A young viking warrior seeks revenge against the man who killed his father in a deeply philosophical historical epic.",
+    "description": "Thorfinn is son to one of the Vikings' greatest warriors, but when his father is killed in battle by the mercenary leader Askeladd, he swears to have his revenge. Thorfinn joins Askeladd's band in order to challenge him to a duel, and ends up caught in the middle of a war for the crown of England.",
     "genres": [
       "Action",
       "Adventure",
@@ -1379,7 +1379,7 @@ const animeList = [
     "runtime": 23,
     "studio": "Madhouse",
     "director": "Tetsuro Araki",
-    "description": "A brilliant high school student discovers a supernatural notebook that kills anyone whose name is written in it.",
+    "description": "Light Yagami is a genius high school student who is about to learn about life through a book of death. When a bored shinigami, a God of Death, named Ryuk drops a black notepad called a Death Note, Light receives power over life and death with the stroke of a pen. Determined to use this dark gift for the best, Light sets out to rid the world of evil… namely, the people he believes to be evil. Should anyone hold such power? The consequences of Light’s actions will set the world ablaze.",
     "genres": [
       "Supernatural",
       "Suspense"
@@ -1409,7 +1409,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Kyoto Animation",
     "director": "Tatsuya Ishihara",
-    "description": "A delinquent student finds meaning in life by helping a sweet, chronically ill girl revive the school drama club.",
+    "description": "Tomoya is a bitter, third year high school student. His mother passed away, causing his father to resort to alcohol and gambling. Tomoya is distant with his father and has become a delinquent in the years since his mother's death. Walking to school, he meets Nagisa Furukawa who is a year older but is repeating the grade due to illness. She is alone, as most of her friends have moved on. The two begin hanging out, and as time goes by, Tomoya finds his life shifting in a new direction.",
     "genres": [
       "Drama",
       "Romance",
@@ -1441,7 +1441,7 @@ const animeList = [
     "runtime": 24,
     "studio": "LIDENFILMS",
     "director": "Yuki Ikeda",
-    "description": "Two students suffering from insomnia find comfort in each other and the school's abandoned observatory.",
+    "description": "Ganta Nakami is a high school student who suffers from insomnia. One day, he meets Isaki Magari, a girl with the same condition. A strange, but special relationship forms as they share a secret and catch up on their sleep in their school’s abandoned observatory…",
     "genres": [
       "Romance",
       "Slice of Life"
@@ -1471,7 +1471,7 @@ const animeList = [
     "runtime": 24,
     "studio": "OLM / TOHO animation",
     "director": "Norihiro Naganuma",
-    "description": "A sharp-witted apothecary girl solves medical mysteries and political intrigue within the Emperor's inner palace.",
+    "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she’s sold as a lowly servant to the emperor’s palace. But she wasn’t meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she’s making a name for herself solving medical mysteries!",
     "genres": [
       "Drama",
       "Mystery",
@@ -1503,7 +1503,7 @@ const animeList = [
     "runtime": 24,
     "studio": "MAPPA",
     "director": "Sunghoo Park / Shota Goshozono",
-    "description": "A high schooler consumes a cursed talisman and gets drawn into a dangerous world of Curses and Sorcerers.",
+    "description": "A boy fights... for \"the right death.\" Hardship, regret, shame: the negative feelings that humans feel become Curses that lurk in our everyday lives. The Curses run rampant throughout the world, capable of leading people to terrible misfortune and even death. What's more, the Curses can only be exorcised by another Curse. Itadori Yuji is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a friend who has been attacked by Curses, he eats the finger of the Double-Faced Specter, taking the Curse into his own soul. From then on, he shares one body with the Double-Faced Specter. Guided by the most powerful of sorcerers, Gojou Satoru, Itadori is admitted to the Tokyo Metropolitan Technical High School of Sorcery, an organization that fights the Curses... and thus begins the heroic tale of a boy who became a Curse to exorcise a Curse, a life from which he could never turn back. Note: The first episode received an early web premiere on September 19th, 2020. The regular TV broadcast started on October 3rd, 2020.",
     "genres": [
       "Action",
       "Fantasy"
@@ -1566,7 +1566,7 @@ const animeList = [
     "runtime": 22,
     "studio": "A-1 Pictures",
     "director": "Tatsuyuki Nagai",
-    "description": "Childhood friends reconnect years later to help the spirit of their deceased friend pass on.",
+    "description": "Jinta Yadomi and his group of childhood friends have become estranged after a tragic accident split them apart. Now in their high school years, a sudden surprise forces each of them to confront their guilt over what happened that day and come to terms with the ghosts of their past.",
     "genres": [
       "Drama",
       "Supernatural"
@@ -1596,7 +1596,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Ashi Productions",
     "director": "Hiroshi Ikehata",
-    "description": "Two awkward coworkers fake an engagement to avoid being transferred to a branch office in Siberia.",
+    "description": "Takuya and Rika work at the same travel agency in Tokyo and are both happily introverted and single. But their company is opening a new branch in Alaska next year, and employees without a spouse will be recruited to work there. Desperate to avoid the move, and though they’ve hardly spoken before, they decide to fake an engagement. Can these quiet coworkers become a convincing couple?",
     "genres": [
       "Romance",
       "Slice of Life"
@@ -1626,7 +1626,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Telecom Animation Film",
     "director": "Yūichirō Yano",
-    "description": "A sweet sports romance about a badminton player and a basketball star living under the same roof.",
+    "description": "Do these sports-crossed lovers have a chance? Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore! Note: The series streamed a week in advance on Netflix Japan starting with episode 2 released alongside episode 1.",
     "genres": [
       "Romance",
       "Sports"
@@ -1657,7 +1657,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Project No.9",
     "director": "Lihua Wang / Chihiro Kumano",
-    "description": "An apathetic high school boy is slowly won over by his perfect, angelic neighbor who starts cooking for him.",
+    "description": "Amane lives alone in an apartment, and the most beautiful girl in school, Mahiru, lives just next door. They've almost never spoken&mdash;until the day he sees her in distress on a rainy day and lends her his umbrella. To return the favor, she offers him help around the house, and a relationship slowly begins to blossom as the distance between them closes...",
     "genres": [
       "Romance",
       "Slice of Life"
@@ -1688,7 +1688,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Shin-Ei Animation",
     "director": "Hiroaki Akagi",
-    "description": "A socially awkward boy with dark fantasies slowly falls in love with the quirky, popular girl in his class.",
+    "description": "Fascinated by murder and all things macabre, Kyoutarou daydreams of acting out his twisted fantasies on his unsuspecting classmates — but an encounter with Anna Yamada, the gorgeous class idol, lights a spark in the darkness of his heart. It’s a classic tale of an antisocial boy falling for a popular girl, but neither are who they appear to be at first glance. Will Kyoutarou and Anna defy their expectations of each other — and of themselves?",
     "genres": [
       "Comedy",
       "Romance"
@@ -1718,7 +1718,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Studio Mother",
     "director": "Junichi Yamamoto / Takao Kato",
-    "description": "Two mismatched students are paired up for a bizarre \"marriage practical\" assignment in school.",
+    "description": "Third-year high school student Jirou Yakuin hoped to partner with Shiori Sakurazaka of the same class in the mandatory \"Couple Practical\" course. In this practical, students must demonstrate that they have the necessary skillset to live with a partner of the opposite sex while presenting a certain level of harmony to the video surveillance that grades them. Unfortunately, random chance put his slightly subdued self into the practical with the person polar opposite to him, the gyaru Akari Watanabe. Akari on the other hand hoped to be paired with her crush Minami Tenjin. Their hopes are doubly dashed when they find out that Shiori and Minami are assigned together. Thus, they reluctantly decide to cooperate to reach the top ten, which would give them the right to exchange partners if both couples agree. To that end, Jirou steals Akari's first kiss without realizing what he'd done, while giving a hurried good-bye kiss...",
     "genres": [
       "Comedy",
       "Romance"
@@ -1748,7 +1748,7 @@ const animeList = [
     "runtime": 24,
     "studio": "A-1 Pictures",
     "director": "Shinichi Omata",
-    "description": "Two brilliant student council leaders try to trick each other into confessing their love first.",
+    "description": "Known for being both brilliant and powerful, Miyuki Shirogane and Kaguya Shinomiya lead the illustrious Shuchiin Academy as near equals. And everyone thinks they’d make a great couple. Pride and arrogance are in ample supply, so the only logical move is to trick the other into instigating a date! Who will come out on top in this psychological war where the first move is the only one that matters?",
     "genres": [
       "Comedy",
       "Romance"
@@ -1820,7 +1820,7 @@ const animeList = [
     "runtime": 24,
     "studio": "J.C.Staff",
     "director": "Tatsuyuki Nagai",
-    "description": "Two mismatched high schoolers team up to help each other confess to their respective crushes.",
+    "description": "Ryuuji Takasu is a gentle high school student with a love for housework; but in contrast to his kind nature, he has an intimidating face that often gets him labeled as a delinquent. On the other hand is Taiga Aisaka, a small, doll-like student, who is anything but a cute and fragile girl. Equipped with a wooden katana and feisty personality, Taiga is known throughout the school as the \"Palmtop Tiger.\" One day, an embarrassing mistake causes the two students to cross paths. Ryuuji discovers that Taiga actually has a sweet side: she has a crush on the popular vice president, Yuusaku Kitamura, who happens to be his best friend. But things only get crazier when Ryuuji reveals that he has a crush on Minori Kushieda—Taiga's best friend! Toradora! is a romantic comedy that follows this odd duo as they embark on a quest to help each other with their respective crushes, forming an unlikely alliance in the process.",
     "genres": [
       "Comedy",
       "Drama",
@@ -1851,7 +1851,7 @@ const animeList = [
     "runtime": 23,
     "studio": "A-1 Pictures",
     "director": "Tomohiko Itou",
-    "description": "A man travels back in time to his childhood to solve a string of kidnappings and save his classmate.",
+    "description": "When tragedy is about to strike, Satoru Fujinuma finds himself sent back several minutes before the accident occurs. The detached, 29-year-old manga artist has taken advantage of this powerful yet mysterious phenomenon, which he calls \"Revival,\" to save many lives. However, when he is wrongfully accused of murdering someone close to him, Satoru is sent back to the past once again, but this time to 1988, 18 years in the past. Soon, he realizes that the murder may be connected to the abduction and killing of one of his classmates, the solitary and mysterious Kayo Hinazuki, that took place when he was a child. This is his chance to make things right. Boku dake ga Inai Machi follows Satoru in his mission to uncover what truly transpired 18 years ago and prevent the death of his classmate while protecting those he cares about in the present.",
     "genres": [
       "Mystery",
       "Supernatural",
@@ -1882,7 +1882,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Lerche",
     "director": "Seiji Kishi / Hiroyuki Hashimoto / Noriyuki Nomata",
-    "description": "Students in an ultra-competitive, cutthroat high school must use deception and strategy to rise to the top.",
+    "description": "Koudo Ikusei Senior High School is a leading school with state-of-the-art facilities. The students there have the freedom to wear any hairstyle and bring any personal effects they desire. Koudo Ikusei is like a utopia, but the truth is that only the most superior students receive favorable treatment. Kiyotaka Ayanokouji is a student of D-class, which is where the school dumps its \"inferior\" students in order to ridicule them. For a certain reason, Kiyotaka was careless on his entrance examination, and was put in D-class. After meeting Suzune Horikita and Kikyou Kushida, two other students in his class, Kiyotaka's situation begins to change.",
     "genres": [
       "Drama",
       "Suspense"
@@ -1912,7 +1912,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Wit Studio / CloverWorks",
     "director": "Kazuhiro Furuhashi",
-    "description": "A spy, an assassin, and a telepathic child pretend to be a normal family for a high-stakes mission.",
+    "description": "Everyone has a part of themselves they cannot show to anyone else. At a time when all nations of the world were involved in a fierce war of information happening behind closed doors, Ostania and Westalis had been in a state of cold war against one another for decades. The Westalis Intelligence Services' Eastern-Focused Division (WISE) sends their most talented spy, \"Twilight,\" on a top-secret mission to investigate the movements of Donovan Desmond, the chairman of Ostania's National Unity Party, who is threatening peace efforts between the two nations. This mission is known as \"Operation Strix.\" It consists of \"putting together a family in one week in order to infiltrate social gatherings organized by the elite school that Desmond's son attends.\" \"Twilight\" takes on the identity of psychiatrist Loid Forger and starts looking for family members. But Anya, the daughter he adopts, turns out to have the ability to read people's minds, while his wife, Yor, is an assassin! With it being in each of their own interests to keep these facts hidden, they start living together while concealing their true identities from one another. World peace is now in the hands of this brand-new family as they embark on an adventure full of surprises.",
     "genres": [
       "Action",
       "Comedy"
@@ -1942,7 +1942,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Doga Kobo",
     "director": "Ryota Itoh",
-    "description": "A beautiful half-Russian girl mutters sweet things in Russian, unaware that her crush perfectly understands her.",
+    "description": "Alya is a transfer student enjoying popularity at her new high school, often sporting a cold shoulder while earning high marks in class. She ignores her nerdy classmate, Kuze Masachika, except for when she blurts out a flirtatious line to him in Russian. Little does she know, Kuze understands Russian, though he pretends not to. Let’s see where this wacky love story takes them!",
     "genres": [
       "Comedy",
       "Romance"
@@ -1972,7 +1972,7 @@ const animeList = [
     "runtime": 24,
     "studio": "CloverWorks",
     "director": "Miho Tan Tanaka",
-    "description": "A heartwarming romance between a student at a boys' delinquent school and a girl from an elite academy.",
+    "description": "Chidori High is a boys’ school that takes in the dregs of society with the lowest grades. Next door stands Kikyo Girls’ High, where the wealthy, high-class families send their precious daughters. Chidori second-year Rintarou, who has a fierce face but a gentle heart, is helping at his family’s patisserie when he meets a girl named Kaoruko. The two hit it off right away…but this blissful peace is quickly disturbed when Rintarou discovers that Kaoruko is actually a student at Kikyo. Worse, she doesn’t seem to realize what a huge problem this really is! Will these two be able to forge a path for themselves, and sidestep the traps (metaphorical and literal) laid by their classmates?",
     "genres": [
       "Romance",
       "Slice of Life"
@@ -2002,7 +2002,7 @@ const animeList = [
     "runtime": 119,
     "studio": "Studio Ghibli",
     "director": "Hayao Miyazaki",
-    "description": "A young woman cursed with an old body gets swept up in the magical world of a wizard named Howl.",
+    "description": "Sophie, a quiet girl working in a hat shop, finds her life thrown into turmoil when she is literally swept off her feet by a handsome but mysterious wizard named Howl. The vain and vengeful Witch of the Waste, jealous of their friendship, puts a spell on Sophie. In a life-changing adventure, Sophie climbs aboard Howl's magnificent flying castle and enters a magical world on a quest to break the spell.",
     "genres": [
       "Adventure",
       "Fantasy",
@@ -2034,7 +2034,7 @@ const animeList = [
     "runtime": 24,
     "studio": "MAPPA",
     "director": "Ryu Nakayama / Tatsuya Yoshihara",
-    "description": "A young man merges with his pet chainsaw devil and joins a government agency to hunt other devils.",
+    "description": "Denji is a teenage boy living with a Chainsaw Devil named Pochita. Due to the debt his father left behind, he has been living a rock-bottom life while repaying his debt by harvesting devil corpses with Pochita. One day, Denji is betrayed and killed. As his consciousness fades, he makes a contract with Pochita and gets revived as \"Chainsaw Man\" — a man with a devil's heart.",
     "genres": [
       "Action",
       "Dark Fantasy",
@@ -2090,7 +2090,7 @@ const animeList = [
     "runtime": 24,
     "studio": "A-1 Pictures",
     "director": "Shotaro Kitamura",
-    "description": "A boy constantly finds himself comforting the girls who lose the \"love triangles\" in his school.",
+    "description": "Kazuhiko Nukumizu is a high school boy content to blend in with the background mob, until he witnessed his more popular classmate Anna Yanami get dumped by her childhood friend. He felt like he had to try to comfort Yanami, but this led him to become entangled with other girls who have met defeat at love?",
     "genres": [
       "Comedy",
       "Romance"
@@ -2120,7 +2120,7 @@ const animeList = [
     "runtime": 98,
     "studio": "Bones",
     "director": "Kotaro Tamura",
-    "description": "A marine biology student becomes the caretaker for a stubborn, wheelchair-bound artist with big dreams.",
+    "description": "The story centers on the relationship between Tsuneo and Josee. Tsuneo is a university student, and Josee is a young girl who has rarely gone out of the house by herself due to her being unable to walk. The two meet when Tsuneo finds Josee's grandmother taking her out for a morning walk.",
     "genres": [
       "Drama",
       "Romance"
@@ -2150,7 +2150,7 @@ const animeList = [
     "runtime": 24,
     "studio": "CloverWorks",
     "director": "Shinpei Tomooka",
-    "description": "A happy alien tries to bring joy to a deeply traumatized human girl, leading to a dark tragedy.",
+    "description": "A Happy alien, Takopi, lands on Earth with one mission: to spread happiness! When he meets Shizuka, a lonely fourth grader, he vows to bring back her smile using his magical Happy Gadgets. But as he uncovers the pain in her life, Takopi learns that true happiness may require more than gadgets.",
     "genres": [
       "Drama",
       "Psychological",
@@ -2182,7 +2182,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Project No.9",
     "director": "Kei Oikawa",
-    "description": "A touching drama about connection and finding light in a dark world.",
+    "description": "Kakeru Sorano, a quiet university freshman who avoids others, meets Koharu Fuyutsuki, a blind girl who faces the world with quiet brightness. When she says, “I want to see fireworks someday,” something in Kakeru shifts. As they grow closer through small moments and shared loneliness, he searches for a way to make her wish come true.",
     "genres": [
       "Drama",
       "Romance"
@@ -2212,7 +2212,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Pine Jam",
     "director": "Kazuhiro Yoneda",
-    "description": "A comedic misunderstanding between two friends leads to unexpected romance.",
+    "description": "Seven years after making a childhood promise to always be friends, Hayato is reunited with his formerly tomboyish pal Haruki at a city high school–only now, Haruki has transformed into the girl every guy dreams about! While Haruki’s looks may have changed, with Hayato, she’s still the same pal he remembers. Despite years apart, their promise and feelings remain and deepen into something stronger.",
     "genres": [
       "Comedy",
       "Romance",
@@ -2243,7 +2243,7 @@ const animeList = [
     "runtime": 24,
     "studio": "ROLL2",
     "director": "Yasushi Tomoda",
-    "description": "An emotional drama focused on terminal illness, love, and living life to the fullest.",
+    "description": "At the mysterious orphanage where Sheena lives, death is nothing new to its residents—girls who no longer have families of their own, who are raised as weapons of war, taught to kill and take the lives of others without batting an eye. Everyone, that is, except Sheena, who wishes for nothing more than the growing conflict around her to end. On the night of her roommate's death, Sheena meets a strange girl covered in blood, who smiles despite the turmoil surrounding them. The next day, the girl appears as a new student in Sheena's class and introduces herself as Mimi. Initially thought to be a school myth, there are now whispers in the orphanage's halls that Mimi is their secret weapon—an immortal who cannot die. When Mimi is later assigned as Sheena's new roommate, Sheena's world grows even more complicated when she begins living with someone who loves and welcomes death, when all Sheena wants to do is stop it…",
     "genres": [
       "Drama",
       "Dark Fantasy",
@@ -2274,7 +2274,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Doga Kobo",
     "director": "Shota Umehara",
-    "description": "Childhood friends must navigate their shifting feelings and break the cycle of a complicated game.",
+    "description": "Childhood friends Yukiya and Miku share everything…except their feelings. Ever since sixth grade, they’ve played a “love game”: they take turns saying “I love you” and whoever gets flustered first loses. Now in high school, their hearts are closer than ever—but will they finally find the courage to confess?",
     "genres": [
       "Comedy",
       "Romance"
@@ -2304,7 +2304,7 @@ const animeList = [
     "runtime": 24,
     "studio": "A-1 Pictures",
     "director": "Shingo Adachi",
-    "description": "A secret organization of highly trained schoolgirls works in the shadows to maintain peace in Japan.",
+    "description": "“LycoReco” is a café with a traditional Japanese twist located in downtown Tokyo. But the delicious coffee and sugary sweets are not the only orders this café takes! From delivering packages short distances, to pick-ups and drop-offs on the lonely streets at night, to zombies and giant monster extermination…?! Whatever your problem, we're here to help! We will solve any kind of \"trouble\" you may have! Waiting for you are the ever-smiling poster-girl and the cool, serious newcomer. A petite girl who never wants to work and a young woman approaching thirty who wants to get married. And the manager is a nice guy who’s obsessed with Japan! Whatever your order is, leave it all up to us♪",
     "genres": [
       "Action",
       "Sci-Fi"
@@ -2334,7 +2334,7 @@ const animeList = [
     "runtime": 24,
     "studio": "CloverWorks",
     "director": "Toshifumi Akai",
-    "description": "A fierce delinquent joins a high school famous for brawling to fight for the town's safety.",
+    "description": "Where the average scores are the lowest, but the fights are the strongest. Furin High School is renowned as a super school of delinquents. Haruka Sakura, a first-year student, came from outside the city to fight to the top. However, Furin High School has become a group that protects the town called the “Chime of the Wind Breaker” – Bofurin. The heroic legend of high school delinquent Sakura begins here!",
     "genres": [
       "Action",
       "Comedy"
@@ -2364,7 +2364,7 @@ const animeList = [
     "runtime": 126,
     "studio": "Ascension, Sunrise",
     "director": "Keiichi Hara",
-    "description": "A soul is given a second chance at life inhabiting the body of a suicidal middle schooler.",
+    "description": "Upon arriving at the train station of death, an impure soul is granted a second chance at life against his will. Reincarnating into the body of Makoto Kobayashi, a 14-year-old boy who recently committed suicide, the soul is tasked to identify the boy's greatest sin in life within a time limit of six months. Although it remains reluctant toward continuing life as Makoto, the soul soon begins to notice the complexities of people's emotions and actions. Deconstructing the ideas of fractured families and suicide, Colorful explores the intricacies of the daily struggles humans face but are too abashed to confront. Note: Based on an award-winning first person narrative novel by Mori Eto. The movie won several awards in Japan.",
     "genres": [
       "Drama",
       "Slice of Life",
@@ -2395,7 +2395,7 @@ const animeList = [
     "runtime": 24,
     "studio": "A-1 Pictures",
     "director": "Toshimasa Ishii",
-    "description": "Child soldiers are forced to pilot mechs in a brutal, racially-segregated war of survival.",
+    "description": "Called “Juggernaut,” these are the unmanned combat drones developed by the Republic of San Magnolia in answer to the attacks by the autonomous unmanned drones of the neighboring Empire of Giad, the “Legion”. But they’re only unmanned in name. In reality, they are piloted by the Eighty-sixers—those considered to be less than human and treated as mere tools. Determined to achieve his own mysterious ends, Shin, the captain of Spearhead Squadron, which is comprised of Eighty-sixers, continues to fight a hopeless war on a battlefield where only death awaits him.",
     "genres": [
       "Action",
       "Drama",
@@ -2426,7 +2426,7 @@ const animeList = [
     "runtime": 24,
     "studio": "TMS Entertainment",
     "director": "Yoshihide Ibata",
-    "description": "An orphaned girl is taken in by a family cursed to turn into Zodiac animals when hugged by the opposite sex.",
+    "description": "Tohru Honda thought her life was headed for misfortune when a family tragedy left her living in a tent. When her small home is discovered by the mysterious Soma clan, she suddenly finds herself living with Yuki, Kyo, and Shigure Soma. But she quickly learns their family has a bizarre secret of their own: when hugged by the opposite sex, they turn into the animals of the Zodiac!",
     "genres": [
       "Comedy",
       "Drama",
@@ -2458,7 +2458,7 @@ const animeList = [
     "runtime": 24,
     "studio": "J.C.Staff",
     "director": "Chiaki Kon",
-    "description": "A law student suffering from amnesia must navigate his new college life, romance, and his forgotten past.",
+    "description": "Due to a tragic accident, Banri Tada is struck with amnesia, dissolving the memories of his hometown and past. However, after befriending Mitsuo Yanagisawa, he decides to move on and begin a new life at law school in Tokyo. But just as he is beginning to adjust to his college life, the beautiful Kouko Kaga dramatically barges into Banri's life, and their chance meeting marks the beginning of an unforgettable year. After having a glimpse of college life, Banri learns that he is in a new place and a new world—a place where he can be reborn, to have new friends, fall in love, makes mistakes and grow. And as he begins to discover who he was, the path he has chosen leads him towards a blindingly bright life that he will never want to forget.",
     "genres": [
       "Comedy",
       "Drama",
@@ -2489,7 +2489,7 @@ const animeList = [
     "runtime": 125,
     "studio": "Studio Ghibli",
     "director": "Hayao Miyazaki",
-    "description": "A young girl wanders into a magical world of spirits and must work in a bathhouse to free her parents.",
+    "description": "On the way to their new home, 10-year-old Chihiro Ogino's family stumbles upon a deserted theme park. Intrigued, the family investigates the park, though unbeknownst to them, it is secretly inhabited by spirits who sleep by day and appear at night. When Chihiro's mother and father eat food from a restaurant in the street, angry spirits turn them into pigs. Furthermore, a wide sea has appeared between the spirit world and the human one, trapping Chihiro, the sole human, in a land of spirits. Luckily for her though, a mysterious boy named Haku appears, claiming to know her from the past. Under his instructions, Chihiro secures a job in the bathhouse where Haku works. With only her courage and some new found friends to aid her, Chihiro embarks on a journey to turn her parents back to their original forms and return home.",
     "genres": [
       "Adventure",
       "Drama",
@@ -2520,7 +2520,7 @@ const animeList = [
     "runtime": 24,
     "studio": "MAPPA",
     "director": "Kaori Makita",
-    "description": "A group of death-row convicts are sent to a beautiful but deadly island to find the elixir of life.",
+    "description": "The Edo period is nearing its end. Gabimaru, a shinobi formerly known as the strongest in Iwagakure who is now a death row convict, is told that he will be acquitted and set free if he can bring back the Elixir of Life from an island that is rumored to be the Buddhist pure land Sukhavati. In hopes of reuniting with his beloved wife, Gabimaru heads to the island along with the executioner Yamada Asaemon Sagiri. Upon arriving there, they encounter other death row convicts in search of the Elixir of Life... as well as a host of unknown creatures, eerie manmade statues, and the hermits who rule the island. Can Gabimaru find the Elixir of Life on this mysterious island and make it back home alive?",
     "genres": [
       "Action",
       "Adventure",
@@ -2551,7 +2551,7 @@ const animeList = [
     "runtime": 117,
     "studio": "Studio Chizu",
     "director": "Mamoru Hosoda",
-    "description": "A single mother struggles to raise two half-wolf children while hiding their secret from society.",
+    "description": "The theme of the film is the love between parents and children. The story covers 13 years and begins with a 19-year-old college student named Hana who encounters and falls in \"fairy tale-like\" love with a \"wolf man.\" After marrying the wolf man, Hana gives birth and raises two wolf children&mdash;an older sister named Yuki who was born on a snowy day, and a younger brother named Ame who was born on a rainy day. The four quietly lived in a corner of a city to conceal the existence of the \"wolf children,\" but when the wolf man suddenly dies, Hana decides to move to a rural town far removed from the city.",
     "genres": [
       "Drama",
       "Fantasy",
@@ -2582,7 +2582,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Studio Pierrot",
     "director": "Shuhei Morita",
-    "description": "A college student survives a deadly attack but becomes a half-ghoul, forced to consume human flesh to survive.",
+    "description": "The suspense horror/dark fantasy story is set in Tokyo, which is haunted by mysterious \"ghouls\" who are devouring humans. People are gripped by the fear of these ghouls whose identities are masked in mystery. An ordinary college student named Kaneki encounters Rize, a girl who is an avid reader like him, at the café he frequents. Little does he realize that his fate will change overnight.",
     "genres": [
       "Action",
       "Fantasy",
@@ -2613,7 +2613,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Madhouse, J.C.Staff",
     "director": "Shingo Natsume",
-    "description": "An incredibly powerful hero who can defeat any opponent with a single punch struggles to find a challenge.",
+    "description": "Saitama has a rather peculiar hobby, being a superhero, but despite his heroic deeds and superhuman abilities, a shadow looms over his life. He's become much too powerful, to the point that every opponent ends up defeated with a single punch. The lack of challenge has driven him into a state of apathy, as he watches his life pass by having lost all enthusiasm, at least until he's unwillingly thrust in the role of being a mentor to the young and revenge-driven Genos.",
     "genres": [
       "Action",
       "Comedy",
@@ -2644,7 +2644,7 @@ const animeList = [
     "runtime": 24,
     "studio": "A-1 Pictures",
     "director": "Shunsuke Nakashige",
-    "description": "The weakest hunter of mankind gains a mysterious system that allows him to level up endlessly.",
+    "description": "They say whatever doesn’t kill you makes you stronger, but that’s not the case for the world’s weakest hunter Seong Jin-U. After being brutally slaughtered by monsters in a high-ranking dungeon, Jin-U came back with the System, a program only he could see, that’s leveling him up in every way. Now, he’s inspired to discover the secrets behind his powers and the dungeon that spawned them.",
     "genres": [
       "Action",
       "Adventure",
@@ -2675,7 +2675,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Madhouse",
     "director": "Hiroshi Koujina",
-    "description": "A young boy sets out on a perilous journey to become a Hunter and find his legendary father.",
+    "description": "A Hunter is one who travels the world doing all sorts of dangerous tasks. From capturing criminals to searching deep within uncharted lands for any lost treasures. Gon is a young boy whose father disappeared long ago, being a Hunter. He believes if he could also follow his father's path, he could one day reunite with him. After becoming 12, Gon leaves his home and takes on the task of entering the Hunter exam, notorious for its low success rate and high probability of death to become an official Hunter. He befriends the revenge-driven Kurapika, the doctor-to-be Leorio and the rebellious ex-assassin Killua in the exam, with their friendship prevailing throughout the many trials and threats they come upon taking on the dangerous career of a Hunter.",
     "genres": [
       "Action",
       "Adventure",
@@ -2706,7 +2706,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Bones",
     "director": "Yasuhiro Irie",
-    "description": "Two brothers use forbidden alchemy in an attempt to resurrect their mother, leading to a quest for the Philosopher's Stone.",
+    "description": "\"In order for something to be obtained, something of equal value must be lost.\" Alchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price for their transgression—Edward loses his left leg, Alphonse his physical body. It is only by the desperate sacrifice of Edward's right arm that he is able to affix Alphonse's soul to a suit of armor. Devastated and alone, it is the hope that they would both eventually return to their original bodies that gives Edward the inspiration to obtain metal limbs called \"automail\" and become a state alchemist, the Fullmetal Alchemist. Three years of searching later, the brothers seek the Philosopher's Stone, a mythical relic that allows an alchemist to overcome the Law of Equivalent Exchange. Even with military allies Colonel Roy Mustang, Lieutenant Riza Hawkeye, and Lieutenant Colonel Maes Hughes on their side, the brothers find themselves caught up in a nationwide conspiracy that leads them not only to the true nature of the elusive Philosopher's Stone, but their country's murky history as well. In between finding a serial killer and racing against time, Edward and Alphonse must ask themselves if what they are doing will make them human again... or take away their humanity.",
     "genres": [
       "Action",
       "Adventure",
@@ -2738,7 +2738,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Madhouse",
     "director": "Keiichirou Saitou",
-    "description": "An elf mage reflects on life, time, and relationships after completing a legendary decade-long quest.",
+    "description": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure…",
     "genres": [
       "Adventure",
       "Drama",
@@ -2769,7 +2769,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Production I.G",
     "director": "Susumu Mitsunaka",
-    "description": "A short but incredibly athletic high schooler aims to revitalize his school's once-great volleyball team.",
+    "description": "Ever since having witnessed the \"Little Giant\" and his astonishing skills on the volleyball court, Shouyou Hinata has been bewitched by the dynamic nature of the sport. Even though his attempt to make his debut as a volleyball regular during a middle school tournament went up in flames, he longs to prove that his less-than-impressive height ceases to be a hindrance in the face of his sheer will and perseverance. When Hinata enrolls in Karasuno High School, the Little Giant's alma mater, he believes that he is one step closer to his goal of becoming a professional volleyball player. Although the school only retains a shadow of its former glory, Hinata's conviction isn't shaken until he learns that Tobio Kageyama—the prodigy who humiliated Hinata's middle school volleyball team in a crushing defeat—is now his teammate. To fulfill his desire of leaving a mark on the realm of volleyball—so often regarded as the domain of the tall and the strong—Hinata must smooth out his differences with Kageyama. Only when Hinata learns what it takes to be a part of a team will he be able to join the race to the top in earnest.",
     "genres": [
       "Sports"
     ],
@@ -2798,7 +2798,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Doga Kobo",
     "director": "Ryouta Itou",
-    "description": "A clumsy boy is constantly protected by his cool, incredibly capable, and adorable girlfriend.",
+    "description": "The ultimate \"heartthrob girlfriend\" appears! Naturally unlucky high school student Izumi's girlfriend is his classmate Shikimori. She has a beautiful smile and kind personality and always seems happy when she's with Izumi. She's a pretty, cute, and loving girlfriend, but when Izumi's in trouble… she transforms into a super cool \"heartthrob girlfriend!\" The fun lives of the cute and cool Shikimori, Izumi, and their good friends never end!",
     "genres": [
       "Comedy",
       "Romance"
@@ -2828,7 +2828,7 @@ const animeList = [
     "runtime": 24,
     "studio": "A-1 Pictures, CloverWorks",
     "director": "Kanta Kamei",
-    "description": "An otaku recruits an ordinary classmate to be the heroine of his ultimate dating sim game.",
+    "description": "The life of Tomoyo Aki, a highschool otaku working part time to support his BD hoarding. With remarkable luck, he bumps head-first into Megumi Kato, the most beautiful girl he has ever seen. Naturally, the meeting twists his life into a complicated torrent of relationships. Eriri Spencer Sawamura, his half-foreigner childhood friend who’s always valued her relationship with MC. Kasumigaoka Utaha, a cold, composed renowned literary genius who shoves everyone aside from our protagonist. What is this? An eroge introduction? The tale of a small not quite doujin circle, but not quite indie studio’s journey through the tough territory of comiket and beyond. Note: Includes episode 0.",
     "genres": [
       "Comedy",
       "Romance"
@@ -2858,7 +2858,7 @@ const animeList = [
     "runtime": 24,
     "studio": "AIC PLUS+, Production IMS, J.C.Staff, Geek Toys",
     "director": "Keitarou Motonaga",
-    "description": "A high schooler must date powerful \"Spirits\" and make them fall in love to prevent catastrophic spatial quakes.",
+    "description": "Thirty years before a strange phenomena called a \"spacequake\" devastated the center of Eurasia, claiming the lives of at least 150 million people. Since then, smaller spacequakes plague the world on an irregular basis. Shidou Itsuka, a seemingly ordinary high schooler comes across a mysterious girl at the ground zero of a spacequake and learns from his sister Kotori she is one of the \"Spirits\" who are the real cause of the spacequakes that occur when they manifest themselves in the world. He also learns that Kotori is the captain of the airship Ratatoskr and recruits him to make use of his mysterious ability to seal the Spirits' powers and stop them from being a threat to mankind. However, there is a catch: to seal a Spirit, he must make her fall in love with him.",
     "genres": [
       "Action",
       "Romance",
@@ -2889,7 +2889,7 @@ const animeList = [
     "runtime": 18,
     "studio": "Haoliners Animation League, Pb Animation",
     "director": "Li Haoling",
-    "description": "An incredibly powerful teenager tries to live a normal high school life while hiding his god-like abilities.",
+    "description": "Wang Ling is a high school student with a cool and carefree demeanor. Coming off as someone with a very low spiritual force, he actually possesses a power capable of destroying the world at a moment's notice. To mitigate the volatile force within him, his parents have resorted to using an amulet as a temporary solution. However, the amulet weakens over time and Wang Ling's emotions also accelerate its deterioration. Now with the amulet on the verge of breaking, Wang Ling and his father race against time in order to fix it.",
     "genres": [
       "Action",
       "Adventure",
@@ -2921,7 +2921,7 @@ const animeList = [
     "runtime": 24,
     "studio": "P.A. Works",
     "director": "Shinya Kawatsura",
-    "description": "A soothing, slice-of-life journey through delicious cooking and heartwarming human connections.",
+    "description": "An original animation about the daily life of five girls who have just become university students. They love delicious food, want to have lots of fun with everyone, and try their best to study, so they're enjoying university life to the fullest!",
     "genres": [
       "Comedy",
       "Gourmet",
@@ -2952,7 +2952,7 @@ const animeList = [
     "runtime": 24,
     "studio": "J.C.Staff",
     "director": "Shintaro Doge",
-    "description": "Two best friends navigate the messy boundaries between platonic friendship and romantic feelings.",
+    "description": "Childhood BFFs Himari and Yuu’s vow of friendship hits turbulence when Yuu reunites with his first crush in high school. Himari, who’s never known the fuzzy warmth of a crush, now must confront her feelings. Their shared dreams and peaceful days as a twosome gardening club are tested in this tale of love, flowers, and growing pains!",
     "genres": [
       "Comedy",
       "Romance"
@@ -2982,7 +2982,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Soigne",
     "director": "Tatsuya Sasaki",
-    "description": "A calm and composed girl reveals a surprisingly wild and lovable side whenever she drinks.",
+    "description": "New university life, new dormmates…and a whole new world of drinks! Botan Kamiina takes her first sip of alcohol after spotting the quiet dorm leader, Ibuki Tonami, enjoying a highball alone. From shochu to whisky, Botan shares the joy of drinking with friends, while Ibuki slowly learns that some pleasures are better when shared.",
     "genres": [
       "Comedy",
       "Slice of Life",
@@ -3013,7 +3013,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Nomad",
     "director": "Toshihiro Kikuchi",
-    "description": "A high school girl uses her drama club acting skills to play different \"harem\" archetypes for her crush.",
+    "description": "Eiji Kitahama joins the drama club with dreams of having a harem like the ones from his favorite manga. Rin Nanakura, an underclassman, finds herself crushing hard on Eiji and tries on different personas in his presence to win him over. No matter how she acts, one thing is certain—her feelings for Eiji continue to grow stronger. Will she ever be able to tell him the truth and be herself?",
     "genres": [
       "Comedy",
       "Romance"
@@ -3043,7 +3043,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Kyoto Animation",
     "director": "Tatsuya Ishihara",
-    "description": "A former \"chuunibyou\" tries to live a normal high school life but is dragged into the delusions of a quirky classmate.",
+    "description": "Everybody has had that stage in their life where they have thought themselves to be special, different from the masses of ordinary humans. They might go as far as seeing themselves capable of wielding mystical powers, or maybe even believe themselves to have descended from a fantasy realm. This \"disease\" is known as \"chuunibyou\" and is often the source of some of the most embarrassing moments of a person's life. For Yuuta Togashi, the scars that his chuunibyou has left behind are still fresh. Having posed as the \"Dark Flame Master\" during his middle school years, he looks back at those times with extreme embarrassment, so much so that he decides to attend a high school far away where nobody will recognize him. Putting his dark history behind him, he longs to live a normal high school life. Unfortunately, he hasn't escaped his past yet: enter Rikka Takanashi, Yuuta's new classmate and self-declared vessel of the \"Wicked Eye.\" As this eccentric young girl crashes into Yuuta's life, his dream of an ordinary, chuunibyou-free life quickly crumbles away. In this hilarious and heartwarming story of a boy who just wants to leave his embarrassing memories behind, the delusions of old are far from a thing of the past.",
     "genres": [
       "Comedy",
       "Drama",
@@ -3074,7 +3074,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Connect",
     "director": "Takashi Kawabata",
-    "description": "A quiet student befriends the slightly less popular, but far more interesting, girl in his class.",
+    "description": "Maki Maehara, the class outcast, finally makes his first friend: Umi Asanagi, the second-prettiest girl in class and the center of everyone’s attention. He’s convinced she’s out of his league, but as their unlikely friendship grows, Maki starts to wonder…could there be more than just friendship between them?",
     "genres": [
       "Comedy",
       "Romance"
@@ -3104,7 +3104,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Diomedéa",
     "director": "Shinsuke Yanagi",
-    "description": "Students at an elite girls' school secretly clash in highly competitive arcade fighting games.",
+    "description": "Mitsuki Aya has one goal at the elite Kuromi Girls’ Academy: to become a refined young lady like the school’s flawless “White Lily,” Yorue Mio. But her image of Mio shatters when Aya accidentally catches her...playing fighting games?! Turns out, the elegant Mio is actually a hardcore gamer—and she wants to duel Aya! The battle (and their friendship) begins.",
     "genres": [
       "Comedy",
       "Action"
@@ -3134,7 +3134,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Shaft",
     "director": "Akiyuki Shinbo, Naoyuki Tatsuwa",
-    "description": "The heirs of two rival gang factions must pretend to be dating to prevent an all-out war.",
+    "description": "As a child, Raku Ichijo made a secret promise with his childhood sweetheart, keeping a pendant as a memento while his love took the key. He dreams of one day meeting his past love, but years later, reality smashes his hopes when Chitoge Kirisaki accidentally knees him in the face... Though Raku's a normal high schooler, his family heads the notorious yakuza gang the Shuei-Gumi faction! And he's dragged into family affairs when he's forced into a relationship with Chitoge, the daughter of a rival gang's boss! Despite their constant spats, the two somehow fool everyone with their false relationship. Raku then discovers that Chitoge has a mysterious key from her past, which she can't remember... Plus, two other girls appear with keys as well—Kosaki Onodera and Marika Tachibana! Caught in the midst of this love maelstrom, even more complications arise for Raku when his class decides on Romeo and Juliet as the class's play for the school festival. Can the two false lovebirds pull off the impossible and make the play a success?",
     "genres": [
       "Comedy",
       "Romance"
@@ -3164,7 +3164,7 @@ const animeList = [
     "runtime": 106,
     "studio": "CloverWorks",
     "director": "Tatsuyuki Nagai",
-    "description": "A complex story of music, romance, and time-traveling regrets in a small Japanese town.",
+    "description": "The story is set in a town nestled in the mountains and centers on high school second-year student and aspiring musician Aoi Aioi, her older sister Akane Aioi, Akane's ex-boyfriend and struggling guitarist Shinnosuke Kanomura, and Shinno — who is actually Shinnosuke from 13 years ago after traveling from the past to the present. Aoi and Akane's parents passed away in an accident 13 years ago, and Akane gave up her ambition of going to Tokyo with Shinnosuke and decided to take care of Aoi. Since then, Aoi has felt indebted to her older sister. One day, she is invited to perform at a music festival as a session musician by a famous enka singer named Dankichi. At the same time, Shinnosuke returns to Aoi and Akane's town after a long time away. Then, Shinno mysteriously appears, and Aoi falls in love for the first time.",
     "genres": [
       "Drama",
       "Romance",
@@ -3195,7 +3195,7 @@ const animeList = [
     "runtime": 90,
     "studio": "CoMix Wave Films",
     "director": "Makoto Shinkai",
-    "description": "Three childhood friends build a plane to reach a mysterious tower in an alternate-history divided Japan.",
+    "description": "In an alternate timeline, Japan was divided after losing World War II: Hokkaido was annexed by \"Union\" while Honshu and other southern islands were under US sovereignty. A gigantic yet mysterious tower was constructed at Hokkaido and could be seen clearly from Aomori (the northernmost prefecture of Honshu) across Tsugaru Strait. In the summer of 1996, three 9th-graders had made a promise that one day they'll build an aircraft and unravel the tower's mystery, but their project was abandoned after the girl, Sayuri Sawatari, began experiencing sleeping sickness and transferred to Tokyo for better treatment. Three years later, Hiroki Fujisawa accidentally found out that Sayuri had been in a coma since then, and he asked Takuya Shirakawa to help him finding a way to revive her. What they don't know yet is that Sayuri's unconsciousness is somehow linked with secrets of the tower and the world.",
     "genres": [
       "Drama",
       "Romance",
@@ -3226,7 +3226,7 @@ const animeList = [
     "runtime": 23,
     "studio": "TMS Entertainment",
     "director": "Tomo Kosaka",
-    "description": "An unemployed 27-year-old is given a pill that makes him look 17 so he can redo his final year of high school.",
+    "description": "Dismissed as a hopeless loser by those around him, 27-year-old Arata Kaizaki bounces around from one job to another after quitting his first company. His unremarkable existence takes a sharp turn when he meets Ryou Yoake, a member of the ReLife Research Institute, who offers Arata the opportunity to change his life for the better with the help of a mysterious pill. Taking it without a second thought, Arata awakens the next day to find that his appearance has reverted to that of a 17-year-old. Arata soon learns that he is now the subject of a unique experiment and must attend high school as a transfer student for one year. Though he initially believes it will be a cinch due to his superior life experience, Arata is proven horribly wrong on his first day: he flunks all his tests, is completely out of shape, and can't keep up with the new school policies that have cropped up in the last 10 years. Furthermore, Ryou has been assigned to observe him, bringing Arata endless annoyance. ReLIFE follows Arata's struggle to adjust to his hectic new lifestyle and avoid repeating his past mistakes, all while slowly discovering more about his fellow classmates.",
     "genres": [
       "Drama",
       "Romance",
@@ -3257,7 +3257,7 @@ const animeList = [
     "runtime": 111,
     "studio": "Studio Ghibli",
     "director": "Yoshifumi Kondo",
-    "description": "A young girl who loves reading discovers her true passion for writing while falling for an aspiring violin maker.",
+    "description": "During summer vacation, a schoolgirl named Shizuku, who longs to discover her true talents, observes an ordinary-looking cat riding by himself on the train. Intrigued, she decides to follow him. This chance encounter leads her to the mysterious Seiji, a boy who is determined to follow his dreams, and The Baron, a magical cat figurine who helps her listen to the whispers in her heart. Soon, Shizuku's exciting adventures carry her far beyond the boundaries of her imagination.",
     "genres": [
       "Drama",
       "Romance"
@@ -3287,7 +3287,7 @@ const animeList = [
     "runtime": 98,
     "studio": "Madhouse",
     "director": "Mamoru Hosoda",
-    "description": "A high school girl discovers she can literally leap backwards through time and uses it for trivial things.",
+    "description": "The power to travel through time... It can be used for the good of humanity, or just selfishly abused. While many may fantasize about obtaining such a power, it has become nothing less than reality for otherwise-normal schoolgirl Konno Makoto. After a fated event, her life takes a turn for the extraordinary. Though she initially uses her power to literally \"leap\" into the past and change little things in order to make her life easier, she soon has to face the fact that changing the past can have drastic consequences.",
     "genres": [
       "Adventure",
       "Drama",
@@ -3319,7 +3319,7 @@ const animeList = [
     "runtime": 23,
     "studio": "White Fox",
     "director": "Tomoki Kobayashi",
-    "description": "A country boy joins a group of assassins to overthrow a deeply corrupt and ruthless empire.",
+    "description": "In a land where corruption rules and a ruthless Prime Minister has turned the puppet Emperor's armies of soldiers, assassins and secret police against the people, only one force dares to stand against them: Night Raid, an elite team of relentless killers, each equipped with an Imperial Arm - legendary weapons with unique and incredible powers created in the distant past. Rescued from a fate worse than death by Night Raid, young Tatsumi is offered the chance to join their lethal ranks… but it's a deadly choice, as few can master an Imperial Arm and even fewer survive when two Arms go against each other in combat. The battle is on, and only the strongest will make it out alive.",
     "genres": [
       "Action",
       "Fantasy"
@@ -3349,7 +3349,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Studio Pierrot",
     "director": "Takeshi Furuta",
-    "description": "A boy who hears voices is recruited into an intergalactic space police force.",
+    "description": "Chuuta Kokonose is an orphan who lives with his aunt. For as long as he can remember he's had a voice in his head, but other than that he's a normal boy - right until the day when a strangely-looking thing follows him home and teleports him to a place filled with more fantastic creatures. It's a space police station, and Rein Brickke, the Chief of Solar System Department, tells him that he's been chosen by the computer as a possible candidate to join the police force, although Misuzu Sonokata, a girl from Chuuta's school with an angelic face and ill temper who turns out to be one of Rein Brickke's subordinates, doesn't think him suitable for such a job. Chuuta, who was shocked at first, decides to take aptitude test after being urged by the voice in his head and to prove Misuzu wrong.",
     "genres": [
       "Action",
       "Sci-Fi"
@@ -3379,7 +3379,7 @@ const animeList = [
     "runtime": 64,
     "studio": "Shaft",
     "director": "Akiyuki Shinbo, Tatsuya Oishi",
-    "description": "The dark, visually stunning prequel to the Monogatari series exploring a boy's fateful encounter with a vampire.",
+    "description": "First season of the Monogatari Series, part 2/6. Contains the arc Koyomi Vamp from the Kizumonogatari light novel. March 25th—just another day during spring break. Koyomi Araragi, a second year high school student at Naoetsu High School, befriends Tsubasa Hanekawa, the top honors student at his school. Hanekawa mentions a rumor about a \"blonde vampire\" that has been sighted around their town recently. Araragi, who is usually anti-social, takes a liking to her down-to-earth personality. That night, Araragi encounters the rumored vampire: she is Kiss-Shot Acerola-Orion Heart-Under-Blade, also known as the \"iron-blooded, hot-blooded, cold-blooded King of Apparitions.\" The stunningly beautiful vampire cries out for Koyomi to save her as she lies in a pool of her own blood, all four of her limbs cut off. Kiss-shot asks Araragi to give her his blood, and when he does, the next moment he awakes, Araragi finds himself reborn as her vampire kin. As Araragi struggles to accept his existence, Kiss-Shot whispers, \"Welcome to the world of darkness...\"",
     "genres": [
       "Action",
       "Mystery",
@@ -3411,7 +3411,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Kyoto Animation",
     "director": "Taichi Ishidate",
-    "description": "A half-youmu boy meets a spirit warrior girl who uses her cursed blood as a weapon.",
+    "description": "They should never have met. They shouldn't even exist. But when they come together, the entire world will change. The last surviving member of her clan, Mirai Kuriyama is cursed with the terrifying ability to control and manipulate blood, a power so heretical that she is shunned even by those with the ability to understand her \"gift\". Akihito Kanbara is only half human, but while the monstrous other half of his lineage seems to have doomed him to a life alone, it has also given him near invulnerability in the form of rapid healing. Alone, their futures seem bleak, but when a chance encounter brings them together, it becomes clear that they share more than just an unexpected bond. Together they share a destiny and a mission that only the two of them together may be strong enough to survive.",
     "genres": [
       "Action",
       "Fantasy",
@@ -3442,7 +3442,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Kyoto Animation",
     "director": "Naoko Yamada",
-    "description": "Four high school girls revive the light music club, drinking tea and slowly becoming a real band.",
+    "description": "Hirasawa Yui, a young, carefree girl entering high school, has her imagination instantly captured when she sees a poster advertising the ‘Light Music Club’. Being the carefree girl that she is, she quickly signs up. However, Yui has a problem, she is unable to play an instrument. When Yui goes to the clubroom to explain, she's greeted by the other members: Ritsu, Mio and Tsumugi. Although disheartened at Yui’s lack of musical know-how, they still try to convince her to stay to prevent the club’s disbandment. After playing Yui a short piece which re-ignites her imagination, they succeed in keeping their new member and guitarist. Along with the tasks of school and homework, Yui begins to learn the guitar with the help of the other band members, experiencing many mishaps along the way. However, with the school-festival drawing near and Yui getting stuck with her practice, will the Light Music Club be ready in time for their debut?",
     "genres": [
       "Comedy",
       "Music"
@@ -3472,7 +3472,7 @@ const animeList = [
     "runtime": 23,
     "studio": "Production I.G",
     "director": "Hiro Kaburaki",
-    "description": "A sweet, misunderstood girl who looks like Sadako from The Ring slowly makes friends and finds love.",
+    "description": "Kuronuma Sawako is completely misunderstood by her classmates. Her timid and sweet demeanor is often mistaken for malicious behavior. This is due to her resemblance to the ghost girl from \"The Ring\", which has led her peers to give her the nickname Sadako. Longing to make friends and live a normal life, she is naturally drawn to Kazehaya Shouta, the most popular guy in class, whose \"100% refreshing\" personality earns him great admiration from Sawako. So when Kazehaya starts talking to her, maybe there is hope for the friendships Sawako has always longed for. Maybe...there is even a little hope for some romance in her future.",
     "genres": [
       "Drama",
       "Romance"
@@ -3502,7 +3502,7 @@ const animeList = [
     "runtime": 85,
     "studio": "Studio Lico, Studio N",
     "director": "Kim Yong-hwan",
-    "description": "A magical, heartwarming mystery about finding letters from a secret friend at a new school.",
+    "description": "When middle schooler So-Ri Lee stood up for her friend against their entire class, she never expected to become their new target—but that’s exactly what happens. So, when her friend decides to transfer schools, So-Ri decides to wipe the slate clean and does the same. Luckily, someone seems to be looking out for her this time, and on her first day, she finds a mysterious letter taped to the bottom of her desk inviting her on a scavenger hunt! So-Ri follows the trail of clues to try and uncover the identity of her benefactor, and as she explores all the curious and wonderful people and places around the school, begins to open her heart once more...",
     "genres": [
       "Drama",
       "Mystery",
@@ -3533,7 +3533,7 @@ const animeList = [
     "runtime": 24,
     "studio": "P.A. Works",
     "director": "Soichi Masui",
-    "description": "A young woman from Tokyo accidentally becomes the \"Queen\" of a struggling rural town's tourism board.",
+    "description": "Five young women have one thing in common—the careers they planned for themselves weren’t working out. Job dissatisfaction, trying to make ends meet, and personal insecurities lead each of them to start working at a local tourism bureau where their lives become intertwined. As the girls experience their first year on the job, they learn a lot about their town, their industry, and themselves.",
     "genres": [
       "Comedy",
       "Slice of Life"
@@ -3563,7 +3563,7 @@ const animeList = [
     "runtime": 23,
     "studio": "Studio Silver, Arvo Animation",
     "director": "Yoshiaki Iwasaki",
-    "description": "A diligent student must tutor two genius girls in their weakest subjects to secure a scholarship.",
+    "description": "His late father always said that a useless man should strive to be useful, so to that end, third-year high school student Nariyuki Yuiga dedicated himself to becoming a high-achieving student in his school, despite his history of poor grades. In order to give his destitute family a better life, his ultimate goal is to obtain the special VIP nomination, a prestigious scholarship covering all future university tuition fees. Although Nariyuki could feasibly be a shoe-in for the nomination, he is constantly overshadowed by classmates Rizu Ogata and Fumino Furuhashi in mathematics and literature, respectively. To his delight, Nariyuki receives the nomination, but there’s a catch: he has to tutor his two star classmates, who are each hopelessly mediocre at the other’s subject of expertise! To make matters worse, the subjects they are horrible at are the same subjects they want to pursue for their future. As the time to submit university applications draws nearer, Nariyuki must find an effective tutoring method for the girls before it’s too late.",
     "genres": [
       "Comedy",
       "Romance"
@@ -3593,7 +3593,7 @@ const animeList = [
     "runtime": 24,
     "studio": "P.A. Works",
     "director": "Seiji Kishi",
-    "description": "Teens in an afterlife purgatory form a rebellion against God while trying to resolve their lingering regrets.",
+    "description": "Otonashi wakes up in the afterlife to find out he has no memories of his life before death. Desperate to survive in a war that could yield another unfortunate fate, he joins the SSS in the battle against Angel, whose very mission is to destroy all inhabitants of this afterlife. As Otonashi struggles to recover his memory and learn more about this world, he finds that not all is as it had seemed.",
     "genres": [
       "Action",
       "Drama",
@@ -3624,7 +3624,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Brain's Base, Drive",
     "director": "Masahiko Murata, Kiyoko Sayama",
-    "description": "An immortal orb takes the form of things it encounters, learning about humanity through love and loss.",
+    "description": "In the beginning, an \"orb\" is cast unto Earth. \"It\" can do two things: change into the form of the thing that stimulates \"it\"; and come back to life after death. \"It\" morphs from orb to rock, then to wolf, and finally to boy, but roams about like a newborn who knows nothing. As a boy, \"it\" becomes Fushi. Through encounters with human kindness, Fushi not only gains survival skills but grows as a \"person\". But his journey is darkened by the inexplicable and destructive enemy Nokker and cruel partings with the people he loves.",
     "genres": [
       "Adventure",
       "Drama",
@@ -3655,7 +3655,7 @@ const animeList = [
     "runtime": 95,
     "studio": "Shin-Ei Animation, SynergySP",
     "director": "Kei Suzuki",
-    "description": "A poignant short film about fleeting summer memories and unbroken promises.",
+    "description": "The story centers on two Tokyo high schoolers who connect over a painting of fireworks. They trace the painting to the Nagaoka Fireworks Festival in Niigata, one of Japan's three major fireworks festivals, and to a mysterious promise that connects the two to the past.",
     "genres": [
       "Drama",
       "Romance"
@@ -3685,7 +3685,7 @@ const animeList = [
     "runtime": 24,
     "studio": "Studio Gokumi, AXsiZ",
     "director": "Kazuomi Koga",
-    "description": "A devoted boy suddenly gives up on his crush, causing her to realize she actually misses his attention.",
+    "description": "Sajou Wataru, who is deeply in love with his beautiful classmate Natsukawa Aika, is continuing to approach her without getting discouraged while having dreams about their mutual love. However one day he woke up thinking \"I am not really fit to be together with someone as good as her, huh...\" Upon realizing this, Wataru started keeping an appropriate distance towards her, much to Aika's surprise. \"Could it be that he hates me now...?\" Did his intentions slip by her because she was getting impatient after arriving at the wrong conclusion!? This is the start of a romcom revolving around two people who just can't get their feelings across and both think their love is unrequited!",
     "genres": [
       "Comedy",
       "Romance"

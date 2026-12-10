@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anime Archive — Stories that stayed with me</title>
-  <meta name="description" content="A warm, personal, and minimalist digital anime archive and media journal with curated ratings, lo-fi beats, ambient soundscapes, and full atmosphere mode.">
+  <meta name="description"
+    content="A warm, personal, and minimalist digital anime archive and media journal with curated ratings, lo-fi beats, ambient soundscapes, and full atmosphere mode.">
   <meta name="author" content="Vedant Bakre">
   <meta name="theme-color" content="#F6F1EB" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1F1B18" media="(prefers-color-scheme: dark)">
@@ -13,25 +15,31 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vedantbakre.github.io/AnimeArchive/">
   <meta property="og:title" content="Anime Archive — Stories that stayed with me">
-  <meta property="og:description" content="A cozy personal digital anime journal featuring curated reviews, lo-fi audio, ambient soundscapes, and visual atmosphere modes.">
+  <meta property="og:description"
+    content="A cozy personal digital anime journal featuring curated reviews, lo-fi audio, ambient soundscapes, and visual atmosphere modes.">
   <meta property="og:image" content="https://vedantbakre.github.io/AnimeArchive/assets/posters/your-name/1.webp">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://vedantbakre.github.io/AnimeArchive/">
   <meta name="twitter:title" content="Anime Archive — Stories that stayed with me">
-  <meta name="twitter:description" content="A cozy personal digital anime journal featuring curated reviews, lo-fi audio, ambient soundscapes, and visual atmosphere modes.">
+  <meta name="twitter:description"
+    content="A cozy personal digital anime journal featuring curated reviews, lo-fi audio, ambient soundscapes, and visual atmosphere modes.">
   <meta name="twitter:image" content="https://vedantbakre.github.io/AnimeArchive/assets/posters/your-name/1.webp">
 
   <!-- Favicon: Cherry Blossom SVG -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
 
   <!-- Google Fonts: Poppins (UI), Nunito (Body), Caveat (Handwritten titles) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Background Sakura Canvas -->
@@ -42,7 +50,8 @@
     <video id="atmosphere-video" loop muted playsinline></video>
     <div class="video-tint"></div>
     <button id="exit-atmosphere-btn" class="icon-btn exit-atmosphere-btn" aria-label="Exit Atmosphere">
-      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round">
         <line x1="18" y1="6" x2="6" y2="18"></line>
         <line x1="6" y1="6" x2="18" y2="18"></line>
       </svg>
@@ -51,7 +60,7 @@
 
   <!-- Main App Wrapper -->
   <div id="app-container" class="app-container">
-    
+
     <!-- Top Header -->
     <header class="app-header">
       <div class="header-left">
@@ -65,9 +74,12 @@
           <span id="header-date">Monday, July 14</span>
         </div>
         <button id="settings-btn" class="icon-btn settings-btn" aria-label="Open Settings">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="3"></circle>
-            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            <path
+              d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z">
+            </path>
           </svg>
         </button>
       </div>
@@ -76,9 +88,10 @@
     <!-- Hero / Intro Section -->
     <section class="hero-section">
       <div class="hero-quote">
-        <p class="quote-text" id="hero-quote-text">“A cozy room, a warm cup of coffee, and stories that will linger in the heart forever.”</p>
+        <p class="quote-text" id="hero-quote-text">“A cozy room, a warm cup of coffee, and stories that will linger in
+          the heart forever.”</p>
       </div>
-      
+
       <!-- Stats Dashboard -->
       <div class="stats-dashboard">
         <div class="stat-card">
@@ -121,13 +134,16 @@
       <div class="controls-bar-row">
         <div class="search-wrapper">
           <div class="search-input-container">
-            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
             <input type="text" id="search-box" placeholder="Search by title, genre, studio, year..." autocomplete="off">
-            <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear search" title="Clear search (Esc)">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear search"
+              title="Clear search (Esc)">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round">
                 <line x1="18" y1="6" x2="6" y2="18"></line>
                 <line x1="6" y1="6" x2="18" y2="18"></line>
               </svg>
@@ -164,19 +180,77 @@
     <main class="grid-section">
       <div id="anime-grid" class="anime-grid">
         <!-- Initial Skeleton Loading Cards (replaced seamlessly when JS renders) -->
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
-        <div class="skeleton-card" aria-hidden="true"><div class="skeleton-poster"></div><div class="skeleton-info"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-meta"></div><div class="skeleton-line skeleton-genre"></div></div></div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-poster"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-meta"></div>
+            <div class="skeleton-line skeleton-genre"></div>
+          </div>
+        </div>
       </div>
       <noscript>
         <div class="noscript-banner">
-          <p><strong>JavaScript is required</strong> to explore the interactive anime archive, search collections, play lo-fi audio, and switch atmospheres.</p>
-          <p>Explore the full source code and metadata on <a href="https://github.com/VedantBakre/AnimeArchive" target="_blank" rel="noopener">GitHub</a>.</p>
+          <p><strong>JavaScript is required</strong> to explore the interactive anime archive, search collections, play
+            lo-fi audio, and switch atmospheres.</p>
+          <p>Explore the full source code and metadata on <a href="https://github.com/VedantBakre/AnimeArchive"
+              target="_blank" rel="noopener">GitHub</a>.</p>
         </div>
       </noscript>
       <div id="no-results" class="no-results hidden">
@@ -187,26 +261,31 @@
     <!-- Footer Section -->
     <footer class="app-footer-section">
       <hr class="footer-divider">
-      
+
       <div class="footer-content">
         <p class="footer-thankyou">Thank you for visiting.</p>
         <p class="footer-personal-quote">"Every poster here represents a story I never wanted to forget."</p>
         <p class="footer-signature">— Vedant Bakre</p>
       </div>
-      
+
       <hr class="footer-divider">
-      
+
       <div class="footer-links-wrapper">
         <h4 class="links-title">🔗 Links</h4>
         <div class="footer-links">
           <a href="https://github.com/VedantBakre" target="_blank" rel="noopener" class="footer-link">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+              </path>
             </svg>
             GitHub
           </a>
-          <a href="https://www.linkedin.com/in/vedant-bakre-985b72388/" target="_blank" rel="noopener" class="footer-link">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <a href="https://www.linkedin.com/in/vedant-bakre-985b72388/" target="_blank" rel="noopener"
+            class="footer-link">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
               <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
               <rect x="2" y="9" width="4" height="12"></rect>
               <circle cx="4" cy="4" r="2"></circle>
@@ -214,14 +293,16 @@
             LinkedIn
           </a>
           <a href="https://www.moctale.in/u/Dead_Vedant" target="_blank" rel="noopener" class="footer-link">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
               <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
               <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
             </svg>
             Moctale 💻
           </a>
           <a href="mailto:vedantbakre75@gmail.com" class="footer-link">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
@@ -229,7 +310,7 @@
           </a>
         </div>
       </div>
-      
+
       <div class="footer-bottom-info">
         <p class="developed-by">Designed & Developed by <span class="signature-highlight">Vedant Bakre</span></p>
         <p class="app-version">Version 1.0 • © 2026</p>
@@ -241,133 +322,141 @@
   <!-- Detail Modal -->
   <div id="detail-modal" class="modal detail-modal">
     <div id="modal-backdrop" class="modal-backdrop"></div>
-    
+
     <!-- Edge Navigation: Previous Entry -->
     <button id="modal-prev-btn" class="edge-nav-btn prev-btn" aria-label="Previous Entry">
-      <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
         <polyline points="15 18 9 12 15 6"></polyline>
       </svg>
     </button>
-    
+
     <!-- Modal Content Wrapper -->
     <div class="modal-wrapper">
       <div class="modal-content">
         <!-- Inner Close Button -->
-      <button id="modal-close-btn" class="icon-btn modal-close-btn" aria-label="Close Modal">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="18" y1="6" x2="6" y2="18"></line>
-          <line x1="6" y1="6" x2="18" y2="18"></line>
-        </svg>
-      </button>
+        <button id="modal-close-btn" class="icon-btn modal-close-btn" aria-label="Close Modal">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
 
-      <div class="modal-body-layout">
-        <!-- Left Column: Poster Gallery -->
-        <div class="modal-poster-column">
-          <div class="poster-viewer">
-            <button id="poster-prev-btn" class="poster-nav-btn prev" aria-label="Previous Poster">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="15 18 9 12 15 6"></polyline>
-              </svg>
-            </button>
-            
-            <img id="modal-poster-img" src="" alt="Anime Poster" class="modal-poster-img">
-            
-            <button id="poster-next-btn" class="poster-nav-btn next" aria-label="Next Poster">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="9 18 15 12 9 6"></polyline>
-              </svg>
-            </button>
-          </div>
-          <!-- Poster Navigation Dots -->
-          <div id="poster-dots" class="poster-dots">
-            <!-- Dots generated dynamically -->
-          </div>
-          <div class="modal-poster-actions">
-            <button id="modal-read-desc-btn" class="modal-action-btn read-desc-btn hidden" type="button" aria-label="Read Anime Synopsis">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
-                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
-              </svg>
-              <span>Synopsis</span>
-            </button>
-            <button id="modal-watch-guide-btn" class="modal-action-btn watch-guide-btn hidden" type="button" aria-label="Open Watch Order Guide">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
-              </svg>
-              <span>Watch Guide</span>
-              <span id="modal-guide-badge" class="guide-count-badge">0</span>
-            </button>
-          </div>
-        </div>
+        <div class="modal-body-layout">
+          <!-- Left Column: Poster Gallery -->
+          <div class="modal-poster-column">
+            <div class="poster-viewer">
+              <button id="poster-prev-btn" class="poster-nav-btn prev" aria-label="Previous Poster">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
 
-        <!-- Right Column: Anime Meta Details -->
-        <div class="modal-details-column">
-          <div class="modal-header-info">
-            <div class="modal-title-row">
-              <h2 id="modal-anime-name" class="modal-anime-name">Anime Title</h2>
-              <span id="modal-fav-heart" class="modal-fav-heart">❤</span>
-            </div>
-            <p id="modal-anime-jp-name" class="modal-anime-jp-name">Japanese Name</p>
-          </div>
+              <img id="modal-poster-img" src="" alt="Anime Poster" class="modal-poster-img">
 
-          <!-- Metadata Tags -->
-          <div class="modal-meta-grid">
-            <div class="meta-item">
-              <span class="meta-label">Type</span>
-              <span id="modal-meta-type" class="meta-value">-</span>
+              <button id="poster-next-btn" class="poster-nav-btn next" aria-label="Next Poster">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
             </div>
-            <div class="meta-item">
-              <span class="meta-label">Released</span>
-              <span id="modal-meta-year" class="meta-value">-</span>
+            <!-- Poster Navigation Dots -->
+            <div id="poster-dots" class="poster-dots">
+              <!-- Dots generated dynamically -->
             </div>
-            <div class="meta-item">
-              <span class="meta-label">Rating</span>
-              <span id="modal-meta-rating" class="meta-value">-</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">My Rating</span>
-              <span id="modal-meta-my-rating" class="meta-value">-</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Seasons</span>
-              <span id="modal-meta-seasons" class="meta-value">-</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Episodes</span>
-              <span id="modal-meta-episodes" class="meta-value">-</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Runtime</span>
-              <span id="modal-meta-runtime" class="meta-value">-</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Studio</span>
-              <span id="modal-meta-studio" class="meta-value">-</span>
+            <div class="modal-poster-actions">
+              <button id="modal-read-desc-btn" class="modal-action-btn read-desc-btn hidden" type="button"
+                aria-label="Read Anime Synopsis">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+                <span>Synopsis</span>
+              </button>
+              <button id="modal-watch-guide-btn" class="modal-action-btn watch-guide-btn hidden" type="button"
+                aria-label="Open Watch Order Guide">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+                <span>Watch Guide</span>
+                <span id="modal-guide-badge" class="guide-count-badge">0</span>
+              </button>
             </div>
           </div>
 
-          <div class="meta-item-full">
-            <span class="meta-label">Director</span>
-            <span id="modal-meta-director" class="meta-value">-</span>
-          </div>
+          <!-- Right Column: Anime Meta Details -->
+          <div class="modal-details-column">
+            <div class="modal-header-info">
+              <div class="modal-title-row">
+                <h2 id="modal-anime-name" class="modal-anime-name">Anime Title</h2>
+                <span id="modal-fav-heart" class="modal-fav-heart">❤</span>
+              </div>
+              <p id="modal-anime-jp-name" class="modal-anime-jp-name">Japanese Name</p>
+            </div>
 
-          <div class="meta-item-full">
-            <span class="meta-label">Genres</span>
-            <div id="modal-genres-container" class="genres-container"></div>
-          </div>
+            <!-- Metadata Tags -->
+            <div class="modal-meta-grid">
+              <div class="meta-item">
+                <span class="meta-label">Type</span>
+                <span id="modal-meta-type" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Released</span>
+                <span id="modal-meta-year" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Rating</span>
+                <span id="modal-meta-rating" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">My Rating</span>
+                <span id="modal-meta-my-rating" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Seasons</span>
+                <span id="modal-meta-seasons" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Episodes</span>
+                <span id="modal-meta-episodes" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Runtime</span>
+                <span id="modal-meta-runtime" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Studio</span>
+                <span id="modal-meta-studio" class="meta-value">-</span>
+              </div>
+            </div>
 
-          <!-- Personal Thoughts -->
-          <div class="modal-thoughts-section">
-            <h3 class="thoughts-title">My Thoughts</h3>
-            <div class="thoughts-bubble">
-              <p id="modal-thoughts-text">"No thoughts recorded."</p>
+            <div class="meta-item-full">
+              <span class="meta-label">Director</span>
+              <span id="modal-meta-director" class="meta-value">-</span>
+            </div>
+
+            <div class="meta-item-full">
+              <span class="meta-label">Genres</span>
+              <div id="modal-genres-container" class="genres-container"></div>
+            </div>
+
+            <!-- Personal Thoughts -->
+            <div class="modal-thoughts-section">
+              <h3 class="thoughts-title">My Thoughts</h3>
+              <div class="thoughts-bubble">
+                <p id="modal-thoughts-text">"No thoughts recorded."</p>
+              </div>
             </div>
           </div>
-        </div>
         </div>
       </div>
-      
+
       <!-- Companion Side Panel (Synopsis & Watch Guide) -->
       <div id="modal-desc-panel" class="modal-desc-panel">
         <div class="desc-panel-header">
@@ -389,7 +478,8 @@
             </button>
           </div>
           <button id="desc-close-btn" class="icon-btn desc-close-btn" aria-label="Close Panel">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
               <line x1="18" y1="6" x2="6" y2="18"></line>
               <line x1="6" y1="6" x2="18" y2="18"></line>
             </svg>
@@ -415,7 +505,8 @@
 
     <!-- Edge Navigation: Next Entry -->
     <button id="modal-next-btn" class="edge-nav-btn next-btn" aria-label="Next Entry">
-      <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
         <polyline points="9 18 15 12 9 6"></polyline>
       </svg>
     </button>
@@ -443,7 +534,8 @@
       <div class="setting-row">
         <label for="quote-select">Select Quote</label>
         <div class="custom-select-wrapper" id="quote-custom-select">
-          <button class="theme-select custom-select-trigger" id="quote-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+          <button class="theme-select custom-select-trigger" id="quote-select-trigger" aria-haspopup="listbox"
+            aria-expanded="false">
             <span id="quote-select-label">Slideshow (AutoPlay)</span>
           </button>
           <ul class="custom-select-dropdown" id="quote-select-dropdown" role="listbox" tabindex="-1">
@@ -486,8 +578,10 @@
       <h4>Navigation & Shortcuts</h4>
       <div class="setting-row">
         <span>Keyboard Hotkeys</span>
-        <button id="open-shortcuts-btn" class="settings-shortcuts-btn" type="button" aria-label="Open Keyboard Shortcuts Modal">
-          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button id="open-shortcuts-btn" class="settings-shortcuts-btn" type="button"
+          aria-label="Open Keyboard Shortcuts Modal">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect>
             <line x1="6" y1="8" x2="6.01" y2="8" stroke-width="2.5"></line>
             <line x1="10" y1="8" x2="10.01" y2="8" stroke-width="2.5"></line>
@@ -505,7 +599,8 @@
   <div id="mini-player" class="mini-player collapsed">
     <!-- Collapse / Expand Toggle Button -->
     <button id="player-toggle-btn" class="player-toggle-btn" aria-label="Expand Player">
-      <svg class="chevron-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+      <svg class="chevron-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+        stroke-width="2.5" stroke-linecap="round">
         <polyline points="18 15 12 9 6 15"></polyline>
       </svg>
     </button>
@@ -514,7 +609,8 @@
       <!-- Top Section: Now Playing Details -->
       <div class="player-header">
         <div class="music-note-icon">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M9 18V5l12-2v13"></path>
             <circle cx="6" cy="18" r="3"></circle>
             <circle cx="18" cy="16" r="3"></circle>
@@ -529,7 +625,8 @@
       <!-- Controls: Loop / Prev / Play / Next / Shuffle -->
       <div class="player-controls">
         <button id="btn-loop" class="control-btn" aria-label="Loop Track">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
             <polyline points="17 1 21 5 17 9"></polyline>
             <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
             <polyline points="7 23 3 19 7 15"></polyline>
@@ -560,7 +657,8 @@
           </svg>
         </button>
         <button id="btn-shuffle" class="control-btn" aria-label="Shuffle Playlist">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
             <polyline points="16 3 21 3 21 8"></polyline>
             <line x1="4" y1="20" x2="21" y2="3"></line>
             <polyline points="21 16 21 21 16 21"></polyline>
@@ -579,11 +677,13 @@
 
       <!-- Miniplayer Volume Slider -->
       <div class="player-volume-container">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="volume-icon">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" class="volume-icon">
           <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
           <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
         </svg>
-        <input type="range" id="player-volume" min="0" max="1" step="0.05" value="0.5" class="volume-slider player-volume-slider">
+        <input type="range" id="player-volume" min="0" max="1" step="0.05" value="0.5"
+          class="volume-slider player-volume-slider">
       </div>
 
       <div class="player-footer">
@@ -591,14 +691,16 @@
         <div class="selectors-row">
           <button id="music-select-btn" class="selector-trigger-btn">
             Lofi Music
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round">
               <polyline points="6 9 12 15 18 9"></polyline>
             </svg>
           </button>
-          
+
           <button id="atmos-select-btn" class="selector-trigger-btn">
             Atmosphere
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round">
               <polyline points="6 9 12 15 18 9"></polyline>
             </svg>
           </button>
@@ -617,7 +719,7 @@
   </div> <!-- End #mini-player -->
 
   <!-- Popup Select Menus (Adjacent to Player) -->
-  
+
   <!-- Lofi Playlist Dropdown Menu -->
   <div id="music-dropdown" class="player-popup-menu hidden">
     <div class="popup-menu-header">
@@ -647,17 +749,20 @@
 
   <!-- Back to Top Button -->
   <button id="back-to-top-btn" class="back-to-top-btn hidden" aria-label="Back to Top">
-    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15"></polyline>
     </svg>
   </button>
 
   <!-- Shortcuts Modal -->
-  <div id="shortcuts-modal" class="modal shortcuts-modal" role="dialog" aria-modal="true" aria-labelledby="shortcuts-heading">
+  <div id="shortcuts-modal" class="modal shortcuts-modal" role="dialog" aria-modal="true"
+    aria-labelledby="shortcuts-heading">
     <div id="shortcuts-backdrop" class="modal-backdrop"></div>
     <div class="modal-content shortcuts-card">
       <button id="shortcuts-close-btn" class="icon-btn shortcuts-close-btn" aria-label="Close Shortcuts">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round">
           <line x1="18" y1="6" x2="6" y2="18"></line>
           <line x1="6" y1="6" x2="18" y2="18"></line>
         </svg>
@@ -666,7 +771,8 @@
       <!-- Header with Icon & Subtitle -->
       <div class="shortcuts-header">
         <div class="shortcuts-icon-box">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect>
             <line x1="6" y1="8" x2="6.01" y2="8" stroke-width="3"></line>
             <line x1="10" y1="8" x2="10.01" y2="8" stroke-width="3"></line>
@@ -687,11 +793,12 @@
 
       <!-- Categorized Shortcut Groups -->
       <div class="shortcuts-body">
-        
+
         <!-- Group 1: General Navigation -->
         <div class="shortcut-group">
           <div class="shortcut-group-header">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"></circle>
               <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
             </svg>
@@ -724,7 +831,8 @@
         <!-- Group 2: Anime Explorer -->
         <div class="shortcut-group">
           <div class="shortcut-group-header">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
               <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
               <line x1="7" y1="2" x2="7" y2="22"></line>
               <line x1="17" y1="2" x2="17" y2="22"></line>
@@ -759,7 +867,8 @@
         <!-- Group 3: Media & System -->
         <div class="shortcut-group">
           <div class="shortcut-group-header">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
               <path d="M9 18V5l12-2v13"></path>
               <circle cx="6" cy="18" r="3"></circle>
               <circle cx="18" cy="16" r="3"></circle>
@@ -792,7 +901,8 @@
       <div class="shortcuts-footer">
         <div class="shortcuts-tip">
           <span class="tip-badge">TIP</span>
-          <span class="tip-text">Press <kbd class="kbd-mini">Esc</kbd> or click outside anytime to dismiss this overlay.</span>
+          <span class="tip-text">Press <kbd class="kbd-mini">Esc</kbd> or click outside anytime to dismiss this
+            overlay.</span>
         </div>
       </div>
 
@@ -804,4 +914,5 @@
   <script src="script.js"></script>
   <script src="admin.js"></script>
 </body>
+
 </html>

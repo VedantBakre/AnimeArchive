@@ -367,7 +367,7 @@
             <div id="poster-dots" class="poster-dots">
               <!-- Dots generated dynamically -->
             </div>
-            <div class="modal-poster-actions">
+            <div id="modal-poster-actions" class="modal-poster-actions">
               <button id="modal-read-desc-btn" class="modal-action-btn read-desc-btn hidden" type="button"
                 aria-label="Read Anime Synopsis">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
@@ -386,6 +386,16 @@
                 </svg>
                 <span>Watch Guide</span>
                 <span id="modal-guide-badge" class="guide-count-badge">0</span>
+              </button>
+              <button id="modal-links-btn" class="modal-action-btn links-btn hidden" type="button"
+                aria-label="Open Useful Links">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+                <span>Links</span>
+                <span id="modal-links-badge" class="guide-count-badge">0</span>
               </button>
             </div>
           </div>
@@ -476,6 +486,13 @@
               </svg>
               <span>Watch Guide</span>
             </button>
+            <button id="tab-btn-links" class="companion-tab-btn" type="button">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+              <span>Links</span>
+            </button>
           </div>
           <button id="desc-close-btn" class="icon-btn desc-close-btn" aria-label="Close Panel">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
@@ -498,6 +515,13 @@
           <div class="watch-guide-container">
             <div id="watch-guide-summary" class="watch-guide-summary"></div>
             <div id="watch-guide-timeline" class="subway-timeline"></div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Useful Links & Favorite Tracks -->
+        <div id="tab-content-links" class="companion-tab-content">
+          <div class="links-panel-container">
+            <div id="links-list" class="links-list"></div>
           </div>
         </div>
       </div>

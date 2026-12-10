@@ -148,7 +148,39 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/372058",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt5311514/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21519",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/32281",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/your-name-2016",
+        "note": null
+      }
+    ]
   },
   {
     "id": 2,
@@ -180,7 +212,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/916224",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt16428256/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/142770",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/50594",
+        "note": null
+      }
+    ]
   },
   {
     "id": 3,
@@ -211,7 +269,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/504253",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt7236034/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/99750",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/36098",
+        "note": null
+      }
+    ]
   },
   {
     "id": 4,
@@ -243,7 +327,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/568160",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9426210/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/106286",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/38826",
+        "note": null
+      }
+    ]
   },
   {
     "id": 5,
@@ -273,7 +383,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/198375",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2591814/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/16782",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/16782",
+        "note": null
+      }
+    ]
   },
   {
     "id": 6,
@@ -305,7 +441,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/110070",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt13103134/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/124080",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/42897",
+        "note": null
+      }
+    ]
   },
   {
     "id": 7,
@@ -398,6 +560,32 @@ const animeList = [
         "duration": "3 Movies",
         "notes": "The grand theatrical trilogy finale covering the final battle with Muzan."
       }
+    ],
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/85937",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9335498/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/101922",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/38000",
+        "note": null
+      }
     ]
   },
   {
@@ -431,7 +619,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/61663",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3895150/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20665",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/23273",
+        "note": null
+      }
+    ]
   },
   {
     "id": 9,
@@ -463,7 +677,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/916192",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt17382524/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/142769",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/50593",
+        "note": null
+      }
+    ]
   },
   {
     "id": 10,
@@ -494,7 +734,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/530079",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9193612/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/105018",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/38594",
+        "note": null
+      }
+    ]
   },
   {
     "id": 11,
@@ -524,7 +790,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/38142",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0983213/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/1689",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/1689",
+        "note": null
+      }
+    ]
   },
   {
     "id": 12,
@@ -608,6 +900,32 @@ const animeList = [
         "duration": "Upcoming 2026",
         "notes": "Covers Light Novel Vol 13. Continuation of the University Arc."
       }
+    ],
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/82739",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt8993398/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/101291",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/37450",
+        "note": null
+      }
     ]
   },
   {
@@ -640,7 +958,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/123249",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt15765670/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/132405",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/48736",
+        "note": null
+      }
+    ]
   },
   {
     "id": 14,
@@ -671,7 +1015,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/92321",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2061702/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/10408",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/10408",
+        "note": null
+      }
+    ]
   },
   {
     "id": 15,
@@ -704,7 +1074,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/240411",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt30217403/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/171018",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/57334",
+        "note": null
+      }
+    ]
   },
   {
     "id": 16,
@@ -736,7 +1132,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/1575337",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt38872297/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/201903",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/62896",
+        "note": null
+      }
+    ]
   },
   {
     "id": 17,
@@ -766,7 +1188,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/874743",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt15439344/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/139310",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/49834",
+        "note": null
+      }
+    ]
   },
   {
     "id": 18,
@@ -796,7 +1244,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/874745",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt15450826/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/139311",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/49835",
+        "note": null
+      }
+    ]
   },
   {
     "id": 19,
@@ -829,7 +1303,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/105248",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt12590266/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/120377",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/42310",
+        "note": null
+      }
+    ]
   },
   {
     "id": 20,
@@ -863,7 +1363,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/94605",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt11126994/",
+        "note": null
+      }
+    ]
   },
   {
     "id": 21,
@@ -894,7 +1408,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/378064",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt5323662/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20954",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/28851",
+        "note": null
+      }
+    ]
   },
   {
     "id": 22,
@@ -923,7 +1463,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/12477",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0095327/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/578",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/578",
+        "note": null
+      }
+    ]
   },
   {
     "id": 23,
@@ -954,7 +1520,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20968",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/28725",
+        "note": null
+      }
+    ]
   },
   {
     "id": 24,
@@ -1043,6 +1623,32 @@ const animeList = [
         "duration": "2 Specials (145 mins)",
         "notes": "The Rumbling & epic series conclusion."
       }
+    ],
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/1429",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2560140/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/16498",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/16498",
+        "note": null
+      }
     ]
   },
   {
@@ -1074,7 +1680,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/61408",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3104236/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/16067",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/16067",
+        "note": null
+      }
+    ]
   },
   {
     "id": 26,
@@ -1105,7 +1737,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/65329",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2340841/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/12189",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/12189",
+        "note": null
+      }
+    ]
   },
   {
     "id": 27,
@@ -1137,7 +1795,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/76121",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt7865090/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/99423",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/35849",
+        "note": null
+      }
+    ]
   },
   {
     "id": 28,
@@ -1209,6 +1893,20 @@ const animeList = [
         "duration": "16 Episodes",
         "notes": "Water City Priestella and Sin Archbishops invasion."
       }
+    ],
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21355",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/31240",
+        "note": null
+      }
     ]
   },
   {
@@ -1240,7 +1938,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/431819",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt6317962/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/97908",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/34498",
+        "note": null
+      }
+    ]
   },
   {
     "id": 30,
@@ -1271,7 +1995,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/604605",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9418812/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/106240",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/38816",
+        "note": null
+      }
+    ]
   },
   {
     "id": 31,
@@ -1301,7 +2051,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/798544",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt15052770/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/130050",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/48171",
+        "note": null
+      }
+    ]
   },
   {
     "id": 32,
@@ -1331,7 +2107,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/1244492",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt31711040/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/174788",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/58125",
+        "note": null
+      }
+    ]
   },
   {
     "id": 33,
@@ -1363,7 +2165,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/88803",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt10233448/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/101348",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/37521",
+        "note": null
+      }
+    ]
   },
   {
     "id": 34,
@@ -1393,7 +2221,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/13916",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0877057/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/1535",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/1535",
+        "note": null
+      }
+    ]
   },
   {
     "id": 35,
@@ -1425,7 +2279,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/24835",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1118804/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/2167",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/2167",
+        "note": null
+      }
+    ]
   },
   {
     "id": 36,
@@ -1455,7 +2335,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/155440",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt26450257/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/143653",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/50796",
+        "note": null
+      }
+    ]
   },
   {
     "id": 37,
@@ -1487,7 +2393,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/220542",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt26743760/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/161645",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/54492",
+        "note": null
+      }
+    ]
   },
   {
     "id": 38,
@@ -1550,6 +2482,32 @@ const animeList = [
         "duration": "TBA",
         "notes": "Announced sequel following the catastrophic aftermath of Shibuya."
       }
+    ],
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/95479",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt12343534/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/113415",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/40748",
+        "note": null
+      }
     ]
   },
   {
@@ -1580,7 +2538,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/9989",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/9989",
+        "note": null
+      }
+    ]
   },
   {
     "id": 40,
@@ -1610,7 +2582,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/230189",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt27497575/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/165790",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/55887",
+        "note": null
+      }
+    ]
   },
   {
     "id": 41,
@@ -1641,7 +2639,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/207347",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt32639706/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/170942",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/57181",
+        "note": null
+      }
+    ]
   },
   {
     "id": 42,
@@ -1672,7 +2696,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/154743",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt19064770/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/143338",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/50739",
+        "note": null
+      }
+    ]
   },
   {
     "id": 43,
@@ -1702,7 +2752,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/1363979",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt21423786/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/153152",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/52578",
+        "note": null
+      }
+    ]
   },
   {
     "id": 44,
@@ -1732,7 +2808,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/139287",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt16231800/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/141949",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/50425",
+        "note": null
+      }
+    ]
   },
   {
     "id": 45,
@@ -1804,6 +2906,32 @@ const animeList = [
         "duration": "96 Mins / 4 Eps",
         "notes": "Direct canon continuation exploring Kaguya and Miyuki's relationship post-festival."
       }
+    ],
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/83121",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9522300/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/101921",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/37999",
+        "note": null
+      }
     ]
   },
   {
@@ -1835,7 +2963,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/42916",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1279024/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/4224",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/4224",
+        "note": null
+      }
+    ]
   },
   {
     "id": 47,
@@ -1866,7 +3020,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/65249",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt5249462/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21234",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/31043",
+        "note": null
+      }
+    ]
   },
   {
     "id": 48,
@@ -1896,7 +3076,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/72517",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt7263328/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/98659",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/35507",
+        "note": null
+      }
+    ]
   },
   {
     "id": 49,
@@ -1926,7 +3132,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/120089",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt13706018/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/140960",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/50265",
+        "note": null
+      }
+    ]
   },
   {
     "id": 50,
@@ -1956,7 +3188,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/235758",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt31131295/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/162804",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/54744",
+        "note": null
+      }
+    ]
   },
   {
     "id": 51,
@@ -1986,7 +3244,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/271607",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt36592690/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/181444",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/59845",
+        "note": null
+      }
+    ]
   },
   {
     "id": 52,
@@ -2018,7 +3302,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/4935",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0347149/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/431",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/431",
+        "note": null
+      }
+    ]
   },
   {
     "id": 53,
@@ -2074,6 +3384,32 @@ const animeList = [
         "duration": "Upcoming",
         "notes": "Canon continuation covering the Bomb Girl (Reze) Arc (Manga Ch. 39–52)."
       }
+    ],
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/114410",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt13616990/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/127230",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/44511",
+        "note": null
+      }
     ]
   },
   {
@@ -2104,7 +3440,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/241535",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt32332831/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/171457",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/57524",
+        "note": null
+      }
+    ]
   },
   {
     "id": 55,
@@ -2134,7 +3496,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/652837",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt12879624/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/113596",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/40787",
+        "note": null
+      }
+    ]
   },
   {
     "id": 56,
@@ -2166,7 +3554,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/284445",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt36988358/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/185407",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/60489",
+        "note": null
+      }
+    ]
   },
   {
     "id": 57,
@@ -2196,7 +3610,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/309974",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt39304754/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/202269",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/62936",
+        "note": null
+      }
+    ]
   },
   {
     "id": 58,
@@ -2227,7 +3667,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/250008",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt41278615/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/169583",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/56735",
+        "note": null
+      }
+    ]
   },
   {
     "id": 59,
@@ -2258,7 +3724,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/285574",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt36056731/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/187260",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/61126",
+        "note": null
+      }
+    ]
   },
   {
     "id": 60,
@@ -2288,7 +3780,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/293697",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt39122671/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/194393",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/61839",
+        "note": null
+      }
+    ]
   },
   {
     "id": 61,
@@ -2318,7 +3836,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/154494",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt16755706/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/143270",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/50709",
+        "note": null
+      }
+    ]
   },
   {
     "id": 62,
@@ -2348,7 +3892,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/223500",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt29605391/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/163270",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/54900",
+        "note": null
+      }
+    ]
   },
   {
     "id": 63,
@@ -2379,7 +3949,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/64246",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1677561/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/8142",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/8142",
+        "note": null
+      }
+    ]
   },
   {
     "id": 64,
@@ -2410,7 +4006,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/116589",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/41457",
+        "note": null
+      }
+    ]
   },
   {
     "id": 65,
@@ -2442,7 +4052,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/85991",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9304350/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/105334",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/38680",
+        "note": null
+      }
+    ]
   },
   {
     "id": 66,
@@ -2473,7 +4109,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/67389",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3105452/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/17895",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/17895",
+        "note": null
+      }
+    ]
   },
   {
     "id": 67,
@@ -2504,7 +4166,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/129",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0245429/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/199",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/199",
+        "note": null
+      }
+    ]
   },
   {
     "id": 68,
@@ -2535,7 +4223,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/117465",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt13911284/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/128893",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/46569",
+        "note": null
+      }
+    ]
   },
   {
     "id": 69,
@@ -2566,7 +4280,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/110420",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2140203/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/12355",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/12355",
+        "note": null
+      }
+    ]
   },
   {
     "id": 70,
@@ -2597,7 +4337,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/61374",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3741634/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20605",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/22319",
+        "note": null
+      }
+    ]
   },
   {
     "id": 71,
@@ -2628,7 +4394,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/63926",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt4508902/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21087",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/30276",
+        "note": null
+      }
+    ]
   },
   {
     "id": 72,
@@ -2659,7 +4451,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/127532",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt21209876/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/151807",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/52299",
+        "note": null
+      }
+    ]
   },
   {
     "id": 73,
@@ -2690,7 +4508,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/46298",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2098220/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/11061",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/11061",
+        "note": null
+      }
+    ]
   },
   {
     "id": 74,
@@ -2722,7 +4566,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/31911",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1355642/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/5114",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/5114",
+        "note": null
+      }
+    ]
   },
   {
     "id": 75,
@@ -2753,7 +4623,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/209867",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt22248376/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/154587",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/52991",
+        "note": null
+      }
+    ]
   },
   {
     "id": 76,
@@ -2782,7 +4678,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/60863",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3398540/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20464",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/20583",
+        "note": null
+      }
+    ]
   },
   {
     "id": 77,
@@ -2812,7 +4734,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/115694",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt15529074/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/127911",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/45613",
+        "note": null
+      }
+    ]
   },
   {
     "id": 78,
@@ -2842,7 +4790,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/69367",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3612626/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20657",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/23277",
+        "note": null
+      }
+    ]
   },
   {
     "id": 79,
@@ -2873,7 +4847,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/46004",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2575684/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/15583",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/15583",
+        "note": null
+      }
+    ]
   },
   {
     "id": 80,
@@ -2905,7 +4905,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/98123",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt11755260/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/114121",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/41094",
+        "note": null
+      }
+    ]
   },
   {
     "id": 81,
@@ -2936,7 +4962,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/281042",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt36269978/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/185939",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/60658",
+        "note": null
+      }
+    ]
   },
   {
     "id": 82,
@@ -2966,7 +5018,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/217407",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt35346400/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/153554",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/52709",
+        "note": null
+      }
+    ]
   },
   {
     "id": 83,
@@ -2997,7 +5075,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/283905",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt38273912/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/187869",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/61186",
+        "note": null
+      }
+    ]
   },
   {
     "id": 84,
@@ -3027,7 +5131,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/224753",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt32552529/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/163623",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/54968",
+        "note": null
+      }
+    ]
   },
   {
     "id": 85,
@@ -3058,7 +5188,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/45501",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2321542/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/14741",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/14741",
+        "note": null
+      }
+    ]
   },
   {
     "id": 86,
@@ -3088,7 +5244,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/290019",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt37532971/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/169580",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/56734",
+        "note": null
+      }
+    ]
   },
   {
     "id": 87,
@@ -3118,7 +5300,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/117120",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt37015024/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/128757",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/46488",
+        "note": null
+      }
+    ]
   },
   {
     "id": 88,
@@ -3148,7 +5356,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/62640",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3115338/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/18897",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/18897",
+        "note": null
+      }
+    ]
   },
   {
     "id": 89,
@@ -3179,7 +5413,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/615165",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt10981202/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/108577",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/39569",
+        "note": null
+      }
+    ]
   },
   {
     "id": 90,
@@ -3210,7 +5470,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/12924",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0381348/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/433",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/433",
+        "note": null
+      }
+    ]
   },
   {
     "id": 91,
@@ -3241,7 +5527,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/66941",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt5857720/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21049",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/30015",
+        "note": null
+      }
+    ]
   },
   {
     "id": 92,
@@ -3271,7 +5583,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/37797",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0113824/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/585",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/585",
+        "note": null
+      }
+    ]
   },
   {
     "id": 93,
@@ -3303,7 +5641,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/14069",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0808506/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/2236",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/2236",
+        "note": null
+      }
+    ]
   },
   {
     "id": 94,
@@ -3333,7 +5697,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/61223",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3742982/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20613",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/22199",
+        "note": null
+      }
+    ]
   },
   {
     "id": 95,
@@ -3363,7 +5753,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21677",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/32878",
+        "note": null
+      }
+    ]
   },
   {
     "id": 96,
@@ -3395,7 +5799,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/357786",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3138698/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/9260",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/9260",
+        "note": null
+      }
+    ]
   },
   {
     "id": 97,
@@ -3426,7 +5856,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/61695",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3114376/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/18153",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/18153",
+        "note": null
+      }
+    ]
   },
   {
     "id": 98,
@@ -3456,7 +5912,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/42253",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1410218/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/5680",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/5680",
+        "note": null
+      }
+    ]
   },
   {
     "id": 99,
@@ -3486,7 +5968,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/68854",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1745240/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/6045",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/6045",
+        "note": null
+      }
+    ]
   },
   {
     "id": 100,
@@ -3517,7 +6025,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/717787",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt38266673/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/163788",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/60020",
+        "note": null
+      }
+    ]
   },
   {
     "id": 101,
@@ -3547,7 +6081,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/71013",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt6740188/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/97903",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/34494",
+        "note": null
+      }
+    ]
   },
   {
     "id": 102,
@@ -3577,7 +6137,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/87432",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9883676/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/103900",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/38186",
+        "note": null
+      }
+    ]
   },
   {
     "id": 103,
@@ -3608,7 +6194,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/42942",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1639109/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/6547",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/6547",
+        "note": null
+      }
+    ]
   },
   {
     "id": 104,
@@ -3639,7 +6251,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/97525",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt12063450/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/114535",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/41025",
+        "note": null
+      }
+    ]
   },
   {
     "id": 105,
@@ -3669,7 +6307,27 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt31039081/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/206819",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/63366",
+        "note": null
+      }
+    ]
   },
   {
     "id": 106,
@@ -3699,7 +6357,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/214651",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt28278738/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/157397",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/53632",
+        "note": null
+      }
+    ]
   },
   {
     "id": 107,
@@ -3730,7 +6414,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/movie/212167",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2981768/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/12477",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/12477",
+        "note": null
+      }
+    ]
   },
   {
     "id": 108,
@@ -3761,7 +6471,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/79166",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt8086718/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/100922",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/37105",
+        "note": null
+      }
+    ]
   },
   {
     "id": 109,
@@ -3793,7 +6529,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/101316",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/37497",
+        "note": null
+      }
+    ]
   },
   {
     "id": 110,
@@ -3823,7 +6573,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/94359",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt12728882/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/109287",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/39790",
+        "note": null
+      }
+    ]
   },
   {
     "id": 111,
@@ -3854,7 +6630,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/75865",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt7808344/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/99468",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/35860",
+        "note": null
+      }
+    ]
   },
   {
     "id": 112,
@@ -3886,7 +6688,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/60834",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3257166/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20457",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/20787",
+        "note": null
+      }
+    ]
   },
   {
     "id": 113,
@@ -3917,7 +6745,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/207327",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/63423",
+        "note": null
+      }
+    ]
   },
   {
     "id": 114,
@@ -3949,7 +6791,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/46671",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2069441/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/10620",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/10620",
+        "note": null
+      }
+    ]
   },
   {
     "id": 115,
@@ -3981,7 +6849,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/68096",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt6912372/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21871",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/33589",
+        "note": null
+      }
+    ]
   },
   {
     "id": 116,
@@ -4012,7 +6906,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/278043",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt36034547/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/184951",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/60371",
+        "note": null
+      }
+    ]
   },
   {
     "id": 117,
@@ -4042,7 +6962,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/309163",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt39443176/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/199588",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/62604",
+        "note": null
+      }
+    ]
   },
   {
     "id": 118,
@@ -4073,7 +7019,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/78457",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt8254880/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/99578",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/35968",
+        "note": null
+      }
+    ]
   },
   {
     "id": 119,
@@ -4105,7 +7077,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/239764",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt30970523/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/170938",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/57217",
+        "note": null
+      }
+    ]
   },
   {
     "id": 120,
@@ -4135,7 +7133,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/67126",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt5059866/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20987",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/28825",
+        "note": null
+      }
+    ]
   },
   {
     "id": 121,
@@ -4165,7 +7189,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/201514",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/62876",
+        "note": null
+      }
+    ]
   },
   {
     "id": 122,
@@ -4196,7 +7234,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/62564",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt4384306/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20912",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/27989",
+        "note": null
+      }
+    ]
   },
   {
     "id": 123,
@@ -4226,7 +7290,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/48561",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2560604/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/16417",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/16417",
+        "note": null
+      }
+    ]
   },
   {
     "id": 124,
@@ -4256,7 +7346,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/200732",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt21844706/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/148098",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/51705",
+        "note": null
+      }
+    ]
   },
   {
     "id": 125,
@@ -4288,7 +7404,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/65676",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt2703720/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/14813",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/14813",
+        "note": null
+      }
+    ]
   },
   {
     "id": 126,
@@ -4320,7 +7462,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/84669",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt9584920/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/103572",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/38101",
+        "note": null
+      }
+    ]
   },
   {
     "id": 127,
@@ -4351,7 +7519,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/106519",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt13198632/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/114232",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/40938",
+        "note": null
+      }
+    ]
   },
   {
     "id": 128,
@@ -4381,7 +7575,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/239214",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt29899598/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/165855",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/55597",
+        "note": null
+      }
+    ]
   },
   {
     "id": 129,
@@ -4411,7 +7631,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/218263",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt28265657/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/160188",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/54234",
+        "note": null
+      }
+    ]
   },
   {
     "id": 130,
@@ -4442,7 +7688,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/123876",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt14626352/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/133965",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/48926",
+        "note": null
+      }
+    ]
   },
   {
     "id": 131,
@@ -4473,7 +7745,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/100049",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt12311976/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/116267",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/41389",
+        "note": null
+      }
+    ]
   },
   {
     "id": 132,
@@ -4504,7 +7802,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/66958",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt5839732/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21647",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/32729",
+        "note": null
+      }
+    ]
   },
   {
     "id": 133,
@@ -4534,7 +7858,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/72091",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3294136/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/19769",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/19769",
+        "note": null
+      }
+    ]
   },
   {
     "id": 134,
@@ -4564,7 +7914,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/285933",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt38980445/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/187942",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/61211",
+        "note": null
+      }
+    ]
   },
   {
     "id": 135,
@@ -4595,7 +7971,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/238848",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt31940008/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/156023",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/53434",
+        "note": null
+      }
+    ]
   },
   {
     "id": 136,
@@ -4627,7 +8029,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/216074",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt31141567/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/158559",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/53802",
+        "note": null
+      }
+    ]
   },
   {
     "id": 137,
@@ -4657,7 +8085,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/230059",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt30024091/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/166794",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/55866",
+        "note": null
+      }
+    ]
   },
   {
     "id": 138,
@@ -4688,7 +8142,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/304820",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt39122552/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/201817",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/62893",
+        "note": null
+      }
+    ]
   },
   {
     "id": 139,
@@ -4718,7 +8198,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/287591",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt37246098/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/192507",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/61663",
+        "note": null
+      }
+    ]
   },
   {
     "id": 140,
@@ -4748,7 +8254,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/320909",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt39394153/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/205909",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/63293",
+        "note": null
+      }
+    ]
   },
   {
     "id": 141,
@@ -4777,7 +8309,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/67048",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt3660104/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/20722",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/22789",
+        "note": null
+      }
+    ]
   },
   {
     "id": 142,
@@ -4807,7 +8365,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/65336",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt6074794/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/21366",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/31646",
+        "note": null
+      }
+    ]
   },
   {
     "id": 143,
@@ -4839,7 +8423,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/26867",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt0807832/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/457",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/457",
+        "note": null
+      }
+    ]
   },
   {
     "id": 144,
@@ -4870,7 +8480,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/76059",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt7836688/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/99426",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/35839",
+        "note": null
+      }
+    ]
   },
   {
     "id": 145,
@@ -4902,7 +8538,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/36243",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt1847445/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/7785",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/7785",
+        "note": null
+      }
+    ]
   },
   {
     "id": 146,
@@ -4933,7 +8595,33 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "TMDB",
+        "title": "TMDB",
+        "url": "https://www.themoviedb.org/tv/213181",
+        "note": null
+      },
+      {
+        "platform": "IMDb",
+        "title": "IMDb",
+        "url": "https://www.imdb.com/title/tt23029874/",
+        "note": null
+      },
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/155963",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/53421",
+        "note": null
+      }
+    ]
   },
   {
     "id": 147,
@@ -4962,7 +8650,21 @@ const animeList = [
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,
-    "watchGuide": null
+    "watchGuide": null,
+    "links": [
+      {
+        "platform": "AniList",
+        "title": "AniList",
+        "url": "https://anilist.co/anime/211331",
+        "note": null
+      },
+      {
+        "platform": "MyAnimeList",
+        "title": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/64102",
+        "note": null
+      }
+    ]
   }
 ];
 

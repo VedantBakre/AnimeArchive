@@ -157,6 +157,32 @@ if 'WatchGuides' in wb.sheetnames:
             })
     print(f"[Info] Loaded watch guides for {len(watch_guides_by_anime)} anime franchises.")
 
+# --- Parse Links sheet ---
+links_by_anime = {}
+if 'Links' in wb.sheetnames:
+    lnk_sheet = wb['Links']
+    lnk_rows = list(lnk_sheet.iter_rows(values_only=True))
+    if len(lnk_rows) > 1:
+        lnk_headers = [c for c in lnk_rows[0] if c is not None]
+        LNK_HEADER_TO_COL = {str(h).strip(): i for i, h in enumerate(lnk_headers)}
+        for row in lnk_rows[1:]:
+            if not row or not row[0]:
+                continue
+            anime_title = str(row[LNK_HEADER_TO_COL.get('Anime Name', 0)]).strip()
+            platform_val = norm(row[LNK_HEADER_TO_COL.get('Platform', 1)]) if LNK_HEADER_TO_COL.get('Platform', 1) < len(row) else ''
+            title_val = norm(row[LNK_HEADER_TO_COL.get('Title', 2)]) if LNK_HEADER_TO_COL.get('Title', 2) < len(row) else ''
+            url_val = norm(row[LNK_HEADER_TO_COL.get('URL', 3)]) if LNK_HEADER_TO_COL.get('URL', 3) < len(row) else ''
+            note_val = norm(row[LNK_HEADER_TO_COL.get('Note', 4)]) if LNK_HEADER_TO_COL.get('Note', 4) < len(row) else ''
+            if not url_val:
+                continue
+            links_by_anime.setdefault(anime_title, []).append({
+                "platform": platform_val or "Web",
+                "title": title_val or platform_val or "Link",
+                "url": url_val,
+                "note": note_val if note_val else None
+            })
+    print(f"[Info] Loaded external links for {len(links_by_anime)} anime titles.")
+
 # Track which Excel cells need to be updated (row_number → {field: value})
 excel_writebacks = {}
 # Build fresh snapshot for this compile
@@ -331,7 +357,8 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
         "moviesCount": movies_count if movies_count > 0 else None,
         "ovasCount": ovas_count if ovas_count > 0 else None,
         "specialsCount": specials_count if specials_count > 0 else None,
-        "watchGuide": anime_guide if len(anime_guide) > 0 else None
+        "watchGuide": anime_guide if len(anime_guide) > 0 else None,
+        "links": links_by_anime.get(name) if links_by_anime.get(name) else None
     })
 
 # --- Step 4: Write admin changes back to Excel ---
@@ -468,7 +495,8 @@ if orphan_entries_from_js:
             "moviesCount": movies_count if movies_count and movies_count > 0 else None,
             "ovasCount": ovas_count if ovas_count and ovas_count > 0 else None,
             "specialsCount": specials_count if specials_count and specials_count > 0 else None,
-            "watchGuide": anime_guide if anime_guide and len(anime_guide) > 0 else None
+            "watchGuide": anime_guide if anime_guide and len(anime_guide) > 0 else None,
+            "links": links_by_anime.get(name, orphan.get('links'))
         })
         
         # Add to snapshot

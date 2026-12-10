@@ -84,16 +84,22 @@ document.addEventListener('DOMContentLoaded', () => {
     modalMetaDirector: document.getElementById('modal-meta-director'),
     modalGenresContainer: document.getElementById('modal-genres-container'),
     modalThoughtsText: document.getElementById('modal-thoughts-text'),
+    modalPosterActions: document.getElementById('modal-poster-actions'),
     modalReadDescBtn: document.getElementById('modal-read-desc-btn'),
     modalWatchGuideBtn: document.getElementById('modal-watch-guide-btn'),
     modalGuideBadge: document.getElementById('modal-guide-badge'),
+    modalLinksBtn: document.getElementById('modal-links-btn'),
+    modalLinksBadge: document.getElementById('modal-links-badge'),
     modalDescPanel: document.getElementById('modal-desc-panel'),
     tabBtnSynopsis: document.getElementById('tab-btn-synopsis'),
     tabBtnGuide: document.getElementById('tab-btn-guide'),
+    tabBtnLinks: document.getElementById('tab-btn-links'),
     tabContentSynopsis: document.getElementById('tab-content-synopsis'),
     tabContentGuide: document.getElementById('tab-content-guide'),
+    tabContentLinks: document.getElementById('tab-content-links'),
     watchGuideSummary: document.getElementById('watch-guide-summary'),
     watchGuideTimeline: document.getElementById('watch-guide-timeline'),
+    linksList: document.getElementById('links-list'),
     descCloseBtn: document.getElementById('desc-close-btn'),
     modalDescText: document.getElementById('modal-desc-text'),
     
@@ -719,19 +725,87 @@ document.addEventListener('DOMContentLoaded', () => {
     return `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>`;
   }
 
-  // Switch between Synopsis and Watch Guide tabs in companion panel
+  // Switch between Synopsis, Watch Guide, and Links tabs in companion panel
   function switchCompanionTab(tabName) {
-    if (tabName === 'synopsis') {
-      if (DOM.tabBtnSynopsis) DOM.tabBtnSynopsis.classList.add('active');
-      if (DOM.tabBtnGuide) DOM.tabBtnGuide.classList.remove('active');
-      if (DOM.tabContentSynopsis) DOM.tabContentSynopsis.classList.add('active');
-      if (DOM.tabContentGuide) DOM.tabContentGuide.classList.remove('active');
-    } else if (tabName === 'guide') {
-      if (DOM.tabBtnGuide) DOM.tabBtnGuide.classList.add('active');
-      if (DOM.tabBtnSynopsis) DOM.tabBtnSynopsis.classList.remove('active');
-      if (DOM.tabContentGuide) DOM.tabContentGuide.classList.add('active');
-      if (DOM.tabContentSynopsis) DOM.tabContentSynopsis.classList.remove('active');
+    const tabs = [
+      { key: 'synopsis', btn: DOM.tabBtnSynopsis, content: DOM.tabContentSynopsis },
+      { key: 'guide', btn: DOM.tabBtnGuide, content: DOM.tabContentGuide },
+      { key: 'links', btn: DOM.tabBtnLinks, content: DOM.tabContentLinks },
+    ];
+    tabs.forEach(({ key, btn, content }) => {
+      const isActive = key === tabName;
+      if (btn) btn.classList.toggle('active', isActive);
+      if (content) content.classList.toggle('active', isActive);
+    });
+  }
+
+  function toggleCompanionDrawerTab(tabName) {
+    const contentMap = {
+      synopsis: DOM.tabContentSynopsis,
+      guide: DOM.tabContentGuide,
+      links: DOM.tabContentLinks,
+    };
+    const isOpen = DOM.modalDescPanel.classList.contains('open');
+    const isTabActive = contentMap[tabName] && contentMap[tabName].classList.contains('active');
+    if (isOpen && isTabActive) {
+      DOM.modalDescPanel.classList.remove('open');
+    } else {
+      switchCompanionTab(tabName);
+      DOM.modalDescPanel.classList.add('open');
     }
+  }
+
+  // Platform metadata for styled link cards
+  const PLATFORM_META = {
+    tmdb: { abbr: 'TMDB', sub: 'Posters, backdrops & cast' },
+    imdb: { abbr: 'IMDb', sub: 'Ratings, reviews & trivia' },
+    anilist: { abbr: 'AL', sub: 'Stats, staff & relations' },
+    myanimelist: { abbr: 'MAL', sub: 'Scores, episodes & list' },
+    moctale: { abbr: 'MOC', sub: 'Moctale community page' },
+    track: { abbr: '♪', sub: 'Favorite OST / Opening', isTrack: true },
+  };
+
+  function renderLinksTab(anime) {
+    if (!DOM.linksList) return;
+    DOM.linksList.innerHTML = '';
+
+    const links = Array.isArray(anime.links) ? anime.links : [];
+    if (links.length === 0) {
+      DOM.linksList.innerHTML = '<p style="color:var(--text-secondary);font-size:0.88rem;text-align:center;padding:24px 0;">No links added for this title yet.</p>';
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    links.forEach(item => {
+      const url = (item.url || '').trim();
+      if (!/^https?:\/\//i.test(url)) return;
+
+      const platformKey = (item.platform || '').toLowerCase().replace(/[^a-z]/g, '');
+      const meta = PLATFORM_META[platformKey] || { abbr: 'WEB', sub: 'External resource' };
+      const title = item.title || item.platform || 'External Link';
+      const subtitle = item.note || meta.sub;
+
+      const a = document.createElement('a');
+      a.className = `link-card${meta.isTrack ? ' link-track' : ''}`;
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.innerHTML = `
+        <span class="link-icon-badge">${escapeHtml(meta.abbr)}</span>
+        <span class="link-card-info">
+          <span class="link-card-title">${escapeHtml(title)}</span>
+          <span class="link-card-sub">${escapeHtml(subtitle)}</span>
+        </span>
+        <svg class="link-external-arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+          <polyline points="15 3 21 3 21 9"></polyline>
+          <line x1="10" y1="14" x2="21" y2="3"></line>
+        </svg>
+      `;
+      frag.appendChild(a);
+    });
+
+    DOM.linksList.appendChild(frag);
   }
 
   // Render Subway Line Watch Order Timeline
@@ -899,6 +973,32 @@ document.addEventListener('DOMContentLoaded', () => {
     } else {
       if (DOM.modalWatchGuideBtn) DOM.modalWatchGuideBtn.classList.add('hidden');
       if (DOM.tabBtnGuide) DOM.tabBtnGuide.classList.add('hidden');
+    }
+
+    // Useful Links & Favorite Tracks
+    const validLinks = Array.isArray(anime.links) ? anime.links.filter(l => /^https?:\/\//i.test((l.url || '').trim())) : [];
+    const hasLinks = validLinks.length > 0;
+    if (hasLinks) {
+      if (DOM.modalLinksBtn) DOM.modalLinksBtn.classList.remove('hidden');
+      if (DOM.modalLinksBadge) DOM.modalLinksBadge.textContent = validLinks.length;
+      if (DOM.tabBtnLinks) DOM.tabBtnLinks.classList.remove('hidden');
+      renderLinksTab(anime);
+    } else {
+      if (DOM.modalLinksBtn) DOM.modalLinksBtn.classList.add('hidden');
+      if (DOM.tabBtnLinks) DOM.tabBtnLinks.classList.add('hidden');
+    }
+
+    // 2+1 layout when all 3 buttons (Synopsis + Watch Guide + Links) are visible
+    if (DOM.modalPosterActions) {
+      DOM.modalPosterActions.classList.toggle('three-actions', Boolean(anime.description) && hasWatchGuide && hasLinks);
+    }
+
+    // Ensure active tab is valid for the current anime
+    if (!hasWatchGuide && DOM.tabContentGuide && DOM.tabContentGuide.classList.contains('active')) {
+      switchCompanionTab('synopsis');
+    } else if (!hasLinks && DOM.tabContentLinks && DOM.tabContentLinks.classList.contains('active')) {
+      switchCompanionTab('synopsis');
+    } else if (!hasWatchGuide && !hasLinks) {
       switchCompanionTab('synopsis');
     }
 
@@ -1097,28 +1197,14 @@ document.addEventListener('DOMContentLoaded', () => {
   DOM.modalCloseBtn.addEventListener('click', closeDetailModal);
   DOM.modalBackdrop.addEventListener('click', closeDetailModal);
   
-  DOM.modalReadDescBtn.addEventListener('click', () => {
-    const isOpen = DOM.modalDescPanel.classList.contains('open');
-    const isSynopsisActive = DOM.tabContentSynopsis && DOM.tabContentSynopsis.classList.contains('active');
-    if (isOpen && isSynopsisActive) {
-      DOM.modalDescPanel.classList.remove('open');
-    } else {
-      switchCompanionTab('synopsis');
-      DOM.modalDescPanel.classList.add('open');
-    }
-  });
+  DOM.modalReadDescBtn.addEventListener('click', () => toggleCompanionDrawerTab('synopsis'));
 
   if (DOM.modalWatchGuideBtn) {
-    DOM.modalWatchGuideBtn.addEventListener('click', () => {
-      const isOpen = DOM.modalDescPanel.classList.contains('open');
-      const isGuideActive = DOM.tabContentGuide && DOM.tabContentGuide.classList.contains('active');
-      if (isOpen && isGuideActive) {
-        DOM.modalDescPanel.classList.remove('open');
-      } else {
-        switchCompanionTab('guide');
-        DOM.modalDescPanel.classList.add('open');
-      }
-    });
+    DOM.modalWatchGuideBtn.addEventListener('click', () => toggleCompanionDrawerTab('guide'));
+  }
+
+  if (DOM.modalLinksBtn) {
+    DOM.modalLinksBtn.addEventListener('click', () => toggleCompanionDrawerTab('links'));
   }
 
   if (DOM.tabBtnSynopsis) {
@@ -1126,6 +1212,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   if (DOM.tabBtnGuide) {
     DOM.tabBtnGuide.addEventListener('click', () => switchCompanionTab('guide'));
+  }
+  if (DOM.tabBtnLinks) {
+    DOM.tabBtnLinks.addEventListener('click', () => switchCompanionTab('links'));
   }
 
   DOM.descCloseBtn.addEventListener('click', () => {

@@ -8682,6 +8682,10 @@ const lofiPlaylist = [
     "file": "assets/music/lofi/lofi-rain.m4a"
   },
   {
+    "title": "Sparkle (Your Name) (Instrumental) — Kohto",
+    "file": "assets/music/lofi/sparkle (your name) (Instrumental) - KOHTO.m4a"
+  },
+  {
     "title": "Under The Bridge",
     "file": "assets/music/lofi/under-the-bridge.m4a"
   }

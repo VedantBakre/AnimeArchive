@@ -44,6 +44,8 @@
 
   <!-- Background Sakura Canvas -->
   <canvas id="sakura-canvas"></canvas>
+  <!-- Your Name: Tiamat Comet Cursor Canvas -->
+  <canvas id="comet-canvas" class="comet-canvas" aria-hidden="true"></canvas>
 
   <!-- Atmosphere Fullscreen Video Backdrop -->
   <div id="atmosphere-overlay" class="atmosphere-overlay">
@@ -410,6 +412,16 @@
               <div class="modal-title-row">
                 <h2 id="modal-anime-name" class="modal-anime-name">Anime Title</h2>
                 <span id="modal-fav-heart" class="modal-fav-heart">❤</span>
+                <button id="modal-comet-btn" class="modal-comet-btn hidden" type="button"
+                  aria-label="Toggle Tiamat Comet Easter Egg" title="☄ Kimi no Na wa.">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 3L10 14"></path>
+                    <path d="M16 3L8 11"></path>
+                    <path d="M21 8L13 16"></path>
+                    <circle cx="7.5" cy="16.5" r="3.5" fill="currentColor"></circle>
+                  </svg>
+                </button>
               </div>
               <p id="modal-anime-jp-name" class="modal-anime-jp-name">Japanese Name</p>
             </div>
@@ -774,6 +786,12 @@
   <!-- Audio Elements -->
   <audio id="lofi-audio-player"></audio>
   <audio id="ambience-audio-player" loop></audio>
+
+  <!-- Your Name Easter Egg Exit Pill -->
+  <button id="comet-exit-pill" class="comet-exit-pill" type="button" aria-label="Turn off Comet Mode">
+    <span class="comet-exit-orb" aria-hidden="true"></span>
+    <span>Tiamat Comet • Exit</span>
+  </button>
 
   <!-- Back to Top Button -->
   <button id="back-to-top-btn" class="back-to-top-btn hidden" aria-label="Back to Top">

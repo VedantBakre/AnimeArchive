@@ -4,7 +4,7 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  
+
   // --- 1. Global State Management ---
   const state = {
     theme: 'light',          // 'light' | 'dark'
@@ -35,13 +35,13 @@ document.addEventListener('DOMContentLoaded', () => {
     body: document.body,
     appContainer: document.getElementById('app-container'),
     sakuraCanvas: document.getElementById('sakura-canvas'),
-    
+
     // Header
     time: document.getElementById('header-time'),
     date: document.getElementById('header-date'),
     settingsBtn: document.getElementById('settings-btn'),
     settingsPanel: document.getElementById('settings-panel'),
-    
+
     // Stats Dashboard
     statEntries: document.getElementById('stat-entries'),
     statTotal: document.getElementById('stat-total'),
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
     statRating: document.getElementById('stat-rating'),
     statHours: document.getElementById('stat-hours'),
     statGenre: document.getElementById('stat-genre'),
-    
+
     // Search & Filters
     searchBox: document.getElementById('search-box'),
     searchClearBtn: document.getElementById('search-clear-btn'),
@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
     sortSelect: document.getElementById('sort-select'),
     animeGrid: document.getElementById('anime-grid'),
     noResults: document.getElementById('no-results'),
-    
+
     // Detail Modal
     detailModal: document.getElementById('detail-modal'),
     modalBackdrop: document.getElementById('modal-backdrop'),
@@ -73,6 +73,8 @@ document.addEventListener('DOMContentLoaded', () => {
     modalAnimeName: document.getElementById('modal-anime-name'),
     modalAnimeJpName: document.getElementById('modal-anime-jp-name'),
     modalFavHeart: document.getElementById('modal-fav-heart'),
+    modalCometBtn: document.getElementById('modal-comet-btn'),
+    cometExitPill: document.getElementById('comet-exit-pill'),
     modalMetaType: document.getElementById('modal-meta-type'),
     modalMetaYear: document.getElementById('modal-meta-year'),
     modalMetaRating: document.getElementById('modal-meta-rating'),
@@ -102,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
     linksList: document.getElementById('links-list'),
     descCloseBtn: document.getElementById('desc-close-btn'),
     modalDescText: document.getElementById('modal-desc-text'),
-    
+
     // Settings Controls
     toggleDarkMode: document.getElementById('toggle-dark-mode'),
     togglePetals: document.getElementById('toggle-petals'),
@@ -110,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
     volumeMusic: document.getElementById('volume-music'),
     toggleSounds: document.getElementById('toggle-sounds'),
     volumeSounds: document.getElementById('volume-sounds'),
-    
+
     // Mini-Player Elements
     miniPlayer: document.getElementById('mini-player'),
     playerToggleBtn: document.getElementById('player-toggle-btn'),
@@ -130,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
     musicSelectBtn: document.getElementById('music-select-btn'),
     atmosSelectBtn: document.getElementById('atmos-select-btn'),
     ambienceSelect: document.getElementById('ambience-select'),
-    
+
     // Dropdowns
     musicDropdown: document.getElementById('music-dropdown'),
     musicDropdownClose: document.getElementById('music-dropdown-close'),
@@ -138,12 +140,12 @@ document.addEventListener('DOMContentLoaded', () => {
     atmosDropdown: document.getElementById('atmos-dropdown'),
     atmosDropdownClose: document.getElementById('atmos-dropdown-close'),
     atmosList: document.getElementById('atmos-list'),
-    
+
     // Atmosphere Mode Elements
     atmosphereOverlay: document.getElementById('atmosphere-overlay'),
     atmosphereVideo: document.getElementById('atmosphere-video'),
     exitAtmosphereBtn: document.getElementById('exit-atmosphere-btn'),
-    
+
     // HTML Audio objects
     lofiAudio: document.getElementById('lofi-audio-player'),
     ambienceAudio: document.getElementById('ambience-audio-player'),
@@ -166,7 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const watchedAnimeNames = new Set(animeList.filter(a => (a.status || '').toLowerCase() === 'watched').map(a => a.name));
   let quotes = allQuotes.filter(q => watchedAnimeNames.has(q.anime));
-  
+
   // Fallback if no watched anime quotes match
   if (quotes.length === 0) {
     quotes = [
@@ -215,28 +217,28 @@ document.addEventListener('DOMContentLoaded', () => {
       li.className = 'custom-select-option';
       li.dataset.value = index;
       li.setAttribute('role', 'option');
-      
+
       const title = document.createElement('span');
       title.className = 'option-title';
       title.textContent = q.anime;
-      
+
       const sub = document.createElement('span');
       sub.className = 'option-subtitle';
       let shortText = q.text.substring(0, 45) + (q.text.length > 45 ? '...' : '');
       sub.textContent = shortText;
-      
+
       li.appendChild(title);
       li.appendChild(sub);
       DOM.quoteSelectDropdown.appendChild(li);
     });
 
     const options = DOM.quoteSelectDropdown.querySelectorAll('.custom-select-option');
-    
+
     function setQuoteSelection(val, isInit = false) {
       options.forEach(opt => opt.classList.remove('selected'));
       const selectedOpt = Array.from(options).find(opt => opt.dataset.value == val);
       if (selectedOpt) selectedOpt.classList.add('selected');
-      
+
       if (val === 'slideshow') {
         DOM.quoteSelectLabel.textContent = 'Slideshow (AutoPlay)';
         if (!isInit) startQuoteRotation();
@@ -300,13 +302,13 @@ document.addEventListener('DOMContentLoaded', () => {
     updateQuoteUI();
     startQuoteRotation();
   }
-  
+
   DOM.heroQuote.style.transition = 'opacity 0.5s ease';
 
   // --- 3. Live Clock Integration ---
   function updateClock() {
     const now = new Date();
-    
+
     // Format Time: HH:MM:SS AM/PM
     let hours = now.getHours();
     const minutes = String(now.getMinutes()).padStart(2, '0');
@@ -314,7 +316,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const ampm = hours >= 12 ? 'PM' : 'AM';
     hours = hours % 12 || 12;
     DOM.time.textContent = `${hours}:${minutes}:${seconds} ${ampm}`;
-    
+
     // Format Date: Day, Month DD, YYYY
     const options = { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' };
     DOM.date.textContent = now.toLocaleDateString('en-US', options);
@@ -327,13 +329,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const total = animeList.length;
     const movies = animeList.filter(a => a.type === 'Movie').length;
     const series = animeList.filter(a => a.type === 'Series').length;
-    
+
     // Average personal rating (myRating) — only for entries that have one
     const personallyRated = animeList.filter(a => a.myRating && parseFloat(a.myRating) > 0);
     const avgRating = personallyRated.length > 0
       ? (personallyRated.reduce((sum, a) => sum + parseFloat(a.myRating), 0) / personallyRated.length).toFixed(1)
       : '-';
-    
+
     // Filter for Watched anime entries
     const watchedAnimes = animeList.filter(a => (a.status || '').toLowerCase() === 'watched');
     const pendingAnimes = total - watchedAnimes.length;
@@ -351,7 +353,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }, 0);
     const hours = Math.round(totalMinutes / 60);
-    
+
     // Top Genre calculation (Watched entries only)
     const genreCounts = {};
     watchedAnimes.forEach(a => {
@@ -444,12 +446,12 @@ document.addEventListener('DOMContentLoaded', () => {
     card.className = 'anime-card';
     card.dataset.id = anime.id;
     // Removed inline animation delay; we use IntersectionObserver for scroll-reveal now.
-    
+
     // Main Poster
-    const posterSrc = anime.posters && anime.posters.length > 0 
-      ? anime.posters[0] 
+    const posterSrc = anime.posters && anime.posters.length > 0
+      ? anime.posters[0]
       : 'assets/posters/placeholder.jpg';
-      
+
     // Rating display (prefer personal, fallback to public, fallback to empty)
     let displayRating = '';
     if (anime.myRating) {
@@ -521,12 +523,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderGrid() {
     DOM.animeGrid.innerHTML = '';
-    
+
     if (filteredAnimeList.length === 0) {
       DOM.noResults.classList.remove('hidden');
       return;
     }
-    
+
     DOM.noResults.classList.add('hidden');
 
     // Preload primary cover posters for first 16 cards for instant pop without bandwidth congestion
@@ -668,10 +670,10 @@ document.addEventListener('DOMContentLoaded', () => {
   function openDetailModal(animeId) {
     const index = filteredAnimeList.findIndex(a => a.id === animeId);
     if (index === -1) return;
-    
+
     state.selectedAnimeIndex = index;
     state.selectedPosterIndex = 0; // Reset poster sub-index when changing anime
-    
+
     const modalBody = DOM.detailModal.querySelector('.modal-body-layout');
     if (modalBody) {
       modalBody.classList.remove('slide-out-left', 'slide-out-right', 'slide-in-from-left', 'slide-in-from-right');
@@ -915,12 +917,18 @@ document.addEventListener('DOMContentLoaded', () => {
     // Header info
     DOM.modalAnimeName.textContent = anime.name;
     DOM.modalAnimeJpName.textContent = anime.japaneseName || '';
-    
+
     // Favorite status
     if (anime.fav) {
       DOM.modalFavHeart.classList.add('active');
     } else {
       DOM.modalFavHeart.classList.remove('active');
+    }
+
+    // Show Tiamat Comet Easter Egg button exclusively on "Your Name"
+    if (DOM.modalCometBtn) {
+      const isYourName = anime.id === 1 || (anime.name || '').trim().toLowerCase() === 'your name';
+      DOM.modalCometBtn.classList.toggle('hidden', !isYourName);
     }
 
     // Metadata grid
@@ -1034,9 +1042,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Capture the intended path at call time to guard against race conditions
     const targetPath = anime.posters[state.selectedPosterIndex];
-    
+
     DOM.modalPosterImg.classList.remove('loaded', 'slide-poster-left', 'slide-poster-right');
-    
+
     if (direction === 'next') {
       DOM.modalPosterImg.classList.add('slide-poster-left');
     } else if (direction === 'prev') {
@@ -1095,7 +1103,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e) e.stopPropagation();
     const anime = filteredAnimeList[state.selectedAnimeIndex];
     if (!anime || !anime.posters || anime.posters.length <= 1) return;
-    
+
     state.selectedPosterIndex = (state.selectedPosterIndex - 1 + anime.posters.length) % anime.posters.length;
     updatePosterGallery('prev');
   }
@@ -1104,7 +1112,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e) e.stopPropagation();
     const anime = filteredAnimeList[state.selectedAnimeIndex];
     if (!anime || !anime.posters || anime.posters.length <= 1) return;
-    
+
     state.selectedPosterIndex = (state.selectedPosterIndex + 1) % anime.posters.length;
     updatePosterGallery('next');
   }
@@ -1231,7 +1239,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Bind detail popup events
   DOM.modalCloseBtn.addEventListener('click', closeDetailModal);
   DOM.modalBackdrop.addEventListener('click', closeDetailModal);
-  
+
   DOM.modalReadDescBtn.addEventListener('click', () => toggleCompanionDrawerTab('synopsis'));
 
   if (DOM.modalWatchGuideBtn) {
@@ -1361,7 +1369,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function playTrack(index) {
     if (index < 0 || index >= lofiPlaylist.length) return;
     state.currentTrackIndex = index;
-    
+
     // Highlight active list item
     const listItems = DOM.musicTrackList.querySelectorAll('li');
     listItems.forEach((li, idx) => {
@@ -1373,7 +1381,7 @@ document.addEventListener('DOMContentLoaded', () => {
     DOM.lofiAudio.src = track.file;
     DOM.playerTrackTitle.textContent = track.title;
     DOM.playerTrackSource.textContent = "Lofi Playlist";
-    
+
     // Slide player up if collapsed
     DOM.miniPlayer.classList.remove('collapsed');
 
@@ -1476,7 +1484,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (DOM.lofiAudio.duration) {
       const pct = (DOM.lofiAudio.currentTime / DOM.lofiAudio.duration) * 100;
       DOM.playerSeek.value = pct;
-      
+
       // Update durations display
       DOM.playerTimeCurrent.textContent = formatTime(DOM.lofiAudio.currentTime);
       DOM.playerTimeTotal.textContent = formatTime(DOM.lofiAudio.duration);
@@ -1499,12 +1507,12 @@ document.addEventListener('DOMContentLoaded', () => {
   DOM.btnPlayPause.addEventListener('click', togglePlayPause);
   DOM.btnNext.addEventListener('click', nextTrack);
   DOM.btnPrev.addEventListener('click', prevTrack);
-  
+
   DOM.btnLoop.addEventListener('click', () => {
     state.isLoop = !state.isLoop;
     updatePlayerUI();
   });
-  
+
   DOM.btnShuffle.addEventListener('click', () => {
     state.isShuffle = !state.isShuffle;
     setupShuffleOrder();
@@ -1544,7 +1552,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const idx = parseInt(val, 10);
       const track = ambiencePlaylist[idx];
       DOM.ambienceAudio.src = track.file;
-      
+
       if (DOM.lofiAudio.src && state.isPlayingMusic) {
         // Play together with music
         DOM.ambienceAudio.play()
@@ -1627,7 +1635,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- 11. Atmosphere Mode Controller ---
   function setAtmosphereMode(atmosId) {
     state.activeAtmosphere = atmosId;
-    
+
     // Update active state class in atmosphere lists
     const items = DOM.atmosList.querySelectorAll('.atmos-item');
     items.forEach(li => {
@@ -1651,7 +1659,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Transition Layout: Fade out grid cards and top headers
         DOM.appContainer.classList.add('fade-out');
         DOM.atmosphereOverlay.classList.add('active');
-        
+
         // Match Accent Color dynamically if defined
         if (atmos.themeColor) {
           document.documentElement.style.setProperty('--accent-color', atmos.themeColor);
@@ -1665,7 +1673,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function exitAtmosphere() {
     state.activeAtmosphere = 'none';
-    
+
     // Reset active dropdown option
     const items = DOM.atmosList.querySelectorAll('.atmos-item');
     items.forEach(li => {
@@ -1683,11 +1691,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // Stop atmosphere video
     DOM.atmosphereVideo.pause();
     DOM.atmosphereVideo.src = '';
-    
+
     // Fade layout back in
     DOM.atmosphereOverlay.classList.remove('active');
     DOM.appContainer.classList.remove('fade-out');
-    
+
     // Stop ambient sound
     DOM.ambienceSelect.value = 'none';
     DOM.ambienceSelect.dispatchEvent(new Event('change'));
@@ -1763,7 +1771,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ctx.save();
       ctx.translate(this.x, this.y);
       ctx.rotate((this.rotation * Math.PI) / 180);
-      
+
       // Draw sakura petal shape
       ctx.beginPath();
       // Pink sakura petal color gradient
@@ -1771,13 +1779,13 @@ document.addEventListener('DOMContentLoaded', () => {
       gradient.addColorStop(0, '#FFCCD5');
       gradient.addColorStop(0.8, '#FFB3C1');
       gradient.addColorStop(1, 'rgba(255, 179, 193, 0)');
-      
+
       ctx.fillStyle = gradient;
-      
+
       // Draw smooth drop petal shape
       ctx.ellipse(0, 0, this.size, this.size * 0.6, 0, 0, Math.PI * 2);
       ctx.fill();
-      
+
       ctx.restore();
     }
   }
@@ -1785,7 +1793,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function resizeCanvas() {
     DOM.sakuraCanvas.width = window.innerWidth;
     DOM.sakuraCanvas.height = window.innerHeight;
-    
+
     // adjust existing active particles
     petalList.forEach(p => {
       p.canvasWidth = DOM.sakuraCanvas.width;
@@ -1796,10 +1804,10 @@ document.addEventListener('DOMContentLoaded', () => {
   function initPetals() {
     const maxPetals = 15; // cozy amount, subtle, not distracting
     petalList = [];
-    
+
     const ctx = DOM.sakuraCanvas.getContext('2d');
     resizeCanvas();
-    
+
     for (let i = 0; i < maxPetals; i++) {
       petalList.push(new SakuraPetal(DOM.sakuraCanvas.width, DOM.sakuraCanvas.height));
     }
@@ -1889,11 +1897,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function applyTheme() {
     const isDark = state.theme === 'dark';
-    
+
     // Add/remove class from body
     DOM.body.classList.toggle('dark-theme', isDark);
     DOM.toggleDarkMode.checked = isDark;
-    
+
     // Reset accent color defaults if not currently overridden by atmosphere video
     if (state.activeAtmosphere === 'none') {
       const defaultAccent = isDark ? '#C59D6F' : '#B08968';
@@ -1973,7 +1981,7 @@ document.addEventListener('DOMContentLoaded', () => {
         nextPoster();
       }
     }
-    
+
     // Shortcuts Modal Toggle (? or Shift+/)
     const isQuestionMark = e.key === '?' || (e.shiftKey && e.key === '/');
     if (isQuestionMark && !isInputActive) {
@@ -2012,7 +2020,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     try {
       const config = JSON.parse(raw);
-      
+
       state.theme = config.theme || 'light';
       state.petals = !!config.petals;
       state.music = !!config.music;
@@ -2098,6 +2106,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const CONFIG = {
       text: 'Anime Archive',
+      density: 5,
+      particleSize: 3,
       density: 3,
       particleSize: 2.6,
       scatter: 120,
@@ -2225,193 +2235,458 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
-      const spanX = Math.max(1, maxX - minX);
-      nextParticles.forEach(p => {
-        p.delay = ((p.tx - minX) / spanX) * CONFIG.stagger;
-      });
+        const spanX = Math.max(1, maxX - minX);
+        nextParticles.forEach(p => {
+          p.delay = ((p.tx - minX) / spanX) * CONFIG.stagger;
+        });
 
-      particles = nextParticles;
-      if (resetIntro) {
-        introStart = performance.now();
-      }
-    }
-
-    function drawStatic() {
-      ctx.clearRect(0, 0, width, height);
-      const fontSize = Math.min(104, Math.max(50, Math.round(width * 0.115)));
-      ctx.font = `700 ${fontSize}px "Caveat", cursive`;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillStyle = `rgb(${colors.base[0]},${colors.base[1]},${colors.base[2]})`;
-      ctx.fillText(CONFIG.text, width / 2, height / 2 + 2);
-    }
-
-    function tick(now) {
-      if (!isVisible || document.hidden || reducedMotion) {
-        rafId = null;
-        return;
+        particles = nextParticles;
+        if (resetIntro) {
+          introStart = performance.now();
+        }
       }
 
-      ctx.clearRect(0, 0, width, height);
-      const elapsed = now - introStart;
-      const totalIntro = CONFIG.gatherDuration + CONFIG.stagger;
-      const inIntro = elapsed < totalIntro;
-      const scanProgress = Math.min(1, Math.max(0, elapsed / (CONFIG.gatherDuration * 0.85)));
-      const scanX = minX + (maxX - minX) * scanProgress;
-
-      // Subtle sweeping scan line during intro
-      if (inIntro && scanProgress > 0.01 && scanProgress < 0.99) {
-        const grad = ctx.createLinearGradient(scanX - 18, 0, scanX + 4, 0);
-        grad.addColorStop(0, `rgba(${colors.accent[0]},${colors.accent[1]},${colors.accent[2]},0)`);
-        grad.addColorStop(1, `rgba(${colors.accent[0]},${colors.accent[1]},${colors.accent[2]},0.45)`);
-        ctx.fillStyle = grad;
-        ctx.fillRect(scanX - 18, height * 0.14, 22, height * 0.72);
+      function drawStatic() {
+        ctx.clearRect(0, 0, width, height);
+        const fontSize = Math.min(104, Math.max(50, Math.round(width * 0.115)));
+        ctx.font = `700 ${fontSize}px "Caveat", cursive`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillStyle = `rgb(${colors.base[0]},${colors.base[1]},${colors.base[2]})`;
+        ctx.fillText(CONFIG.text, width / 2, height / 2 + 2);
       }
 
-      const size = CONFIG.particleSize;
-      const half = size / 2;
-      const rSq = CONFIG.repelRadius * CONFIG.repelRadius;
-
-      for (let i = 0; i < particles.length; i++) {
-        const p = particles[i];
-        let alpha = 1;
-
-        if (inIntro) {
-          const localT = Math.min(1, Math.max(0, (elapsed - p.delay) / (CONFIG.gatherDuration * 0.62)));
-          if (localT <= 0) continue;
-          const easeOut = 1 - Math.pow(1 - localT, 3);
-          p.x = p.sx + (p.tx - p.sx) * easeOut;
-          p.y = p.sy + (p.ty - p.sy) * easeOut;
-          alpha = Math.min(1, localT * 1.4);
-          p.heat = Math.max(p.heat * 0.92, localT < 0.88 ? (1 - localT) * 1.15 : 0);
-        } else {
-          if (pointer.active) {
-            const dx = p.x - pointer.x;
-            const dy = p.y - pointer.y;
-            const d2 = dx * dx + dy * dy;
-            if (d2 < rSq && d2 > 0.01) {
-              const dist = Math.sqrt(d2);
-              const force = (1 - dist / CONFIG.repelRadius) * (CONFIG.pointerRepel * 0.22);
-              p.vx += (dx / dist) * force;
-              p.vy += (dy / dist) * force;
-              p.heat = Math.min(1, p.heat + 0.35);
-            }
-          }
-
-          // Spring back toward target position
-          p.vx += (p.tx - p.x) * 0.09;
-          p.vy += (p.ty - p.y) * 0.09;
-          p.vx *= 0.82;
-          p.vy *= 0.82;
-          p.x += p.vx;
-          p.y += p.vy;
-          p.heat *= 0.92;
+      function tick(now) {
+        if (!isVisible || document.hidden || reducedMotion) {
+          rafId = null;
+          return;
         }
 
-        ctx.globalAlpha = alpha;
-        ctx.fillStyle = p.heat > 0.04 ? mixRgb(colors.base, colors.accent, p.heat) : `rgb(${colors.base[0]},${colors.base[1]},${colors.base[2]})`;
-        ctx.fillRect(p.x - half, p.y - half, size, size);
-      }
+        ctx.clearRect(0, 0, width, height);
+        const elapsed = now - introStart;
+        const totalIntro = CONFIG.gatherDuration + CONFIG.stagger;
+        const inIntro = elapsed < totalIntro;
+        const scanProgress = Math.min(1, Math.max(0, elapsed / (CONFIG.gatherDuration * 0.85)));
+        const scanX = minX + (maxX - minX) * scanProgress;
 
-      ctx.globalAlpha = 1;
-      rafId = requestAnimationFrame(tick);
-    }
+        // Subtle sweeping scan line during intro
+        if (inIntro && scanProgress > 0.01 && scanProgress < 0.99) {
+          const grad = ctx.createLinearGradient(scanX - 18, 0, scanX + 4, 0);
+          grad.addColorStop(0, `rgba(${colors.accent[0]},${colors.accent[1]},${colors.accent[2]},0)`);
+          grad.addColorStop(1, `rgba(${colors.accent[0]},${colors.accent[1]},${colors.accent[2]},0.45)`);
+          ctx.fillStyle = grad;
+          ctx.fillRect(scanX - 18, height * 0.14, 22, height * 0.72);
+        }
 
-    function startLoop() {
-      if (!rafId && isVisible && !document.hidden && !reducedMotion) {
+        const size = CONFIG.particleSize;
+        const half = size / 2;
+        const rSq = CONFIG.repelRadius * CONFIG.repelRadius;
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          let alpha = 1;
+
+          if (inIntro) {
+            const localT = Math.min(1, Math.max(0, (elapsed - p.delay) / (CONFIG.gatherDuration * 0.62)));
+            if (localT <= 0) continue;
+            const easeOut = 1 - Math.pow(1 - localT, 3);
+            p.x = p.sx + (p.tx - p.sx) * easeOut;
+            p.y = p.sy + (p.ty - p.sy) * easeOut;
+            alpha = Math.min(1, localT * 1.4);
+            p.heat = Math.max(p.heat * 0.92, localT < 0.88 ? (1 - localT) * 1.15 : 0);
+          } else {
+            if (pointer.active) {
+              const dx = p.x - pointer.x;
+              const dy = p.y - pointer.y;
+              const d2 = dx * dx + dy * dy;
+              if (d2 < rSq && d2 > 0.01) {
+                const dist = Math.sqrt(d2);
+                const force = (1 - dist / CONFIG.repelRadius) * (CONFIG.pointerRepel * 0.22);
+                p.vx += (dx / dist) * force;
+                p.vy += (dy / dist) * force;
+                p.heat = Math.min(1, p.heat + 0.35);
+              }
+            }
+
+            // Spring back toward target position
+            p.vx += (p.tx - p.x) * 0.09;
+            p.vy += (p.ty - p.y) * 0.09;
+            p.vx *= 0.82;
+            p.vy *= 0.82;
+            p.x += p.vx;
+            p.y += p.vy;
+            p.heat *= 0.92;
+          }
+
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = p.heat > 0.04 ? mixRgb(colors.base, colors.accent, p.heat) : `rgb(${colors.base[0]},${colors.base[1]},${colors.base[2]})`;
+          ctx.fillRect(p.x - half, p.y - half, size, size);
+        }
+
+        ctx.globalAlpha = 1;
         rafId = requestAnimationFrame(tick);
       }
-    }
 
-    function updatePointer(clientX, clientY) {
-      const rect = canvas.getBoundingClientRect();
-      pointer.x = clientX - rect.left;
-      pointer.y = clientY - rect.top;
-      pointer.active = true;
-    }
+      function startLoop() {
+        if (!rafId && isVisible && !document.hidden && !reducedMotion) {
+          rafId = requestAnimationFrame(tick);
+        }
+      }
 
-    canvas.addEventListener('pointermove', (e) => updatePointer(e.clientX, e.clientY));
-    canvas.addEventListener('pointerleave', () => { pointer.active = false; });
-    canvas.addEventListener('click', (e) => {
-      if (reducedMotion) return;
-      const rect = canvas.getBoundingClientRect();
-      const cx = e.clientX - rect.left;
-      const cy = e.clientY - rect.top;
-      particles.forEach(p => {
-        const dx = p.x - cx;
-        const dy = p.y - cy;
-        const dist = Math.max(12, Math.hypot(dx, dy));
-        const power = (CONFIG.burstStrength * 420) / dist;
-        p.vx += (dx / dist) * power + (Math.random() - 0.5) * 3;
-        p.vy += (dy / dist) * power + (Math.random() - 0.5) * 3;
-        p.heat = 1;
+      function updatePointer(clientX, clientY) {
+        const rect = canvas.getBoundingClientRect();
+        pointer.x = clientX - rect.left;
+        pointer.y = clientY - rect.top;
+        pointer.active = true;
+      }
+
+      canvas.addEventListener('pointermove', (e) => updatePointer(e.clientX, e.clientY));
+      canvas.addEventListener('pointerleave', () => { pointer.active = false; });
+      canvas.addEventListener('click', (e) => {
+        if (reducedMotion) return;
+        const rect = canvas.getBoundingClientRect();
+        const cx = e.clientX - rect.left;
+        const cy = e.clientY - rect.top;
+        particles.forEach(p => {
+          const dx = p.x - cx;
+          const dy = p.y - cy;
+          const dist = Math.max(12, Math.hypot(dx, dy));
+          const power = (CONFIG.burstStrength * 420) / dist;
+          p.vx += (dx / dist) * power + (Math.random() - 0.5) * 3;
+          p.vy += (dy / dist) * power + (Math.random() - 0.5) * 3;
+          p.heat = 1;
+        });
       });
-    });
 
-    // Observe theme & atmosphere color changes
-    const colorObserver = new MutationObserver(() => {
+      // Observe theme & atmosphere color changes
+      const colorObserver = new MutationObserver(() => {
+        refreshThemeColors();
+        if (reducedMotion) drawStatic();
+      });
+      colorObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+      colorObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+
+      // Pause animation when scrolled out of view
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          isVisible = entries[0].isIntersecting;
+          if (isVisible) startLoop();
+        }, { threshold: 0.05 });
+        io.observe(canvas);
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) startLoop();
+      });
+
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => buildParticles(false), 150);
+      });
+
       refreshThemeColors();
-      if (reducedMotion) drawStatic();
-    });
-    colorObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
-    colorObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
-
-    // Pause animation when scrolled out of view
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver((entries) => {
-        isVisible = entries[0].isIntersecting;
-        if (isVisible) startLoop();
-      }, { threshold: 0.05 });
-      io.observe(canvas);
+      const readyFonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+      readyFonts.then(() => {
+        buildParticles(true);
+        startLoop();
+      });
     }
 
-    document.addEventListener('visibilitychange', () => {
-      if (!document.hidden) startLoop();
+    initParticleTitle();
+
+    // Surprise Me Button
+    DOM.surpriseMeBtn.addEventListener('click', () => {
+      if (filteredAnimeList.length === 0) return;
+      const randomIndex = Math.floor(Math.random() * filteredAnimeList.length);
+      openDetailModal(filteredAnimeList[randomIndex].id);
     });
 
-    let resizeTimer = null;
-    window.addEventListener('resize', () => {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(() => buildParticles(false), 150);
-    });
+    // Shortcuts Modal Listeners
+    DOM.shortcutsCloseBtn.addEventListener('click', closeShortcutsModal);
+    DOM.shortcutsBackdrop.addEventListener('click', closeShortcutsModal);
+    if (DOM.openShortcutsBtn) {
+      DOM.openShortcutsBtn.addEventListener('click', () => {
+        DOM.settingsPanel.classList.remove('active');
+        openShortcutsModal();
+      });
+    }
 
-    refreshThemeColors();
-    const readyFonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-    readyFonts.then(() => {
-      buildParticles(true);
-      startLoop();
-    });
-  }
+    // --- 16. Boot Initialization ---
+    initPlayerLists();
+    loadSettings();
+    renderGrid();
 
-  initParticleTitle();
+    // --- 16.5. Your Name Easter Egg: Tiamat Comet Cursor + Sparkle Track ---
+    function initCometEasterEgg() {
+      const canvas = document.getElementById('comet-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
 
-  // Surprise Me Button
-  DOM.surpriseMeBtn.addEventListener('click', () => {
-    if (filteredAnimeList.length === 0) return;
-    const randomIndex = Math.floor(Math.random() * filteredAnimeList.length);
-    openDetailModal(filteredAnimeList[randomIndex].id);
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let isActive = false;
+      let rafId = null;
+      let width = window.innerWidth;
+      let height = window.innerHeight;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      const pointer = { x: width * 0.5, y: height * 0.5, tx: width * 0.5, ty: height * 0.5, hasMoved: false };
+      const trail = [];
+      const sparks = [];
+      const skyMeteors = [];
+      const MAX_TRAIL = 26;
+
+      function resize() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+
+      function spawnSpark(x, y, vx, vy, isCrimson, sizeScale = 1) {
+        if (sparks.length > 90) sparks.shift();
+        sparks.push({
+          x: x + (Math.random() - 0.5) * 8,
+          y: y + (Math.random() - 0.5) * 8,
+          vx: vx + (Math.random() - 0.5) * 1.1,
+          vy: vy + (Math.random() - 0.5) * 1.1 + 0.15,
+          life: 1,
+          decay: 0.018 + Math.random() * 0.02,
+          size: (1.6 + Math.random() * 2.4) * sizeScale,
+          crimson: isCrimson,
+          star: Math.random() < 0.35,
+        });
+      }
+
+      function launchSkyComet() {
+        skyMeteors.push({
+          x: width * 0.08,
+          y: height * 0.08,
+          vx: Math.max(8, width * 0.0085),
+          vy: Math.max(3.5, height * 0.0042),
+          life: 1,
+          pts: [],
+        });
+      }
+
+      function drawFourPointStar(x, y, r, alpha, color) {
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = color;
+        ctx.translate(x, y);
+        ctx.beginPath();
+        ctx.moveTo(0, -r * 1.8);
+        ctx.quadraticCurveTo(0, 0, r * 1.8, 0);
+        ctx.quadraticCurveTo(0, 0, 0, r * 1.8);
+        ctx.quadraticCurveTo(0, 0, -r * 1.8, 0);
+        ctx.quadraticCurveTo(0, 0, 0, -r * 1.8);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawSplitTrail(pts, baseAlpha, isDark) {
+        if (pts.length < 2) return;
+        const cyanRgb = isDark ? '130, 232, 255' : '56, 152, 224';
+        const roseRgb = isDark ? '255, 130, 178' : '226, 95, 146';
+        const goldRgb = isDark ? '255, 218, 150' : '220, 145, 72';
+
+        // Primary cyan-starlight ribbon + secondary warm crimson/amber split ribbon
+        for (let i = 1; i < pts.length; i++) {
+          const prev = pts[i - 1];
+          const curr = pts[i];
+          const t = i / pts.length;
+          const life = curr.life * baseAlpha;
+          const w = Math.max(0.8, t * 5.2);
+
+          // Main cyan comet core tail
+          ctx.strokeStyle = `rgba(${cyanRgb}, ${0.58 * t * life})`;
+          ctx.lineWidth = w;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(prev.x, prev.y);
+          ctx.lineTo(curr.x, curr.y);
+          ctx.stroke();
+
+          // Tiamat splitting crimson-amber lower fragment tail
+          const splitOffset = (1 - t) * 7.5;
+          ctx.strokeStyle = `rgba(${roseRgb}, ${0.38 * t * life})`;
+          ctx.lineWidth = Math.max(0.6, w * 0.65);
+          ctx.beginPath();
+          ctx.moveTo(prev.x - splitOffset * 0.5, prev.y + splitOffset);
+          ctx.lineTo(curr.x - splitOffset * 0.4, curr.y + splitOffset * 0.9);
+          ctx.stroke();
+
+          // Subtle warm stardust inner glint
+          if (t > 0.55) {
+            ctx.strokeStyle = `rgba(${goldRgb}, ${0.42 * t * life})`;
+            ctx.lineWidth = Math.max(0.5, w * 0.32);
+            ctx.beginPath();
+            ctx.moveTo(prev.x, prev.y);
+            ctx.lineTo(curr.x, curr.y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      function tick() {
+        ctx.clearRect(0, 0, width, height);
+        const isDark = document.body.classList.contains('dark-theme');
+        if (isDark) ctx.globalCompositeOperation = 'lighter';
+
+        // 1. Update cursor smoothing + trail
+        if (isActive && pointer.hasMoved && !reducedMotion) {
+          pointer.x += (pointer.tx - pointer.x) * 0.38;
+          pointer.y += (pointer.ty - pointer.y) * 0.38;
+          const dx = pointer.tx - pointer.x;
+          const dy = pointer.ty - pointer.y;
+          const speed = Math.hypot(dx, dy);
+
+          trail.push({ x: pointer.x, y: pointer.y, life: 1 });
+          if (trail.length > MAX_TRAIL) trail.shift();
+
+          if (speed > 1.2) {
+            spawnSpark(pointer.x, pointer.y, -dx * 0.08, -dy * 0.08, Math.random() < 0.42, 0.95);
+          } else if (Math.random() < 0.25) {
+            spawnSpark(pointer.x, pointer.y, 0, -0.2, Math.random() < 0.35, 0.7);
+          }
+        }
+
+        for (let i = trail.length - 1; i >= 0; i--) {
+          trail[i].life -= isActive ? 0.042 : 0.075;
+          if (trail[i].life <= 0) trail.splice(i, 1);
+        }
+
+        drawSplitTrail(trail, 1, isDark);
+
+        // Cursor glow orb (ReactBits Glow Cursor halo + bright core)
+        if (isActive && pointer.hasMoved) {
+          const hx = pointer.x;
+          const hy = pointer.y;
+          const halo = ctx.createRadialGradient(hx, hy, 0, hx, hy, isDark ? 44 : 34);
+          halo.addColorStop(0, isDark ? 'rgba(255, 255, 255, 0.92)' : 'rgba(255, 255, 255, 0.85)');
+          halo.addColorStop(0.18, isDark ? 'rgba(130, 232, 255, 0.58)' : 'rgba(72, 168, 235, 0.42)');
+          halo.addColorStop(0.5, isDark ? 'rgba(255, 130, 178, 0.22)' : 'rgba(226, 95, 146, 0.14)');
+          halo.addColorStop(1, 'rgba(130, 232, 255, 0)');
+          ctx.fillStyle = halo;
+          ctx.beginPath();
+          ctx.arc(hx, hy, isDark ? 44 : 34, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // 2. Dramatic sky-crossing Tiamat Comet
+        for (let i = skyMeteors.length - 1; i >= 0; i--) {
+          const m = skyMeteors[i];
+          m.x += m.vx;
+          m.y += m.vy;
+          m.life -= 0.014;
+          m.pts.push({ x: m.x, y: m.y, life: 1 });
+          if (m.pts.length > 34) m.pts.shift();
+          m.pts.forEach(p => { p.life -= 0.03; });
+          spawnSpark(m.x, m.y, -m.vx * 0.12, -m.vy * 0.12, Math.random() < 0.45, 1.35);
+
+          drawSplitTrail(m.pts, Math.max(0, m.life), isDark);
+          const mh = ctx.createRadialGradient(m.x, m.y, 0, m.x, m.y, 30);
+          mh.addColorStop(0, `rgba(255, 255, 255, ${Math.max(0, m.life)})`);
+          mh.addColorStop(0.35, `rgba(130, 232, 255, ${0.65 * Math.max(0, m.life)})`);
+          mh.addColorStop(1, 'rgba(130, 232, 255, 0)');
+          ctx.fillStyle = mh;
+          ctx.beginPath();
+          ctx.arc(m.x, m.y, 30, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (m.life <= 0 || m.x > width + 80) skyMeteors.splice(i, 1);
+        }
+
+        // 3. Stardust & twinkling star sparks
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          const s = sparks[i];
+          s.x += s.vx;
+          s.y += s.vy;
+          s.life -= s.decay;
+          if (s.life <= 0) {
+            sparks.splice(i, 1);
+            continue;
+          }
+          const color = s.crimson
+            ? (isDark ? 'rgb(255, 152, 192)' : 'rgb(220, 92, 142)')
+            : (isDark ? 'rgb(168, 240, 255)' : 'rgb(56, 152, 224)');
+          if (s.star) {
+            drawFourPointStar(s.x, s.y, s.size, s.life * 0.9, color);
+          } else {
+            ctx.globalAlpha = s.life * 0.85;
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            ctx.arc(s.x, s.y, s.size * 0.7, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        ctx.globalAlpha = 1;
+        ctx.globalCompositeOperation = 'source-over';
+
+        if (isActive || trail.length > 0 || sparks.length > 0 || skyMeteors.length > 0) {
+          rafId = requestAnimationFrame(tick);
+        } else {
+          rafId = null;
+        }
+      }
+
+      function setCometMode(enable) {
+        isActive = Boolean(enable);
+        canvas.classList.toggle('active', isActive);
+        if (DOM.modalCometBtn) DOM.modalCometBtn.classList.toggle('active', isActive);
+        if (DOM.cometExitPill) DOM.cometExitPill.classList.toggle('visible', isActive);
+
+        if (isActive) {
+          if (!reducedMotion) launchSkyComet();
+          if (!rafId) rafId = requestAnimationFrame(tick);
+
+          // Auto-play Sparkle if found in lofiPlaylist
+          const sparkleIdx = lofiPlaylist.findIndex(t =>
+            (t.file && t.file.toLowerCase().includes('sparkle')) ||
+            (t.title && t.title.toLowerCase().includes('sparkle'))
+          );
+          if (sparkleIdx !== -1) {
+            playTrack(sparkleIdx);
+          }
+        }
+      }
+
+      window.addEventListener('pointermove', (e) => {
+        pointer.tx = e.clientX;
+        pointer.ty = e.clientY;
+        if (!pointer.hasMoved) {
+          pointer.x = e.clientX;
+          pointer.y = e.clientY;
+          pointer.hasMoved = true;
+        }
+      }, { passive: true });
+
+      window.addEventListener('resize', resize);
+
+      if (DOM.modalCometBtn) {
+        DOM.modalCometBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          setCometMode(!isActive);
+        });
+      }
+
+      if (DOM.cometExitPill) {
+        DOM.cometExitPill.addEventListener('click', () => setCometMode(false));
+      }
+    }
+
+    initCometEasterEgg();
+
+    // --- 17. Expose Public API for Admin Mode ---
+    // Admin.js (loaded separately) needs to re-render the grid and
+    // recalculate stats after saving changes to the data.
+    window.filterAndSearch = filterAndSearch;
+    window.renderGrid = renderGrid;
+    window.calculateStatistics = calculateStatistics;
+
   });
-
-  // Shortcuts Modal Listeners
-  DOM.shortcutsCloseBtn.addEventListener('click', closeShortcutsModal);
-  DOM.shortcutsBackdrop.addEventListener('click', closeShortcutsModal);
-  if (DOM.openShortcutsBtn) {
-    DOM.openShortcutsBtn.addEventListener('click', () => {
-      DOM.settingsPanel.classList.remove('active');
-      openShortcutsModal();
-    });
-  }
-
-  // --- 16. Boot Initialization ---
-  initPlayerLists();
-  loadSettings();
-  renderGrid();
-
-  // --- 17. Expose Public API for Admin Mode ---
-  // Admin.js (loaded separately) needs to re-render the grid and
-  // recalculate stats after saving changes to the data.
-  window.filterAndSearch = filterAndSearch;
-  window.renderGrid = renderGrid;
-  window.calculateStatistics = calculateStatistics;
-  
-});

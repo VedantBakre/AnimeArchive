@@ -525,7 +525,7 @@ if os.path.exists(lofi_dir):
     files = sorted(os.listdir(lofi_dir))
     for f in files:
         if f.lower().endswith(('.m4a', '.mp3', '.wav', '.ogg')):
-            display_name = os.path.splitext(f)[0].replace('-', ' ').title()
+            display_name = ' '.join(os.path.splitext(f)[0].replace(' - ', ' — ').replace('-', ' ').split()).title()
             lofi_tracks.append({
                 "title": display_name,
                 "file": f"assets/music/lofi/{f}"

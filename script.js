@@ -686,9 +686,16 @@ document.addEventListener('DOMContentLoaded', () => {
     DOM.body.style.overflow = 'hidden'; // freeze backdrop scrolling
   }
 
+  function setCompanionPanelOpen(isOpen) {
+    if (!DOM.modalDescPanel) return;
+    DOM.modalDescPanel.classList.toggle('open', Boolean(isOpen));
+    const wrapper = DOM.modalDescPanel.closest('.modal-wrapper');
+    if (wrapper) wrapper.classList.toggle('panel-open', Boolean(isOpen));
+  }
+
   function closeDetailModal() {
     DOM.detailModal.classList.remove('active');
-    DOM.modalDescPanel.classList.remove('open');
+    setCompanionPanelOpen(false);
     DOM.body.style.overflow = '';
   }
 
@@ -750,10 +757,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const isOpen = DOM.modalDescPanel.classList.contains('open');
     const isTabActive = contentMap[tabName] && contentMap[tabName].classList.contains('active');
     if (isOpen && isTabActive) {
-      DOM.modalDescPanel.classList.remove('open');
+      setCompanionPanelOpen(false);
     } else {
       switchCompanionTab(tabName);
-      DOM.modalDescPanel.classList.add('open');
+      setCompanionPanelOpen(true);
     }
   }
 
@@ -1123,7 +1130,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function switchAnimeEntry(direction) {
     if (filteredAnimeList.length <= 1 || isSwitchingAnime) return;
     isSwitchingAnime = true;
-    DOM.modalDescPanel.classList.remove('open');
+    setCompanionPanelOpen(false);
 
     const modalBody = DOM.detailModal.querySelector('.modal-body-layout');
     const exitClass = direction === 'next' ? 'slide-out-left' : 'slide-out-right';
@@ -1261,7 +1268,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   DOM.descCloseBtn.addEventListener('click', () => {
-    DOM.modalDescPanel.classList.remove('open');
+    setCompanionPanelOpen(false);
   });
 
   DOM.posterPrevBtn.addEventListener('click', prevPoster);

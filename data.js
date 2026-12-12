@@ -8670,24 +8670,36 @@ const animeList = [
 
 const lofiPlaylist = [
   {
-    "title": "Dreaming",
-    "file": "assets/music/lofi/dreaming.m4a"
+    "title": "Bunny Girl Senpai — Fukashigi No Carte — Lofi Remix — Kioshi",
+    "file": "assets/music/lofi/Bunny Girl Senpai - Fukashigi no Carte - Lofi Remix - Kioshi.m4a"
   },
   {
-    "title": "Lofi Bliss",
-    "file": "assets/music/lofi/lofi-bliss.m4a"
+    "title": "Hana Ni Natte But It'S Lofi (The Apothecary Diaries) — Mellow Yoyo, Kisa",
+    "file": "assets/music/lofi/Hana Ni Natte but it's lofi (The Apothecary Diaries) - Mellow Yoyo, Kisa.m4a"
   },
   {
-    "title": "Lofi Rain",
-    "file": "assets/music/lofi/lofi-rain.m4a"
+    "title": "My Dress Up Darling — San San Days — Lofi Remix — L U N A I R E",
+    "file": "assets/music/lofi/My Dress-Up Darling - San San Days - LoFi Remix - l u n a i r e.m4a"
+  },
+  {
+    "title": "Nandemonaiya — Piano Version — Yeonsu Song",
+    "file": "assets/music/lofi/Nandemonaiya - Piano Version - Yeonsu Song.m4a"
+  },
+  {
+    "title": "Shigatsu Wa Kimi No Uso — Hikaru Nara [Soft Version] — Kenzie Smith Piano",
+    "file": "assets/music/lofi/Shigatsu Wa Kimi No Uso - Hikaru Nara [Soft Version] - Kenzie Smith Piano.m4a"
+  },
+  {
+    "title": "Sparkle — Ghibli Orchestra Edition — Seycara Orchestral",
+    "file": "assets/music/lofi/Sparkle - Ghibli Orchestra Edition - Seycara Orchestral.m4a"
+  },
+  {
+    "title": "Time With Family — Radwimps",
+    "file": "assets/music/lofi/Time With Family - RADWIMPS.m4a"
   },
   {
     "title": "Sparkle (Your Name) (Instrumental) — Kohto",
     "file": "assets/music/lofi/sparkle (your name) (Instrumental) - KOHTO.m4a"
-  },
-  {
-    "title": "Under The Bridge",
-    "file": "assets/music/lofi/under-the-bridge.m4a"
   }
 ];
 

@@ -678,20 +678,43 @@
       </svg>
     </button>
 
+    <div class="mini-progress-track" aria-hidden="true">
+      <div id="mini-progress-fill" class="mini-progress-fill"></div>
+    </div>
+
     <div class="player-inner">
       <!-- Top Section: Now Playing Details -->
       <div class="player-header">
-        <div class="music-note-icon">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 18V5l12-2v13"></path>
-            <circle cx="6" cy="18" r="3"></circle>
-            <circle cx="18" cy="16" r="3"></circle>
-          </svg>
+        <div class="vinyl-disc" aria-hidden="true">
+          <span class="vinyl-center"></span>
         </div>
         <div class="track-info">
-          <div id="player-track-title" class="track-title">Lofi Playlist</div>
-          <div id="player-track-source" class="track-source">Paused</div>
+          <div id="player-track-title" class="track-title">
+            <span id="player-track-title-text" class="track-title-inner">Lofi Playlist</span>
+          </div>
+          <div class="track-meta-row">
+            <div id="player-track-source" class="track-source">Paused</div>
+            <div class="eq-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+        <div class="player-quick-actions">
+          <button id="btn-quick-play" class="quick-control-btn" type="button" aria-label="Play or Pause">
+            <svg id="quick-play-icon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+              <polygon points="6,4 20,12 6,20"></polygon>
+            </svg>
+            <svg id="quick-pause-icon" class="hidden" viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+              <rect x="6" y="4" width="4" height="16"></rect>
+              <rect x="14" y="4" width="4" height="16"></rect>
+            </svg>
+          </button>
+          <button id="btn-quick-next" class="quick-control-btn" type="button" aria-label="Next Track">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+              <polygon points="5,4 15,12 5,20"></polygon>
+              <line x1="19" y1="4" x2="19" y2="20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+            </svg>
+          </button>
         </div>
       </div>
 
@@ -782,10 +805,18 @@
         <!-- Ambient Sound Switcher inside mini player -->
         <div class="ambience-inline-controls">
           <span class="ambience-label">Ambience:</span>
-          <select id="ambience-select" class="ambience-select">
-            <option value="none">None</option>
-            <!-- Dynamically populated -->
-          </select>
+          <div id="ambience-custom-select" class="custom-select-wrapper ambience-custom-wrapper">
+            <button type="button" id="ambience-select-trigger" class="theme-select custom-select-trigger ambience-trigger"
+              aria-haspopup="listbox" aria-expanded="false">
+              <span id="ambience-select-label">None</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <ul id="ambience-select-dropdown" class="custom-select-dropdown open-upward hidden" role="listbox"></ul>
+          </div>
+          <input type="hidden" id="ambience-select" value="none">
         </div>
       </div>
     </div> <!-- End .player-inner -->

@@ -2468,8 +2468,33 @@ input:checked + .slider::before {
   border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow-hover);
   z-index: 80;
-  transition: transform var(--transition-medium), opacity var(--transition-medium);
-  backdrop-filter: blur(10px);
+  transition: transform var(--transition-medium), opacity var(--transition-medium), border-color var(--transition-medium), box-shadow var(--transition-medium);
+  backdrop-filter: blur(12px);
+}
+
+.mini-player.is-playing {
+  border-color: rgba(176, 137, 104, 0.45);
+  box-shadow: var(--shadow-hover), 0 0 22px var(--accent-light);
+}
+
+.mini-progress-track {
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 2.5px;
+  background-color: var(--surface-color);
+  border-radius: 999px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.mini-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent-color), var(--accent-hover));
+  border-radius: 999px;
+  transition: width 0.25s linear;
 }
 
 .mini-player.collapsed {
@@ -2514,48 +2539,188 @@ input:checked + .slider::before {
   gap: 16px;
 }
 
-/* Header: track metadata */
+/* Header: track metadata, vinyl disc, equalizer, quick controls */
 .player-header {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
-.music-note-icon {
-  color: var(--accent-color);
-  background-color: var(--surface-color);
-  border-radius: var(--border-radius-sm);
-  padding: 8px;
+.vinyl-disc {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  animation: floatMusicNote 3s infinite ease-in-out;
+  background:
+    radial-gradient(circle, transparent 38%, rgba(255, 255, 255, 0.08) 40%, transparent 43%, rgba(255, 255, 255, 0.06) 62%, transparent 65%),
+    conic-gradient(from 40deg, #2b2420, #463a33, #231d1a, #4a3d36, #2b2420);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+  animation: vinylSpin 5.5s linear infinite;
+  animation-play-state: paused;
 }
 
-@keyframes floatMusicNote {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-4px); }
+.mini-player.is-playing .vinyl-disc {
+  animation-play-state: running;
+}
+
+.vinyl-center {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  border: 2px solid var(--bg-color);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes vinylSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 .track-info {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  flex: 1;
   overflow: hidden;
 }
 
 .track-title {
   font-family: var(--font-ui);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 600;
   color: var(--text-primary);
   white-space: nowrap;
   overflow: hidden;
-  text-overflow: ellipsis;
+  position: relative;
+}
+
+.track-title.is-marquee {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+
+.track-title-inner {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.track-title.is-marquee .track-title-inner {
+  padding-left: 12px;
+  animation: trackMarquee 10s linear infinite;
+}
+
+.track-title.is-marquee:hover .track-title-inner {
+  animation-play-state: paused;
+}
+
+@keyframes trackMarquee {
+  0%, 15% { transform: translateX(0); }
+  85%, 100% { transform: translateX(var(--marquee-offset, -40%)); }
+}
+
+.track-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 1px;
 }
 
 .track-source {
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   color: var(--text-secondary);
+}
+
+.eq-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 11px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.mini-player.is-playing .eq-bars {
+  opacity: 1;
+}
+
+.eq-bars span {
+  width: 2.5px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: var(--accent-color);
+  animation: eqDance 0.8s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+
+.mini-player.is-playing .eq-bars span {
+  animation-play-state: running;
+}
+
+.eq-bars span:nth-child(1) { animation-duration: 0.65s; }
+.eq-bars span:nth-child(2) { animation-duration: 0.9s; animation-delay: 0.15s; }
+.eq-bars span:nth-child(3) { animation-duration: 0.55s; animation-delay: 0.3s; }
+.eq-bars span:nth-child(4) { animation-duration: 0.75s; animation-delay: 0.1s; }
+
+@keyframes eqDance {
+  0% { height: 3px; }
+  100% { height: 11px; }
+}
+
+.player-quick-actions {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.mini-player.collapsed .player-quick-actions {
+  display: flex;
+}
+
+.quick-control-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  background-color: var(--surface-color);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.quick-control-btn:hover {
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  border-color: var(--accent-color);
+  transform: scale(1.08);
+}
+
+.ambience-custom-wrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+.ambience-trigger {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+}
+
+.custom-select-dropdown.open-upward {
+  top: auto;
+  bottom: calc(100% + 6px);
+  width: 100%;
+  min-width: 180px;
+  z-index: 120;
 }
 
 /* Controls style */

@@ -117,7 +117,13 @@ document.addEventListener('DOMContentLoaded', () => {
     miniPlayer: document.getElementById('mini-player'),
     playerToggleBtn: document.getElementById('player-toggle-btn'),
     playerTrackTitle: document.getElementById('player-track-title'),
+    playerTrackTitleText: document.getElementById('player-track-title-text'),
     playerTrackSource: document.getElementById('player-track-source'),
+    miniProgressFill: document.getElementById('mini-progress-fill'),
+    btnQuickPlay: document.getElementById('btn-quick-play'),
+    quickPlayIcon: document.getElementById('quick-play-icon'),
+    quickPauseIcon: document.getElementById('quick-pause-icon'),
+    btnQuickNext: document.getElementById('btn-quick-next'),
     btnLoop: document.getElementById('btn-loop'),
     btnPrev: document.getElementById('btn-prev'),
     btnPlayPause: document.getElementById('btn-play-pause'),
@@ -132,6 +138,10 @@ document.addEventListener('DOMContentLoaded', () => {
     musicSelectBtn: document.getElementById('music-select-btn'),
     atmosSelectBtn: document.getElementById('atmos-select-btn'),
     ambienceSelect: document.getElementById('ambience-select'),
+    ambienceCustomSelect: document.getElementById('ambience-custom-select'),
+    ambienceSelectTrigger: document.getElementById('ambience-select-trigger'),
+    ambienceSelectLabel: document.getElementById('ambience-select-label'),
+    ambienceSelectDropdown: document.getElementById('ambience-select-dropdown'),
 
     // Dropdowns
     musicDropdown: document.getElementById('music-dropdown'),
@@ -1375,14 +1385,66 @@ document.addEventListener('DOMContentLoaded', () => {
       DOM.musicTrackList.appendChild(li);
     });
 
-    // 2. Populate ambience drop list
-    DOM.ambienceSelect.innerHTML = '<option value="none">None</option>';
-    ambiencePlaylist.forEach((track, idx) => {
-      const option = document.createElement('option');
-      option.value = idx;
-      option.textContent = track.title;
-      DOM.ambienceSelect.appendChild(option);
-    });
+    // 2. Populate custom ambience glass dropdown
+    function setAmbienceSelection(val, emitChange = false) {
+      if (DOM.ambienceSelect) DOM.ambienceSelect.value = String(val);
+      const selectedLabel = val === 'none'
+        ? 'None'
+        : (ambiencePlaylist[parseInt(val, 10)] ? ambiencePlaylist[parseInt(val, 10)].title : 'None');
+      if (DOM.ambienceSelectLabel) DOM.ambienceSelectLabel.textContent = selectedLabel;
+      if (DOM.ambienceSelectDropdown) {
+        DOM.ambienceSelectDropdown.querySelectorAll('.custom-select-option').forEach(opt => {
+          const active = opt.dataset.value === String(val);
+          opt.classList.toggle('active', active);
+          opt.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+      }
+      if (emitChange && DOM.ambienceSelect) {
+        DOM.ambienceSelect.dispatchEvent(new Event('change'));
+      }
+    }
+
+    if (DOM.ambienceSelectDropdown) {
+      DOM.ambienceSelectDropdown.innerHTML = '';
+      const opts = [{ value: 'none', label: 'None' }].concat(
+        ambiencePlaylist.map((t, idx) => ({ value: String(idx), label: t.title }))
+      );
+      opts.forEach(({ value, label }) => {
+        const li = document.createElement('li');
+        li.className = 'custom-select-option';
+        li.dataset.value = value;
+        li.textContent = label;
+        li.setAttribute('role', 'option');
+        li.addEventListener('click', (e) => {
+          e.stopPropagation();
+          setAmbienceSelection(value, true);
+          DOM.ambienceSelectDropdown.classList.add('hidden');
+          if (DOM.ambienceSelectTrigger) DOM.ambienceSelectTrigger.setAttribute('aria-expanded', 'false');
+        });
+        DOM.ambienceSelectDropdown.appendChild(li);
+      });
+      setAmbienceSelection(DOM.ambienceSelect ? DOM.ambienceSelect.value : 'none', false);
+    }
+
+    if (DOM.ambienceSelectTrigger && DOM.ambienceSelectDropdown) {
+      DOM.ambienceSelectTrigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const opening = DOM.ambienceSelectDropdown.classList.contains('hidden');
+        DOM.ambienceSelectDropdown.classList.toggle('hidden');
+        DOM.ambienceSelectTrigger.setAttribute('aria-expanded', opening ? 'true' : 'false');
+      });
+      document.addEventListener('click', (e) => {
+        if (DOM.ambienceCustomSelect && !DOM.ambienceCustomSelect.contains(e.target)) {
+          DOM.ambienceSelectDropdown.classList.add('hidden');
+          DOM.ambienceSelectTrigger.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    // Keep custom label synced if ambienceSelect is changed programmatically (e.g. toggleSounds / exitAtmosphere)
+    if (DOM.ambienceSelect) {
+      DOM.ambienceSelect.addEventListener('change', () => setAmbienceSelection(DOM.ambienceSelect.value, false));
+    }
 
     // 3. Populate atmosphere selection popup list
     DOM.atmosList.innerHTML = '<li data-atmos="none" class="atmos-item active">None</li>';
@@ -1410,6 +1472,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  function setTrackTitle(title) {
+    if (!DOM.playerTrackTitle || !DOM.playerTrackTitleText) return;
+    DOM.playerTrackTitleText.textContent = title || 'Lofi Playlist';
+    DOM.playerTrackTitle.classList.remove('is-marquee');
+    requestAnimationFrame(() => {
+      const overflow = DOM.playerTrackTitleText.scrollWidth - DOM.playerTrackTitle.clientWidth;
+      if (overflow > 4) {
+        DOM.playerTrackTitle.style.setProperty('--marquee-offset', `-${overflow + 18}px`);
+        DOM.playerTrackTitle.classList.add('is-marquee');
+      }
+    });
+  }
+
   function playTrack(index) {
     if (index < 0 || index >= lofiPlaylist.length) return;
     state.currentTrackIndex = index;
@@ -1423,8 +1498,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const track = lofiPlaylist[index];
     DOM.lofiAudio.src = track.file;
-    DOM.playerTrackTitle.textContent = track.title;
+    setTrackTitle(track.title);
     DOM.playerTrackSource.textContent = "Lofi Playlist";
+    if (DOM.miniProgressFill) DOM.miniProgressFill.style.width = '0%';
 
     // Slide player up if collapsed
     DOM.miniPlayer.classList.remove('collapsed');
@@ -1477,14 +1553,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function updatePlayerUI() {
     const isPlaying = DOM.lofiAudio && !DOM.lofiAudio.paused;
+    if (DOM.miniPlayer) DOM.miniPlayer.classList.toggle('is-playing', isPlaying);
+
     if (isPlaying) {
       DOM.playIcon.classList.add('hidden');
       DOM.pauseIcon.classList.remove('hidden');
+      if (DOM.quickPlayIcon) DOM.quickPlayIcon.classList.add('hidden');
+      if (DOM.quickPauseIcon) DOM.quickPauseIcon.classList.remove('hidden');
       DOM.btnPlayPause.setAttribute('aria-label', 'Pause');
       DOM.playerTrackSource.textContent = "Lofi Playlist";
     } else {
       DOM.playIcon.classList.remove('hidden');
       DOM.pauseIcon.classList.add('hidden');
+      if (DOM.quickPlayIcon) DOM.quickPlayIcon.classList.remove('hidden');
+      if (DOM.quickPauseIcon) DOM.quickPauseIcon.classList.add('hidden');
       DOM.btnPlayPause.setAttribute('aria-label', 'Play');
       DOM.playerTrackSource.textContent = "Paused";
     }
@@ -1528,6 +1610,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (DOM.lofiAudio.duration) {
       const pct = (DOM.lofiAudio.currentTime / DOM.lofiAudio.duration) * 100;
       DOM.playerSeek.value = pct;
+      if (DOM.miniProgressFill) DOM.miniProgressFill.style.width = `${pct}%`;
 
       // Update durations display
       DOM.playerTimeCurrent.textContent = formatTime(DOM.lofiAudio.currentTime);
@@ -1551,6 +1634,8 @@ document.addEventListener('DOMContentLoaded', () => {
   DOM.btnPlayPause.addEventListener('click', togglePlayPause);
   DOM.btnNext.addEventListener('click', nextTrack);
   DOM.btnPrev.addEventListener('click', prevTrack);
+  if (DOM.btnQuickPlay) DOM.btnQuickPlay.addEventListener('click', togglePlayPause);
+  if (DOM.btnQuickNext) DOM.btnQuickNext.addEventListener('click', nextTrack);
 
   DOM.btnLoop.addEventListener('click', () => {
     state.isLoop = !state.isLoop;
@@ -2101,7 +2186,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Prepare track title in player
       const track = lofiPlaylist[state.currentTrackIndex];
       if (track) {
-        DOM.playerTrackTitle.textContent = track.title;
+        setTrackTitle(track.title);
         DOM.playerTrackSource.textContent = "Paused";
         DOM.lofiAudio.src = track.file;
       }

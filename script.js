@@ -423,21 +423,27 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Grid cards viewport intersection observer
+  // Grid cards viewport intersection observer (smooth fade in & fade out)
   let gridObserver = null;
   if ('IntersectionObserver' in window) {
-    gridObserver = new IntersectionObserver((entries, observer) => {
+    gridObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const animeId = parseInt(entry.target.dataset.id, 10);
-          const anime = animeList.find(a => a.id === animeId);
-          if (anime && anime.posters && anime.posters.length > 0) {
-            preloadImage(anime.posters[0]);
-          }
-          observer.unobserve(entry.target);
-        }
+        entry.target.classList.toggle('revealed', entry.isIntersecting);
       });
-    }, { rootMargin: '350px 0px' });
+    }, { rootMargin: '80px 0px', threshold: 0.01 });
+  }
+
+  // Progressive batch loading sentinel observer (loads 20 cards / ~4-5 rows at a time)
+  const GRID_BATCH_SIZE = 20;
+  let renderedCount = 0;
+  let gridSentinel = null;
+  let sentinelObserver = null;
+  if ('IntersectionObserver' in window) {
+    sentinelObserver = new IntersectionObserver((entries) => {
+      if (entries[0] && entries[0].isIntersecting) {
+        appendNextGridBatch();
+      }
+    }, { rootMargin: '420px 0px' });
   }
 
   // --- 5. Grid Rendering & Dynamic Cards ---
@@ -447,10 +453,9 @@ document.addEventListener('DOMContentLoaded', () => {
     card.dataset.id = anime.id;
     // Removed inline animation delay; we use IntersectionObserver for scroll-reveal now.
 
-    // Main Poster
-    const posterSrc = anime.posters && anime.posters.length > 0
-      ? anime.posters[0]
-      : 'assets/posters/placeholder.jpg';
+    // Lightweight WebP thumbnail for grid cards (fallback to full poster)
+    const posterSrc = anime.thumb
+      || (anime.posters && anime.posters.length > 0 ? anime.posters[0] : 'assets/posters/placeholder.jpg');
 
     // Rating display (prefer personal, fallback to public, fallback to empty)
     let displayRating = '';
@@ -460,9 +465,9 @@ document.addEventListener('DOMContentLoaded', () => {
       displayRating = `${anime.rating}/10`;
     }
 
-    // Eager load first 12 cards (initial viewport), lazy load remainder
-    const isInitialViewport = index < 12;
-    const loadingAttr = isInitialViewport ? 'loading="eager" fetchpriority="high"' : 'loading="lazy" decoding="async"';
+    // Prioritize only first 6 above-the-fold cards; lazy + async decode the rest
+    const isInitialViewport = index < 6;
+    const loadingAttr = isInitialViewport ? 'loading="eager" fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
 
     const statusClass = (anime.status || '').toLowerCase() === 'watched' ? 'status-watched' : 'status-pending';
 
@@ -521,8 +526,45 @@ document.addEventListener('DOMContentLoaded', () => {
     return card;
   }
 
+  function appendNextGridBatch() {
+    if (renderedCount >= filteredAnimeList.length) return;
+
+    if (gridSentinel && sentinelObserver) {
+      sentinelObserver.unobserve(gridSentinel);
+    }
+    if (gridSentinel && gridSentinel.parentNode) {
+      gridSentinel.parentNode.removeChild(gridSentinel);
+    }
+
+    const nextEnd = Math.min(renderedCount + GRID_BATCH_SIZE, filteredAnimeList.length);
+    const frag = document.createDocumentFragment();
+
+    for (let i = renderedCount; i < nextEnd; i++) {
+      const card = createAnimeCard(filteredAnimeList[i], i);
+      if (!gridObserver) card.classList.add('revealed');
+      frag.appendChild(card);
+      if (gridObserver) gridObserver.observe(card);
+    }
+
+    DOM.animeGrid.appendChild(frag);
+    renderedCount = nextEnd;
+
+    if (renderedCount < filteredAnimeList.length && sentinelObserver) {
+      if (!gridSentinel) {
+        gridSentinel = document.createElement('div');
+        gridSentinel.className = 'grid-load-sentinel';
+        gridSentinel.setAttribute('aria-hidden', 'true');
+      }
+      DOM.animeGrid.appendChild(gridSentinel);
+      sentinelObserver.observe(gridSentinel);
+    }
+  }
+
   function renderGrid() {
+    if (gridObserver) gridObserver.disconnect();
+    if (gridSentinel && sentinelObserver) sentinelObserver.unobserve(gridSentinel);
     DOM.animeGrid.innerHTML = '';
+    renderedCount = 0;
 
     if (filteredAnimeList.length === 0) {
       DOM.noResults.classList.remove('hidden');
@@ -530,22 +572,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     DOM.noResults.classList.add('hidden');
-
-    // Preload primary cover posters for first 16 cards for instant pop without bandwidth congestion
-    filteredAnimeList.slice(0, 16).forEach(a => {
-      if (a.posters && a.posters.length > 0) preloadImage(a.posters[0]);
-    });
-
-    filteredAnimeList.forEach((anime, idx) => {
-      const card = createAnimeCard(anime, idx);
-      DOM.animeGrid.appendChild(card);
-      if (gridObserver) gridObserver.observe(card);
-    });
-
-    // Trigger scroll logic so initially visible cards reveal immediately without needing a manual scroll
-    setTimeout(() => {
-      window.dispatchEvent(new Event('scroll'));
-    }, 50);
+    appendNextGridBatch();
   }
 
   // --- 6. Search & Filters with Debounce ---
@@ -2074,31 +2101,24 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --- 15.5. Global UI Event Listeners ---
-  // Scroll reveal, Back to Top, and Parallax
+  // Throttled Back to Top & Parallax via requestAnimationFrame
+  let scrollTicking = false;
   window.addEventListener('scroll', () => {
-    // Reveal cards
-    const cards = document.querySelectorAll('.anime-card:not(.revealed)');
-    const triggerBottom = window.innerHeight * 0.9;
-    cards.forEach(card => {
-      const cardTop = card.getBoundingClientRect().top;
-      if (cardTop < triggerBottom) {
-        card.classList.add('revealed');
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(() => {
+      const scrollY = window.scrollY;
+      if (scrollY < 500) {
+        DOM.heroQuote.parentElement.style.transform = `translateY(${scrollY * 0.2}px)`;
       }
+      if (scrollY > 600) {
+        DOM.backToTopBtn.classList.remove('hidden');
+      } else {
+        DOM.backToTopBtn.classList.add('hidden');
+      }
+      scrollTicking = false;
     });
-
-    // Parallax hero quote
-    const scrollY = window.scrollY;
-    if (scrollY < 500) {
-      DOM.heroQuote.parentElement.style.transform = `translateY(${scrollY * 0.2}px)`;
-    }
-
-    // Back to top button visibility
-    if (scrollY > 600) {
-      DOM.backToTopBtn.classList.remove('hidden');
-    } else {
-      DOM.backToTopBtn.classList.add('hidden');
-    }
-  });
+  }, { passive: true });
 
   DOM.backToTopBtn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

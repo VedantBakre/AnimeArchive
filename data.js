@@ -143,6 +143,7 @@ const animeList = [
       "assets/posters/your-name/2.jpg",
       "assets/posters/your-name/3.jpg"
     ],
+    "thumb": "assets/posters/thumbs/your-name.webp",
     "status": "Watched",
     "fav": true,
     "moviesCount": null,
@@ -207,6 +208,7 @@ const animeList = [
       "assets/posters/suzume/1.webp",
       "assets/posters/suzume/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/suzume.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -264,6 +266,7 @@ const animeList = [
       "assets/posters/i-want-to-eat-your-pancreas/1.jpg",
       "assets/posters/i-want-to-eat-your-pancreas/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/i-want-to-eat-your-pancreas.webp",
     "status": "Watched",
     "fav": true,
     "moviesCount": null,
@@ -322,6 +325,7 @@ const animeList = [
       "assets/posters/weathering-with-you/1.webp",
       "assets/posters/weathering-with-you/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/weathering-with-you.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -378,6 +382,7 @@ const animeList = [
     "posters": [
       "assets/posters/garden-of-words/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/garden-of-words.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -436,6 +441,7 @@ const animeList = [
       "assets/posters/horimiya/1.webp",
       "assets/posters/horimiya/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/horimiya.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -498,6 +504,7 @@ const animeList = [
       "assets/posters/demon-slayer/6.webp",
       "assets/posters/demon-slayer/7.webp"
     ],
+    "thumb": "assets/posters/thumbs/demon-slayer.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": 2,
@@ -614,6 +621,7 @@ const animeList = [
       "assets/posters/your-lie-in-april/2.jpg",
       "assets/posters/your-lie-in-april/3.webp"
     ],
+    "thumb": "assets/posters/thumbs/your-lie-in-april.webp",
     "status": "Watched",
     "fav": true,
     "moviesCount": null,
@@ -672,6 +680,7 @@ const animeList = [
       "assets/posters/tunnel-to-the-summer/1.webp",
       "assets/posters/tunnel-to-the-summer/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/tunnel-to-the-summer.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -729,6 +738,7 @@ const animeList = [
     "posters": [
       "assets/posters/ride-your-wave/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/ride-your-wave.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -785,6 +795,7 @@ const animeList = [
     "posters": [
       "assets/posters/5cm-per-sec/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/5cm-per-sec.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -846,6 +857,7 @@ const animeList = [
       "assets/posters/bunny-girl-senpai/4.webp",
       "assets/posters/bunny-girl-senpai/5.webp"
     ],
+    "thumb": "assets/posters/thumbs/bunny-girl-senpai.webp",
     "status": "Watched",
     "fav": true,
     "moviesCount": 4,
@@ -953,6 +965,7 @@ const animeList = [
       "assets/posters/dress-up-darling/1.webp",
       "assets/posters/dress-up-darling/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/dress-up-darling.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -1010,6 +1023,7 @@ const animeList = [
     "posters": [
       "assets/posters/forest-of-fireflies/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/forest-of-fireflies.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -1069,6 +1083,7 @@ const animeList = [
       "assets/posters/dandadan/1.webp",
       "assets/posters/dandadan/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/dandadan.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -1127,6 +1142,7 @@ const animeList = [
       "assets/posters/cosmic-princess-kaguya/1.webp",
       "assets/posters/cosmic-princess-kaguya/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/cosmic-princess-kaguya.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -1183,6 +1199,7 @@ const animeList = [
     "posters": [
       "assets/posters/to-every-you-ive-loved-before/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/to-every-you-ive-loved-before.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -1239,6 +1256,7 @@ const animeList = [
     "posters": [
       "assets/posters/to-me-the-one-who-loved-you/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/to-me-the-one-who-loved-you.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1298,6 +1316,7 @@ const animeList = [
       "assets/posters/cyberpunk-edgerunners/2.webp",
       "assets/posters/cyberpunk-edgerunners/3.webp"
     ],
+    "thumb": "assets/posters/thumbs/cyberpunk-edgerunners.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -1358,6 +1377,7 @@ const animeList = [
       "assets/posters/arcane/1.webp",
       "assets/posters/arcane/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/arcane.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -1403,6 +1423,7 @@ const animeList = [
       "assets/posters/silent-voice/1.webp",
       "assets/posters/silent-voice/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/silent-voice.webp",
     "status": "Watched",
     "fav": true,
     "moviesCount": null,
@@ -1458,6 +1479,7 @@ const animeList = [
     "posters": [
       "assets/posters/graves-of-the-fireflies/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/graves-of-the-fireflies.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1515,6 +1537,7 @@ const animeList = [
       "assets/posters/anthem-of-the-heart/1.webp",
       "assets/posters/anthem-of-the-heart/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/anthem-of-the-heart.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1561,6 +1584,7 @@ const animeList = [
     "posters": [
       "assets/posters/attack-on-titan/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/attack-on-titan.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1675,6 +1699,7 @@ const animeList = [
     "posters": [
       "assets/posters/lull-in-the-sea/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/lull-in-the-sea.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1732,6 +1757,7 @@ const animeList = [
       "assets/posters/hyouka/1.webp",
       "assets/posters/hyouka/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/hyouka.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1790,6 +1816,7 @@ const animeList = [
     "posters": [
       "assets/posters/darling-in-the-franxx/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/darling-in-the-franxx.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1847,6 +1874,7 @@ const animeList = [
     "posters": [
       "assets/posters/re-zero/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/re-zero.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1933,6 +1961,7 @@ const animeList = [
     "posters": [
       "assets/posters/fireworks/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/fireworks.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -1990,6 +2019,7 @@ const animeList = [
     "posters": [
       "assets/posters/hello-world/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/hello-world.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2046,6 +2076,7 @@ const animeList = [
     "posters": [
       "assets/posters/summer-ghost/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/summer-ghost.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2102,6 +2133,7 @@ const animeList = [
     "posters": [
       "assets/posters/look-back/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/look-back.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2160,6 +2192,7 @@ const animeList = [
       "assets/posters/vinland-saga/1.webp",
       "assets/posters/vinland-saga/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/vinland-saga.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2216,6 +2249,7 @@ const animeList = [
     "posters": [
       "assets/posters/death-note/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/death-note.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2274,6 +2308,7 @@ const animeList = [
       "assets/posters/clannad/1.webp",
       "assets/posters/clannad/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/clannad.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2330,6 +2365,7 @@ const animeList = [
     "posters": [
       "assets/posters/insomniacs-after-school/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/insomniacs-after-school.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2388,6 +2424,7 @@ const animeList = [
       "assets/posters/the-apothecary-diaries/1.webp",
       "assets/posters/the-apothecary-diaries/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-apothecary-diaries.webp",
     "status": "Watched",
     "fav": true,
     "moviesCount": null,
@@ -2444,6 +2481,7 @@ const animeList = [
     "posters": [
       "assets/posters/jujutsu-kaisen/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/jujutsu-kaisen.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": 1,
@@ -2533,6 +2571,7 @@ const animeList = [
     "posters": [
       "assets/posters/anohana/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/anohana.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2577,6 +2616,7 @@ const animeList = [
     "posters": [
       "assets/posters/days-to-the-wedding/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/days-to-the-wedding.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2634,6 +2674,7 @@ const animeList = [
       "assets/posters/blue-box/1.webp",
       "assets/posters/blue-box/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/blue-box.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2691,6 +2732,7 @@ const animeList = [
       "assets/posters/the-angel-next-door-spoils-me-rotten/1.webp",
       "assets/posters/the-angel-next-door-spoils-me-rotten/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-angel-next-door-spoils-me-rotten.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2747,6 +2789,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-dangers-in-my-heart/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-dangers-in-my-heart.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2803,6 +2846,7 @@ const animeList = [
     "posters": [
       "assets/posters/more-than-a-married-couple-but-not-lovers/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/more-than-a-married-couple-but-not-lovers.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -2860,6 +2904,7 @@ const animeList = [
       "assets/posters/kaguya-sama-love-is-war/1.webp",
       "assets/posters/kaguya-sama-love-is-war/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/kaguya-sama-love-is-war.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": 1,
@@ -2958,6 +3003,7 @@ const animeList = [
     "posters": [
       "assets/posters/toradora/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/toradora.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3015,6 +3061,7 @@ const animeList = [
     "posters": [
       "assets/posters/erased/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/erased.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3071,6 +3118,7 @@ const animeList = [
     "posters": [
       "assets/posters/classroom-of-the-elite/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/classroom-of-the-elite.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3127,6 +3175,7 @@ const animeList = [
     "posters": [
       "assets/posters/spy-family/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/spy-family.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3183,6 +3232,7 @@ const animeList = [
     "posters": [
       "assets/posters/alya-sometimes-hides-her-feelings-in-russian/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/alya-sometimes-hides-her-feelings-in-russian.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": null,
@@ -3239,6 +3289,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-fragrant-flower-blooms-with-dignity/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-fragrant-flower-blooms-with-dignity.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3297,6 +3348,7 @@ const animeList = [
       "assets/posters/howl's-moving-castle/1.webp",
       "assets/posters/howl's-moving-castle/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/howl's-moving-castle.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3354,6 +3406,7 @@ const animeList = [
     "posters": [
       "assets/posters/chainsaw-man/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/chainsaw-man.webp",
     "status": "Watched",
     "fav": false,
     "moviesCount": 1,
@@ -3435,6 +3488,7 @@ const animeList = [
     "posters": [
       "assets/posters/too-many-losing-heroines/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/too-many-losing-heroines.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3491,6 +3545,7 @@ const animeList = [
     "posters": [
       "assets/posters/josee-the-tiger-and-the-fish/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/josee-the-tiger-and-the-fish.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3549,6 +3604,7 @@ const animeList = [
       "assets/posters/takopi's-original-sin/1.webp",
       "assets/posters/takopi's-original-sin/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/takopi's-original-sin.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3605,6 +3661,7 @@ const animeList = [
     "posters": [
       "assets/posters/love-unseen-beneath-the-clear-night-sky/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/love-unseen-beneath-the-clear-night-sky.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3662,6 +3719,7 @@ const animeList = [
     "posters": [
       "assets/posters/oh-boy-was-i-wrong-about-her/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/oh-boy-was-i-wrong-about-her.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3719,6 +3777,7 @@ const animeList = [
     "posters": [
       "assets/posters/i-want-to-love-you-till-your-dying-day/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/i-want-to-love-you-till-your-dying-day.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3775,6 +3834,7 @@ const animeList = [
     "posters": [
       "assets/posters/i-want-to-end-this-love-game/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/i-want-to-end-this-love-game.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3831,6 +3891,7 @@ const animeList = [
     "posters": [
       "assets/posters/lycoris-recoil/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/lycoris-recoil.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3887,6 +3948,7 @@ const animeList = [
     "posters": [
       "assets/posters/wind-breaker/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/wind-breaker.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -3944,6 +4006,7 @@ const animeList = [
     "posters": [
       "assets/posters/colorful/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/colorful.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4001,6 +4064,7 @@ const animeList = [
     "posters": [
       "assets/posters/86-eighty-six/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/86-eighty-six.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4047,6 +4111,7 @@ const animeList = [
     "posters": [
       "assets/posters/fruits-basket-2019/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/fruits-basket-2019.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4104,6 +4169,7 @@ const animeList = [
     "posters": [
       "assets/posters/golden-time/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/golden-time.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4161,6 +4227,7 @@ const animeList = [
     "posters": [
       "assets/posters/spirited-away/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/spirited-away.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4218,6 +4285,7 @@ const animeList = [
     "posters": [
       "assets/posters/hells-paradise/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/hells-paradise.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4275,6 +4343,7 @@ const animeList = [
     "posters": [
       "assets/posters/wolf-children/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/wolf-children.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4332,6 +4401,7 @@ const animeList = [
     "posters": [
       "assets/posters/tokyo-ghoul/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/tokyo-ghoul.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4389,6 +4459,7 @@ const animeList = [
     "posters": [
       "assets/posters/one-punch-man/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/one-punch-man.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4446,6 +4517,7 @@ const animeList = [
     "posters": [
       "assets/posters/solo-leveling/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/solo-leveling.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4503,6 +4575,7 @@ const animeList = [
     "posters": [
       "assets/posters/hunter-x-hunter/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/hunter-x-hunter.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4561,6 +4634,7 @@ const animeList = [
     "posters": [
       "assets/posters/fullmetal-alchemist-brotherhood/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/fullmetal-alchemist-brotherhood.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4618,6 +4692,7 @@ const animeList = [
     "posters": [
       "assets/posters/frieren/dqZENchTd7lp5zht7BdlqM7RBhD.webp"
     ],
+    "thumb": "assets/posters/thumbs/frieren.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4673,6 +4748,7 @@ const animeList = [
     "posters": [
       "assets/posters/haikyuu/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/haikyuu.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4729,6 +4805,7 @@ const animeList = [
     "posters": [
       "assets/posters/shikimoris-not-just-a-cutie/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/shikimoris-not-just-a-cutie.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4785,6 +4862,7 @@ const animeList = [
     "posters": [
       "assets/posters/saekano/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/saekano.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4842,6 +4920,7 @@ const animeList = [
     "posters": [
       "assets/posters/date-a-live/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/date-a-live.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4900,6 +4979,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-daily-life-of-the-immortal-king/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-daily-life-of-the-immortal-king.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -4957,6 +5037,7 @@ const animeList = [
     "posters": [
       "assets/posters/food-for-the-soul/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/food-for-the-soul.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5013,6 +5094,7 @@ const animeList = [
     "posters": [
       "assets/posters/can-a-boy-girl-friendship-survive/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/can-a-boy-girl-friendship-survive.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5070,6 +5152,7 @@ const animeList = [
     "posters": [
       "assets/posters/botan-kamiina-fully-blossoms-when-drunk/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/botan-kamiina-fully-blossoms-when-drunk.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5126,6 +5209,7 @@ const animeList = [
     "posters": [
       "assets/posters/pseudo-harem/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/pseudo-harem.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5183,6 +5267,7 @@ const animeList = [
     "posters": [
       "assets/posters/love-chunibyo-and-other-delusions/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/love-chunibyo-and-other-delusions.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5239,6 +5324,7 @@ const animeList = [
     "posters": [
       "assets/posters/i-made-friends-with-the-second-prettiest-girl/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/i-made-friends-with-the-second-prettiest-girl.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5295,6 +5381,7 @@ const animeList = [
     "posters": [
       "assets/posters/young-ladies-dont-play-fighting-games/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/young-ladies-dont-play-fighting-games.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5351,6 +5438,7 @@ const animeList = [
     "posters": [
       "assets/posters/nisekoi/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/nisekoi.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5408,6 +5496,7 @@ const animeList = [
     "posters": [
       "assets/posters/her-blue-sky/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/her-blue-sky.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5465,6 +5554,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-place-promised-in-our-early-days/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-place-promised-in-our-early-days.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5522,6 +5612,7 @@ const animeList = [
     "posters": [
       "assets/posters/relife/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/relife.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5578,6 +5669,7 @@ const animeList = [
     "posters": [
       "assets/posters/whisper-of-the-heart/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/whisper-of-the-heart.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5636,6 +5728,7 @@ const animeList = [
     "posters": [
       "assets/posters/girl-who-leapt-through-time/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/girl-who-leapt-through-time.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5692,6 +5785,7 @@ const animeList = [
     "posters": [
       "assets/posters/akame-ga-kill/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/akame-ga-kill.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5748,6 +5842,7 @@ const animeList = [
     "posters": [
       "assets/posters/eldlive/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/eldlive.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5794,6 +5889,7 @@ const animeList = [
       "assets/posters/kizumonogatari/1.webp",
       "assets/posters/kizumonogatari/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/kizumonogatari.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5851,6 +5947,7 @@ const animeList = [
     "posters": [
       "assets/posters/beyond-the-boundary/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/beyond-the-boundary.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5907,6 +6004,7 @@ const animeList = [
     "posters": [
       "assets/posters/k-on/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/k-on.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -5963,6 +6061,7 @@ const animeList = [
     "posters": [
       "assets/posters/kimi-ni-todoke/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/kimi-ni-todoke.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6020,6 +6119,7 @@ const animeList = [
     "posters": [
       "assets/posters/your-letter/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/your-letter.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6076,6 +6176,7 @@ const animeList = [
     "posters": [
       "assets/posters/sakura-quest/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/sakura-quest.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6132,6 +6233,7 @@ const animeList = [
     "posters": [
       "assets/posters/we-never-learn/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/we-never-learn.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6189,6 +6291,7 @@ const animeList = [
     "posters": [
       "assets/posters/angel-beats/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/angel-beats.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6246,6 +6349,7 @@ const animeList = [
     "posters": [
       "assets/posters/to-your-eternity/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/to-your-eternity.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6302,6 +6406,7 @@ const animeList = [
     "posters": [
       "assets/posters/you-fireworks-and-our-promise/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/you-fireworks-and-our-promise.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6352,6 +6457,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-dreaming-boy-is-a-realist/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-dreaming-boy-is-a-realist.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6409,6 +6515,7 @@ const animeList = [
     "posters": [
       "assets/posters/patema-inverted/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/patema-inverted.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6466,6 +6573,7 @@ const animeList = [
     "posters": [
       "assets/posters/grand-blue-dreaming/1.jpg"
     ],
+    "thumb": "assets/posters/thumbs/grand-blue-dreaming.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6524,6 +6632,7 @@ const animeList = [
     "posters": [
       "assets/posters/iroduku-the-world-in-colours/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/iroduku-the-world-in-colours.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6568,6 +6677,7 @@ const animeList = [
     "posters": [
       "assets/posters/adachi-and-shimamura/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/adachi-and-shimamura.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6625,6 +6735,7 @@ const animeList = [
     "posters": [
       "assets/posters/teasing-master-takagi-san/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/teasing-master-takagi-san.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6683,6 +6794,7 @@ const animeList = [
     "posters": [
       "assets/posters/black-bullet/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/black-bullet.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6740,6 +6852,7 @@ const animeList = [
       "assets/posters/to-you-in-the-beyond/1.webp",
       "assets/posters/to-you-in-the-beyond/2.webp"
     ],
+    "thumb": "assets/posters/thumbs/to-you-in-the-beyond.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6786,6 +6899,7 @@ const animeList = [
     "posters": [
       "assets/posters/future-diary/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/future-diary.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6844,6 +6958,7 @@ const animeList = [
     "posters": [
       "assets/posters/vivid-strike/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/vivid-strike.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6901,6 +7016,7 @@ const animeList = [
     "posters": [
       "assets/posters/you-and-i-are-polar-opposites/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/you-and-i-are-polar-opposites.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -6957,6 +7073,7 @@ const animeList = [
     "posters": [
       "assets/posters/gals-cant-be-kind-to-otaku/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/gals-cant-be-kind-to-otaku.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7014,6 +7131,7 @@ const animeList = [
     "posters": [
       "assets/posters/wotakoi-love-is-hard-for-otaku/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/wotakoi-love-is-hard-for-otaku.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7072,6 +7190,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-magical-girl-and-the-evil-lieutenant/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-magical-girl-and-the-evil-lieutenant.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7128,6 +7247,7 @@ const animeList = [
     "posters": [
       "assets/posters/himouto-umaru-chan/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/himouto-umaru-chan.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7184,6 +7304,7 @@ const animeList = [
     "posters": [
       "assets/posters/rich-girl-caretaker/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/rich-girl-caretaker.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7229,6 +7350,7 @@ const animeList = [
     "posters": [
       "assets/posters/sound-euphonium/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/sound-euphonium.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7285,6 +7407,7 @@ const animeList = [
     "posters": [
       "assets/posters/tamako-market/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/tamako-market.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7341,6 +7464,7 @@ const animeList = [
     "posters": [
       "assets/posters/a-galaxy-next-door/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/a-galaxy-next-door.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7399,6 +7523,7 @@ const animeList = [
     "posters": [
       "assets/posters/my-teen-romantic-comedy-snafu/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/my-teen-romantic-comedy-snafu.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7457,6 +7582,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-quintessential-quintuplets/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-quintessential-quintuplets.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7514,6 +7640,7 @@ const animeList = [
     "posters": [
       "assets/posters/higehiro/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/higehiro.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7570,6 +7697,7 @@ const animeList = [
     "posters": [
       "assets/posters/a-condition-called-love/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/a-condition-called-love.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7626,6 +7754,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-girl-i-like-forgot-her-glasses/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-girl-i-like-forgot-her-glasses.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7683,6 +7812,7 @@ const animeList = [
     "posters": [
       "assets/posters/komi-cant-communicate/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/komi-cant-communicate.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7740,6 +7870,7 @@ const animeList = [
     "posters": [
       "assets/posters/tonikawa-over-the-moon-for-you/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/tonikawa-over-the-moon-for-you.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7797,6 +7928,7 @@ const animeList = [
     "posters": [
       "assets/posters/orange/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/orange.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7853,6 +7985,7 @@ const animeList = [
     "posters": [
       "assets/posters/magical-warfare/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/magical-warfare.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7909,6 +8042,7 @@ const animeList = [
     "posters": [
       "assets/posters/tune-in-to-the-midnight-heart/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/tune-in-to-the-midnight-heart.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -7966,6 +8100,7 @@ const animeList = [
     "posters": [
       "assets/posters/how-to-love-your-elf-bride/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/how-to-love-your-elf-bride.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8024,6 +8159,7 @@ const animeList = [
     "posters": [
       "assets/posters/2-5-dimensional-seduction/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/2-5-dimensional-seduction.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8080,6 +8216,7 @@ const animeList = [
     "posters": [
       "assets/posters/a-sign-of-affection/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/a-sign-of-affection.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8137,6 +8274,7 @@ const animeList = [
     "posters": [
       "assets/posters/always-a-catch/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/always-a-catch.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8193,6 +8331,7 @@ const animeList = [
     "posters": [
       "assets/posters/in-the-clear-moonlit-dusk/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/in-the-clear-moonlit-dusk.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8249,6 +8388,7 @@ const animeList = [
     "posters": [
       "assets/posters/firefly-wedding/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/firefly-wedding.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8304,6 +8444,7 @@ const animeList = [
     "posters": [
       "assets/posters/barakamon/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/barakamon.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8360,6 +8501,7 @@ const animeList = [
     "posters": [
       "assets/posters/march-comes-in-like-a-lion/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/march-comes-in-like-a-lion.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8418,6 +8560,7 @@ const animeList = [
     "posters": [
       "assets/posters/mushishi/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/mushishi.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8475,6 +8618,7 @@ const animeList = [
     "posters": [
       "assets/posters/a-place-further-than-the-universe/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/a-place-further-than-the-universe.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8533,6 +8677,7 @@ const animeList = [
     "posters": [
       "assets/posters/the-tatami-galaxy/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/the-tatami-galaxy.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8590,6 +8735,7 @@ const animeList = [
     "posters": [
       "assets/posters/hokkaido-gals-are-super-adorable/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/hokkaido-gals-are-super-adorable.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,
@@ -8645,6 +8791,7 @@ const animeList = [
     "posters": [
       "assets/posters/dreaming-of-a-whale/1.webp"
     ],
+    "thumb": "assets/posters/thumbs/dreaming-of-a-whale.webp",
     "status": "Pending",
     "fav": false,
     "moviesCount": null,

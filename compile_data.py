@@ -3,14 +3,48 @@ import json
 import os
 import re
 
+try:
+    from PIL import Image, ImageOps
+    HAS_PIL = True
+except ImportError:
+    HAS_PIL = False
+
 # Absolute or relative paths
 xlsx_path = 'assets/data/anime.xlsx'
 posters_dir = 'assets/posters'
+thumbs_dir = os.path.join(posters_dir, 'thumbs')
 lofi_dir = 'assets/music/lofi'
 ambience_dir = 'assets/music/ambience'
 atmosphere_dir = 'assets/atmosphere'
 output_path = 'data.js'
 snapshot_path = 'assets/data/.last_compile_snapshot.json'
+
+def generate_thumb(posters, folder_name, max_width=420):
+    """Generate a lightweight WebP grid thumbnail for the primary poster."""
+    if not HAS_PIL or not posters or not folder_name:
+        return None
+    src_rel = posters[0]
+    if not os.path.isfile(src_rel):
+        return None
+    os.makedirs(thumbs_dir, exist_ok=True)
+    thumb_rel = f"assets/posters/thumbs/{folder_name}.webp"
+    try:
+        if os.path.isfile(thumb_rel) and os.path.getmtime(thumb_rel) >= os.path.getmtime(src_rel):
+            return thumb_rel
+        with Image.open(src_rel) as im:
+            im = ImageOps.exif_transpose(im)
+            if im.mode in ('RGBA', 'LA', 'P'):
+                im = im.convert('RGBA')
+            else:
+                im = im.convert('RGB')
+            w, h = im.size
+            if w > max_width:
+                new_h = max(1, int(round(h * (max_width / float(w)))))
+                im = im.resize((max_width, new_h), Image.Resampling.LANCZOS)
+            im.save(thumb_rel, 'WEBP', quality=80, method=4)
+        return thumb_rel
+    except Exception:
+        return None
 
 print("[Info] Compiling project assets and excel sheets into data.js...")
 
@@ -352,6 +386,7 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
         "genres": genres,
         "folderName": folder_name,
         "posters": posters,
+        "thumb": generate_thumb(posters, folder_name),
         "status": final_status,
         "fav": fav,
         "moviesCount": movies_count if movies_count > 0 else None,
@@ -490,6 +525,7 @@ if orphan_entries_from_js:
             "genres": genres,
             "folderName": folder_name,
             "posters": posters if posters else orphan.get('posters', []),
+            "thumb": generate_thumb(posters if posters else orphan.get('posters', []), folder_name),
             "status": orphan.get('status'),
             "fav": orphan.get('fav', False),
             "moviesCount": movies_count if movies_count and movies_count > 0 else None,

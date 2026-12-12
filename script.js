@@ -695,8 +695,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- 7. Detail Popup Modal with Smooth Navigation ---
   function openDetailModal(animeId) {
-    const index = filteredAnimeList.findIndex(a => a.id === animeId);
-    if (index === -1) return;
+    let index = filteredAnimeList.findIndex(a => a.id === animeId);
+    if (index === -1) {
+      // Reset active filter/search so recommended or direct-linked entries always open
+      if (DOM.searchBox) DOM.searchBox.value = '';
+      state.searchQuery = '';
+      state.activeFilter = 'all';
+      DOM.filterTabs.forEach(t => t.classList.toggle('active', t.dataset.filter === 'all'));
+      updateSearchClearVisibility();
+      filterAndSearch();
+      index = filteredAnimeList.findIndex(a => a.id === animeId);
+      if (index === -1) return;
+    }
 
     state.selectedAnimeIndex = index;
     state.selectedPosterIndex = 0; // Reset poster sub-index when changing anime
@@ -2708,6 +2718,223 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     initCometEasterEgg();
+
+    // --- 16.7. Top Recommendations 3D Circular Carousel ---
+    function initRecommendationsCarousel() {
+      const section = document.getElementById('recommendations-section');
+      const stage = document.getElementById('carousel-stage');
+      const ring = document.getElementById('carousel-ring');
+      const prevBtn = document.getElementById('carousel-prev');
+      const nextBtn = document.getElementById('carousel-next');
+      const captionBtn = document.getElementById('carousel-caption');
+      const titleEl = document.getElementById('carousel-active-title');
+      const metaEl = document.getElementById('carousel-active-meta');
+      if (!section || !stage || !ring) return;
+
+      let items = animeList.filter(a => a.recommended);
+      if (items.length === 0) {
+        items = animeList.filter(a => a.fav).slice(0, 10);
+      }
+      if (items.length === 0) return;
+
+      section.classList.remove('hidden');
+
+      const count = items.length;
+      const angleStep = 360 / count;
+      let radius = 340;
+      let currentAngle = 0;
+      let targetAngle = null;
+      let velocity = 0;
+      let isDragging = false;
+      let isHovering = false;
+      let isVisible = true;
+      let dragStartX = 0;
+      let dragLastX = 0;
+      let dragMoved = 0;
+      let frontIndex = -1;
+      let rafId = null;
+
+      const cards = items.map((anime, idx) => {
+        const card = document.createElement('div');
+        card.className = 'carousel-card';
+        const src = anime.thumb || (anime.posters && anime.posters[0]) || 'assets/posters/placeholder.jpg';
+        card.innerHTML = `<img src="${src}" alt="${escapeHtml(anime.name)}" loading="eager" decoding="async" draggable="false">`;
+        card.addEventListener('click', () => {
+          if (dragMoved > 6) return;
+          const activeIdx = getFrontIndex();
+          if (idx === activeIdx) {
+            openDetailModal(anime.id);
+          } else {
+            focusIndex(idx);
+          }
+        });
+        ring.appendChild(card);
+        return card;
+      });
+
+      function computeRadius() {
+        const isSmall = window.innerWidth <= 600;
+        const stageW = stage.clientWidth || window.innerWidth;
+        const cardW = isSmall ? 132 : 172;
+        const gap = isSmall ? 24 : 96;
+        const trigRadius = (cardW + gap) / (2 * Math.tan(Math.PI / count));
+        const widthTarget = isSmall ? stageW * 0.56 : Math.min(470, stageW * 0.38);
+        radius = Math.max(isSmall ? 235 : 400, Math.round(Math.max(trigRadius, widthTarget)));
+        cards.forEach((card, idx) => {
+          card.style.transform = `rotateY(${idx * angleStep}deg) translateZ(${radius}px)`;
+        });
+      }
+
+      function normalizeAngle(deg) {
+        return ((deg % 360) + 360) % 360;
+      }
+
+      function getFrontIndex() {
+        const norm = normalizeAngle(-currentAngle);
+        return Math.round(norm / angleStep) % count;
+      }
+
+      function focusIndex(idx) {
+        const desired = -idx * angleStep;
+        let diff = normalizeAngle(desired - currentAngle);
+        if (diff > 180) diff -= 360;
+        targetAngle = currentAngle + diff;
+        velocity = 0;
+        startLoop();
+      }
+
+      function stepBy(delta) {
+        const nextIdx = (getFrontIndex() + delta + count) % count;
+        focusIndex(nextIdx);
+      }
+
+      function updateCaption(idx) {
+        if (idx === frontIndex) return;
+        frontIndex = idx;
+        const anime = items[idx];
+        if (!anime) return;
+        if (titleEl) titleEl.textContent = anime.name;
+        if (metaEl) {
+          const score = anime.myRating || (anime.rating ? `${anime.rating}/10` : '');
+          metaEl.textContent = score ? `${anime.type} • ★ ${score}` : anime.type;
+        }
+      }
+
+      function applyRingTransform() {
+        ring.style.transform = `translateZ(${-radius}px) rotateY(${currentAngle}deg)`;
+        const activeIdx = getFrontIndex();
+        updateCaption(activeIdx);
+
+        cards.forEach((card, idx) => {
+          const cardAngle = normalizeAngle(idx * angleStep + currentAngle);
+          const rad = (cardAngle * Math.PI) / 180;
+          const depth = Math.cos(rad); // 1 = front, -1 = back
+          const opacity = 0.25 + ((depth + 1) * 0.5) * 0.75;
+          card.style.opacity = opacity.toFixed(2);
+          card.style.zIndex = String(Math.round((depth + 1) * 10));
+          card.classList.toggle('is-front', idx === activeIdx);
+        });
+      }
+
+      function tick() {
+        if (!isVisible || document.hidden) {
+          rafId = null;
+          return;
+        }
+
+        const modalOpen = DOM.detailModal && DOM.detailModal.classList.contains('active');
+
+        if (!isDragging) {
+          if (targetAngle !== null) {
+            const diff = targetAngle - currentAngle;
+            currentAngle += diff * 0.14;
+            if (Math.abs(diff) < 0.08) {
+              currentAngle = targetAngle;
+              targetAngle = null;
+            }
+          } else if (Math.abs(velocity) > 0.04) {
+            currentAngle += velocity;
+            velocity *= 0.92;
+          } else if (!isHovering && !modalOpen) {
+            currentAngle -= 0.11;
+          }
+        }
+
+        applyRingTransform();
+        rafId = requestAnimationFrame(tick);
+      }
+
+      function startLoop() {
+        if (!rafId && isVisible && !document.hidden) {
+          rafId = requestAnimationFrame(tick);
+        }
+      }
+
+      stage.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        targetAngle = null;
+        velocity = 0;
+        dragStartX = e.clientX;
+        dragLastX = e.clientX;
+        dragMoved = 0;
+        stage.classList.add('dragging');
+      });
+
+      window.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - dragLastX;
+        dragLastX = e.clientX;
+        dragMoved += Math.abs(dx);
+        const deltaDeg = dx * 0.28;
+        currentAngle += deltaDeg;
+        velocity = deltaDeg;
+      }, { passive: true });
+
+      window.addEventListener('pointerup', () => {
+        if (!isDragging) return;
+        isDragging = false;
+        stage.classList.remove('dragging');
+      });
+
+      stage.addEventListener('mouseenter', () => { isHovering = true; });
+      stage.addEventListener('mouseleave', () => { isHovering = false; });
+
+      if (prevBtn) prevBtn.addEventListener('click', () => stepBy(-1));
+      if (nextBtn) nextBtn.addEventListener('click', () => stepBy(1));
+      if (captionBtn) {
+        captionBtn.addEventListener('click', () => {
+          const anime = items[getFrontIndex()];
+          if (anime) openDetailModal(anime.id);
+        });
+      }
+
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          isVisible = entries[0].isIntersecting;
+          if (isVisible) startLoop();
+        }, { threshold: 0.05 });
+        io.observe(section);
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) startLoop();
+      });
+
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          computeRadius();
+          applyRingTransform();
+        }, 120);
+      });
+
+      computeRadius();
+      applyRingTransform();
+      startLoop();
+    }
+
+    initRecommendationsCarousel();
 
     // --- 17. Expose Public API for Admin Mode ---
     // Admin.js (loaded separately) needs to re-render the grid and

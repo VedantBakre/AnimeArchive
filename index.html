@@ -135,6 +135,39 @@
       </div>
     </section>
 
+    <!-- Top Recommendations 3D Circular Carousel -->
+    <section id="recommendations-section" class="recommendations-section hidden" aria-label="Top Recommendations">
+      <div class="recommendations-header">
+        <h2 class="recommendations-title">Top Recommendations</h2>
+        <p class="recommendations-subtitle">New to anime? Start here.</p>
+      </div>
+
+      <div class="carousel-wrapper">
+        <button id="carousel-prev" class="carousel-nav-btn prev" type="button" aria-label="Previous recommendation">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <div id="carousel-stage" class="carousel-stage">
+          <div id="carousel-ring" class="carousel-ring"></div>
+        </div>
+
+        <button id="carousel-next" class="carousel-nav-btn next" type="button" aria-label="Next recommendation">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <button id="carousel-caption" class="carousel-caption" type="button" title="Open details">
+        <span id="carousel-active-title" class="carousel-active-title">-</span>
+        <span id="carousel-active-meta" class="carousel-active-meta">-</span>
+      </button>
+    </section>
+
     <!-- Search & Filters -->
     <section class="controls-section">
       <div class="controls-bar-row">

@@ -272,6 +272,7 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
         my_rating = str(my_rating).replace('\\', '/')
         
     fav = True if entry.get('Fav') and str(entry.get('Fav')).lower() == 'yes' else False
+    recommended = True if entry.get('Recommend') and norm(entry.get('Recommend')).lower() == 'yes' else False
 
     entry_id = entry.get('ID')
     feedback_from_excel = entry.get('Feedback')
@@ -389,6 +390,7 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
         "thumb": generate_thumb(posters, folder_name),
         "status": final_status,
         "fav": fav,
+        "recommended": recommended,
         "moviesCount": movies_count if movies_count > 0 else None,
         "ovasCount": ovas_count if ovas_count > 0 else None,
         "specialsCount": specials_count if specials_count > 0 else None,
@@ -528,6 +530,7 @@ if orphan_entries_from_js:
             "thumb": generate_thumb(posters if posters else orphan.get('posters', []), folder_name),
             "status": orphan.get('status'),
             "fav": orphan.get('fav', False),
+            "recommended": orphan.get('recommended', False),
             "moviesCount": movies_count if movies_count and movies_count > 0 else None,
             "ovasCount": ovas_count if ovas_count and ovas_count > 0 else None,
             "specialsCount": specials_count if specials_count and specials_count > 0 else None,

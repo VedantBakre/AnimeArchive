@@ -906,6 +906,10 @@ body {
   overflow-y: auto;
 }
 
+.modal-desc-panel > * {
+  min-width: 321px;
+}
+
 .desc-panel-header {
   display: flex;
   justify-content: space-between;
@@ -3573,6 +3577,9 @@ textarea.admin-input {
     flex: none;
     margin-left: 0;
     z-index: 10;
+  }
+  .modal-desc-panel > * {
+    min-width: 0;
   }
 }
 

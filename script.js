@@ -1395,7 +1395,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (DOM.ambienceSelectDropdown) {
         DOM.ambienceSelectDropdown.querySelectorAll('.custom-select-option').forEach(opt => {
           const active = opt.dataset.value === String(val);
-          opt.classList.toggle('active', active);
+          opt.classList.toggle('selected', active);
           opt.setAttribute('aria-selected', active ? 'true' : 'false');
         });
       }
@@ -1418,7 +1418,7 @@ document.addEventListener('DOMContentLoaded', () => {
         li.addEventListener('click', (e) => {
           e.stopPropagation();
           setAmbienceSelection(value, true);
-          DOM.ambienceSelectDropdown.classList.add('hidden');
+          DOM.ambienceSelectDropdown.classList.remove('active');
           if (DOM.ambienceSelectTrigger) DOM.ambienceSelectTrigger.setAttribute('aria-expanded', 'false');
         });
         DOM.ambienceSelectDropdown.appendChild(li);
@@ -1429,13 +1429,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (DOM.ambienceSelectTrigger && DOM.ambienceSelectDropdown) {
       DOM.ambienceSelectTrigger.addEventListener('click', (e) => {
         e.stopPropagation();
-        const opening = DOM.ambienceSelectDropdown.classList.contains('hidden');
-        DOM.ambienceSelectDropdown.classList.toggle('hidden');
+        const opening = !DOM.ambienceSelectDropdown.classList.contains('active');
+        DOM.ambienceSelectDropdown.classList.toggle('active', opening);
         DOM.ambienceSelectTrigger.setAttribute('aria-expanded', opening ? 'true' : 'false');
       });
       document.addEventListener('click', (e) => {
         if (DOM.ambienceCustomSelect && !DOM.ambienceCustomSelect.contains(e.target)) {
-          DOM.ambienceSelectDropdown.classList.add('hidden');
+          DOM.ambienceSelectDropdown.classList.remove('active');
           DOM.ambienceSelectTrigger.setAttribute('aria-expanded', 'false');
         }
       });
@@ -1501,9 +1501,6 @@ document.addEventListener('DOMContentLoaded', () => {
     setTrackTitle(track.title);
     DOM.playerTrackSource.textContent = "Lofi Playlist";
     if (DOM.miniProgressFill) DOM.miniProgressFill.style.width = '0%';
-
-    // Slide player up if collapsed
-    DOM.miniPlayer.classList.remove('collapsed');
 
     // Trigger Play
     DOM.lofiAudio.play().catch(err => {

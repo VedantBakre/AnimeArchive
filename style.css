@@ -2525,6 +2525,10 @@ input:checked + .slider::before {
 }
 
 .mini-player.collapsed .chevron-icon {
+  transform: rotate(0deg);
+}
+
+.mini-player:not(.collapsed) .chevron-icon {
   transform: rotate(180deg);
 }
 

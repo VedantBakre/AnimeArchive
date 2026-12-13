@@ -4,7 +4,7 @@
 
 **Anime Archive** is a warm, minimalist personal digital gallery for curated anime series and films — styled like a calm personal journal rather than a cluttered tracker.
 
-Live Site: **[vedantbakre.github.io/AnimeArchive](https://vedantbakre.github.io/AnimeArchive/)**
+Live Site: **[vedantbakre.github.io/AnimeArchive](https://vedantbakre.github.io/AnimeArchSomeive/)**
 
 ---
 

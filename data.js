@@ -2285,7 +2285,7 @@ const animeList = [
     "thumb": "assets/posters/thumbs/death-note.webp",
     "status": "Pending",
     "fav": false,
-    "recommended": false,
+    "recommended": true,
     "moviesCount": null,
     "ovasCount": null,
     "specialsCount": null,

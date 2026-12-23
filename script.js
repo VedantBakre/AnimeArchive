@@ -3279,6 +3279,19 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       cy += 64;
 
+      // Director & Episodes/Runtime Meta Line (cleanly spaced below pills)
+      const subMeta = [];
+      if (anime.director) subMeta.push(`Dir. ${anime.director}`);
+      if (anime.type === 'Series' && anime.episodes) subMeta.push(`${anime.episodes} Eps`);
+      if (anime.runtime) subMeta.push(`${anime.runtime} mins${anime.type === 'Series' ? '/ep' : ''}`);
+      if (subMeta.length > 0) {
+        ctx.font = '600 16px "Nunito", sans-serif';
+        ctx.fillStyle = textSecondary;
+        const metaLine = wrapCanvasLines(ctx, subMeta.join('   •   '), maxRW, 1)[0] || '';
+        ctx.fillText(metaLine, rx, cy + 4);
+        cy += 24;
+      }
+
       // Genres Row
       if (Array.isArray(anime.genres) && anime.genres.length > 0) {
         let gx = rx;
@@ -3296,20 +3309,7 @@ document.addEventListener('DOMContentLoaded', () => {
           ctx.fillText(g, gx + 12, cy + 20);
           gx += gw + 8;
         });
-        cy += 46;
-      }
-
-      // Director & Episodes/Runtime Meta Line
-      const subMeta = [];
-      if (anime.director) subMeta.push(`Dir. ${anime.director}`);
-      if (anime.type === 'Series' && anime.episodes) subMeta.push(`${anime.episodes} Eps`);
-      if (anime.runtime) subMeta.push(`${anime.runtime} mins${anime.type === 'Series' ? '/ep' : ''}`);
-      if (subMeta.length > 0) {
-        ctx.font = '600 16px "Nunito", sans-serif';
-        ctx.fillStyle = textSecondary;
-        const metaLine = wrapCanvasLines(ctx, subMeta.join('   •   '), maxRW, 1)[0] || '';
-        ctx.fillText(metaLine, rx, cy);
-        cy += 32;
+        cy += 48;
       }
 
       // Personal Thoughts Box (auto-sized to exact line count)

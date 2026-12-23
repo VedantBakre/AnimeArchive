@@ -3212,13 +3212,20 @@ document.addEventListener('DOMContentLoaded', () => {
       const maxRW = W - rx - 76;
       let cy = 104;
 
-      // Eyebrow metadata
+      // Eyebrow metadata (Type, Year, Seasons, Follow-up Movies/OVAs, or Runtime)
       const parts = [anime.type || 'Anime', anime.year || ''].filter(Boolean);
-      if (anime.seasons && anime.type === 'Series') parts.push(`${anime.seasons} ${anime.seasons === 1 ? 'Season' : 'Seasons'}`);
-      ctx.font = '700 18px "Poppins", sans-serif';
+      if (anime.type === 'Series') {
+        if (anime.seasons) parts.push(`${anime.seasons} ${anime.seasons === 1 ? 'Season' : 'Seasons'}`);
+        if (anime.moviesCount) parts.push(`${anime.moviesCount} ${anime.moviesCount === 1 ? 'Movie' : 'Movies'}`);
+        const ovasTotal = (anime.ovasCount || 0) + (anime.specialsCount || 0);
+        if (ovasTotal > 0) parts.push(`${ovasTotal} ${ovasTotal === 1 ? 'OVA' : 'OVAs'}`);
+      } else if (anime.runtime) {
+        parts.push(`${anime.runtime} mins`);
+      }
+      ctx.font = '700 17px "Poppins", sans-serif';
       ctx.fillStyle = accent;
       ctx.fillText(parts.join('  •  ').toUpperCase(), rx, cy);
-      cy += 48;
+      cy += 46;
 
       // English Title (wrapped up to 2 lines)
       ctx.font = '700 44px "Poppins", sans-serif';
@@ -3289,30 +3296,56 @@ document.addEventListener('DOMContentLoaded', () => {
           ctx.fillText(g, gx + 12, cy + 20);
           gx += gw + 8;
         });
-        cy += 52;
+        cy += 46;
       }
 
-      // Personal Thoughts / Synopsis Quote Box
-      const quoteText = anime.feedback
-        ? `"${anime.feedback}"`
-        : (anime.description || '');
-      if (quoteText) {
-        const boxH = 112;
-        drawRoundedRectPath(ctx, rx, cy, maxRW, boxH, 16);
+      // Director & Episodes/Runtime Meta Line
+      const subMeta = [];
+      if (anime.director) subMeta.push(`Dir. ${anime.director}`);
+      if (anime.type === 'Series' && anime.episodes) subMeta.push(`${anime.episodes} Eps`);
+      if (anime.runtime) subMeta.push(`${anime.runtime} mins${anime.type === 'Series' ? '/ep' : ''}`);
+      if (subMeta.length > 0) {
+        ctx.font = '600 16px "Nunito", sans-serif';
+        ctx.fillStyle = textSecondary;
+        const metaLine = wrapCanvasLines(ctx, subMeta.join('   •   '), maxRW, 1)[0] || '';
+        ctx.fillText(metaLine, rx, cy);
+        cy += 32;
+      }
+
+      // Personal Thoughts Box (auto-sized to exact line count)
+      const hasFeedback = Boolean(anime.feedback && String(anime.feedback).trim());
+      if (hasFeedback) {
+        ctx.font = 'italic 600 19px "Nunito", sans-serif';
+        const qLines = wrapCanvasLines(ctx, `"${anime.feedback.trim()}"`, maxRW - 44, 2);
+        const boxH = qLines.length * 26 + 24;
+        drawRoundedRectPath(ctx, rx, cy, maxRW, boxH, 14);
         ctx.fillStyle = isDark ? 'rgba(255,255,255,0.035)' : 'rgba(176,137,104,0.08)';
         ctx.fill();
 
-        // Left accent bar
-        drawRoundedRectPath(ctx, rx, cy + 12, 4, boxH - 24, 2);
+        drawRoundedRectPath(ctx, rx, cy + 10, 4, boxH - 20, 2);
         ctx.fillStyle = accent;
         ctx.fill();
 
-        ctx.font = 'italic 600 20px "Nunito", sans-serif';
         ctx.fillStyle = textPrimary;
-        const qLines = wrapCanvasLines(ctx, quoteText, maxRW - 44, 3);
         qLines.forEach((line, i) => {
-          ctx.fillText(line, rx + 22, cy + 36 + i * 28);
+          ctx.fillText(line, rx + 20, cy + 28 + i * 26);
         });
+        cy += boxH + 16;
+      }
+
+      // Synopsis Preview in remaining space
+      const footerTop = H - 96;
+      const availH = footerTop - cy;
+      if (anime.description && availH >= 32) {
+        const maxSynLines = Math.min(3, Math.floor(availH / 24));
+        if (maxSynLines >= 1) {
+          ctx.font = '400 16px "Nunito", sans-serif';
+          ctx.fillStyle = textSecondary;
+          const synLines = wrapCanvasLines(ctx, anime.description, maxRW, maxSynLines);
+          synLines.forEach((line, i) => {
+            ctx.fillText(line, rx, cy + 14 + i * 24);
+          });
+        }
       }
 
       // Footer Signature

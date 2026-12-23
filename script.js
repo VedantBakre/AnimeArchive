@@ -64,6 +64,10 @@ document.addEventListener('DOMContentLoaded', () => {
     detailModal: document.getElementById('detail-modal'),
     modalBackdrop: document.getElementById('modal-backdrop'),
     modalCloseBtn: document.getElementById('modal-close-btn'),
+    modalShareBtn: document.getElementById('modal-share-btn'),
+    modalShareMenu: document.getElementById('modal-share-menu'),
+    shareCopyLinkBtn: document.getElementById('share-copy-link-btn'),
+    shareSaveCardBtn: document.getElementById('share-save-card-btn'),
     modalPrevBtn: document.getElementById('modal-prev-btn'),
     modalNextBtn: document.getElementById('modal-next-btn'),
     modalPosterImg: document.getElementById('modal-poster-img'),
@@ -740,9 +744,62 @@ document.addEventListener('DOMContentLoaded', () => {
     if (wrapper) wrapper.classList.toggle('panel-open', Boolean(isOpen));
   }
 
+  function setShareMenuOpen(isOpen) {
+    if (!DOM.modalShareMenu || !DOM.modalShareBtn) return;
+    DOM.modalShareMenu.classList.toggle('active', Boolean(isOpen));
+    DOM.modalShareBtn.setAttribute('aria-expanded', Boolean(isOpen) ? 'true' : 'false');
+  }
+
+  function getAnimeSlug(anime) {
+    if (!anime) return '';
+    if (anime.folderName) return String(anime.folderName).trim();
+    return String(anime.name || anime.id)
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/(^-|-$)/g, '') || String(anime.id);
+  }
+
+  function getAnimeShareUrl(anime) {
+    const url = new URL(window.location.href);
+    url.searchParams.set('anime', getAnimeSlug(anime));
+    return url.toString();
+  }
+
+  function syncAnimeUrl(anime) {
+    try {
+      const url = new URL(window.location.href);
+      if (anime) {
+        url.searchParams.set('anime', getAnimeSlug(anime));
+      } else {
+        url.searchParams.delete('anime');
+      }
+      window.history.replaceState(null, '', url.toString());
+    } catch (_) {}
+  }
+
+  function showNotifyToast(message, type = 'info') {
+    let container = document.getElementById('admin-toast-container');
+    if (!container) {
+      container = document.createElement('div');
+      container.id = 'admin-toast-container';
+      container.className = 'admin-toast-container';
+      document.body.appendChild(container);
+    }
+    const toast = document.createElement('div');
+    toast.className = `admin-toast ${type}`;
+    toast.textContent = message;
+    container.appendChild(toast);
+    setTimeout(() => {
+      toast.classList.add('fade-out');
+      setTimeout(() => toast.remove(), 300);
+    }, 3200);
+  }
+
   function closeDetailModal() {
     DOM.detailModal.classList.remove('active');
     setCompanionPanelOpen(false);
+    setShareMenuOpen(false);
+    syncAnimeUrl(null);
     DOM.body.style.overflow = '';
   }
 
@@ -967,6 +1024,9 @@ document.addEventListener('DOMContentLoaded', () => {
   function updateDetailModal() {
     const anime = filteredAnimeList[state.selectedAnimeIndex];
     if (!anime) return;
+
+    setShareMenuOpen(false);
+    syncAnimeUrl(anime);
 
     // Header info
     DOM.modalAnimeName.textContent = anime.name;
@@ -3017,6 +3077,337 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     initRecommendationsCarousel();
+
+    // --- 16.8. Shareable Deep-Links & Collectible PNG Card Generator ---
+    function drawRoundedRectPath(c, x, y, w, h, r) {
+      const rad = Math.min(r, w / 2, h / 2);
+      c.beginPath();
+      c.moveTo(x + rad, y);
+      c.arcTo(x + w, y, x + w, y + h, rad);
+      c.arcTo(x + w, y + h, x, y + h, rad);
+      c.arcTo(x, y + h, x, y, rad);
+      c.arcTo(x, y, x + w, y, rad);
+      c.closePath();
+    }
+
+    function wrapCanvasLines(c, text, maxWidth, maxLines) {
+      const words = String(text || '').split(/\s+/).filter(Boolean);
+      const lines = [];
+      let line = '';
+      for (const word of words) {
+        const test = line ? `${line} ${word}` : word;
+        if (c.measureText(test).width <= maxWidth) {
+          line = test;
+        } else {
+          if (line) lines.push(line);
+          line = word;
+          if (lines.length === maxLines) break;
+        }
+      }
+      if (line && lines.length < maxLines) lines.push(line);
+      if (lines.length === maxLines && words.join(' ').length > lines.join(' ').length) {
+        let last = lines[maxLines - 1];
+        while (last.length > 3 && c.measureText(`${last}…`).width > maxWidth) {
+          last = last.slice(0, -1);
+        }
+        lines[maxLines - 1] = `${last}…`;
+      }
+      return lines;
+    }
+
+    function loadCanvasImage(src) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => resolve(img);
+        img.onerror = reject;
+        img.src = src;
+      });
+    }
+
+    async function generateShareCardPNG(anime) {
+      if (document.fonts && document.fonts.ready) {
+        await document.fonts.ready;
+      }
+
+      const W = 1200;
+      const H = 675;
+      const canvas = document.createElement('canvas');
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const isDark = document.body.classList.contains('dark-theme');
+      const bg1 = isDark ? '#181412' : '#FAF5EE';
+      const bg2 = isDark ? '#251F1B' : '#EFE5D8';
+      const cardBg = isDark ? 'rgba(38, 32, 28, 0.88)' : 'rgba(255, 252, 247, 0.9)';
+      const textPrimary = isDark ? '#F2EAE1' : '#2C2724';
+      const textSecondary = isDark ? '#B7A99C' : '#6B625C';
+      const accent = isDark ? '#C59D6F' : '#B08968';
+      const borderCol = isDark ? 'rgba(197, 157, 111, 0.28)' : 'rgba(176, 137, 104, 0.28)';
+
+      // Base warm gradient
+      const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+      bgGrad.addColorStop(0, bg1);
+      bgGrad.addColorStop(1, bg2);
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Load active poster (fallback to placeholder)
+      const posterSrc = (anime.posters && anime.posters[state.selectedPosterIndex])
+        || (anime.posters && anime.posters[0])
+        || anime.thumb
+        || 'assets/posters/placeholder.jpg';
+      let posterImg = null;
+      try {
+        posterImg = await loadCanvasImage(posterSrc);
+      } catch (_) {}
+
+      // Soft ambient poster glow in background
+      if (posterImg) {
+        ctx.save();
+        ctx.globalAlpha = isDark ? 0.16 : 0.12;
+        ctx.filter = 'blur(42px)';
+        ctx.drawImage(posterImg, W * 0.45, -80, W * 0.7, H + 160);
+        ctx.restore();
+      }
+
+      // Outer glass frame
+      ctx.save();
+      drawRoundedRectPath(ctx, 36, 36, W - 72, H - 72, 28);
+      ctx.fillStyle = cardBg;
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = borderCol;
+      ctx.stroke();
+      ctx.restore();
+
+      // Left Poster Frame
+      const px = 72;
+      const py = 74;
+      const pw = 356;
+      const ph = 526;
+      ctx.save();
+      ctx.shadowColor = isDark ? 'rgba(0,0,0,0.55)' : 'rgba(58,46,37,0.22)';
+      ctx.shadowBlur = 28;
+      ctx.shadowOffsetY = 12;
+      drawRoundedRectPath(ctx, px, py, pw, ph, 20);
+      ctx.fillStyle = isDark ? '#2B2420' : '#E7DCCE';
+      ctx.fill();
+      ctx.restore();
+
+      if (posterImg) {
+        ctx.save();
+        drawRoundedRectPath(ctx, px, py, pw, ph, 20);
+        ctx.clip();
+        const scale = Math.max(pw / posterImg.width, ph / posterImg.height);
+        const dw = posterImg.width * scale;
+        const dh = posterImg.height * scale;
+        ctx.drawImage(posterImg, px + (pw - dw) / 2, py + (ph - dh) / 2, dw, dh);
+        ctx.restore();
+      }
+
+      // Right Metadata Column
+      const rx = 472;
+      const maxRW = W - rx - 76;
+      let cy = 104;
+
+      // Eyebrow metadata
+      const parts = [anime.type || 'Anime', anime.year || ''].filter(Boolean);
+      if (anime.seasons && anime.type === 'Series') parts.push(`${anime.seasons} ${anime.seasons === 1 ? 'Season' : 'Seasons'}`);
+      ctx.font = '700 18px "Poppins", sans-serif';
+      ctx.fillStyle = accent;
+      ctx.fillText(parts.join('  •  ').toUpperCase(), rx, cy);
+      cy += 48;
+
+      // English Title (wrapped up to 2 lines)
+      ctx.font = '700 44px "Poppins", sans-serif';
+      ctx.fillStyle = textPrimary;
+      const titleLines = wrapCanvasLines(ctx, anime.name, maxRW, 2);
+      titleLines.forEach(line => {
+        ctx.fillText(line, rx, cy);
+        cy += 52;
+      });
+
+      // Japanese Name
+      if (anime.japaneseName) {
+        ctx.font = 'italic 600 20px "Nunito", sans-serif';
+        ctx.fillStyle = textSecondary;
+        const jpLines = wrapCanvasLines(ctx, anime.japaneseName, maxRW, 1);
+        ctx.fillText(jpLines[0] || '', rx, cy);
+        cy += 38;
+      } else {
+        cy += 12;
+      }
+
+      // Rating Pills Row
+      cy += 10;
+      let badgeX = rx;
+      const badges = [];
+      if (anime.myRating && anime.myRating !== 'N/A') {
+        badges.push({ label: `★ My Rating: ${anime.myRating}${anime.fav ? '  ❤' : ''}`, primary: true });
+      }
+      if (anime.rating) {
+        badges.push({ label: `MAL: ${anime.rating}/10`, primary: false });
+      }
+      if (anime.studio) {
+        badges.push({ label: anime.studio, primary: false });
+      }
+
+      ctx.font = '700 17px "Poppins", sans-serif';
+      badges.forEach(b => {
+        const bw = ctx.measureText(b.label).width + 30;
+        if (badgeX + bw > rx + maxRW) return;
+        drawRoundedRectPath(ctx, badgeX, cy, bw, 38, 19);
+        ctx.fillStyle = b.primary ? accent : (isDark ? 'rgba(255,255,255,0.06)' : 'rgba(176,137,104,0.12)');
+        ctx.fill();
+        if (!b.primary) {
+          ctx.lineWidth = 1;
+          ctx.strokeStyle = borderCol;
+          ctx.stroke();
+        }
+        ctx.fillStyle = b.primary ? (isDark ? '#181412' : '#FAF5EE') : textPrimary;
+        ctx.fillText(b.label, badgeX + 15, cy + 25);
+        badgeX += bw + 12;
+      });
+      cy += 64;
+
+      // Genres Row
+      if (Array.isArray(anime.genres) && anime.genres.length > 0) {
+        let gx = rx;
+        ctx.font = '600 15px "Poppins", sans-serif';
+        anime.genres.slice(0, 4).forEach(g => {
+          const gw = ctx.measureText(g).width + 24;
+          if (gx + gw > rx + maxRW) return;
+          drawRoundedRectPath(ctx, gx, cy, gw, 30, 15);
+          ctx.fillStyle = isDark ? 'rgba(255,255,255,0.04)' : 'rgba(176,137,104,0.09)';
+          ctx.fill();
+          ctx.lineWidth = 1;
+          ctx.strokeStyle = borderCol;
+          ctx.stroke();
+          ctx.fillStyle = textSecondary;
+          ctx.fillText(g, gx + 12, cy + 20);
+          gx += gw + 8;
+        });
+        cy += 52;
+      }
+
+      // Personal Thoughts / Synopsis Quote Box
+      const quoteText = anime.feedback
+        ? `"${anime.feedback}"`
+        : (anime.description || '');
+      if (quoteText) {
+        const boxH = 112;
+        drawRoundedRectPath(ctx, rx, cy, maxRW, boxH, 16);
+        ctx.fillStyle = isDark ? 'rgba(255,255,255,0.035)' : 'rgba(176,137,104,0.08)';
+        ctx.fill();
+
+        // Left accent bar
+        drawRoundedRectPath(ctx, rx, cy + 12, 4, boxH - 24, 2);
+        ctx.fillStyle = accent;
+        ctx.fill();
+
+        ctx.font = 'italic 600 20px "Nunito", sans-serif';
+        ctx.fillStyle = textPrimary;
+        const qLines = wrapCanvasLines(ctx, quoteText, maxRW - 44, 3);
+        qLines.forEach((line, i) => {
+          ctx.fillText(line, rx + 22, cy + 36 + i * 28);
+        });
+      }
+
+      // Footer Signature
+      ctx.font = '600 16px "Poppins", sans-serif';
+      ctx.fillStyle = textSecondary;
+      ctx.fillText('🌸  Anime Archive  •  vedantbakre.github.io/AnimeArchive', rx, H - 72);
+
+      return new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
+    }
+
+    if (DOM.modalShareBtn && DOM.modalShareMenu) {
+      DOM.modalShareBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = DOM.modalShareMenu.classList.contains('active');
+        setShareMenuOpen(!isOpen);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!DOM.modalShareMenu.contains(e.target) && e.target !== DOM.modalShareBtn) {
+          setShareMenuOpen(false);
+        }
+      });
+    }
+
+    if (DOM.shareCopyLinkBtn) {
+      DOM.shareCopyLinkBtn.addEventListener('click', async () => {
+        const anime = filteredAnimeList[state.selectedAnimeIndex];
+        if (!anime) return;
+        const shareUrl = getAnimeShareUrl(anime);
+        try {
+          await navigator.clipboard.writeText(shareUrl);
+          showNotifyToast(`Link copied for ${anime.name}!`, 'success');
+        } catch (_) {
+          if (navigator.share) {
+            await navigator.share({ title: `${anime.name} — Anime Archive`, url: shareUrl }).catch(() => {});
+          } else {
+            showNotifyToast('Copy failed — use the address bar URL.', 'info');
+          }
+        }
+        setShareMenuOpen(false);
+      });
+    }
+
+    if (DOM.shareSaveCardBtn) {
+      DOM.shareSaveCardBtn.addEventListener('click', async () => {
+        const anime = filteredAnimeList[state.selectedAnimeIndex];
+        if (!anime) return;
+        DOM.shareSaveCardBtn.disabled = true;
+        try {
+          const blob = await generateShareCardPNG(anime);
+          if (!blob) throw new Error('Could not generate card image.');
+          const fileName = `${getAnimeSlug(anime)}-anime-archive.png`;
+          const file = new File([blob], fileName, { type: 'image/png' });
+
+          if (navigator.canShare && navigator.canShare({ files: [file] }) && window.innerWidth <= 768) {
+            await navigator.share({
+              title: `${anime.name} — Anime Archive`,
+              url: getAnimeShareUrl(anime),
+              files: [file],
+            });
+          } else {
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = fileName;
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 1500);
+            showNotifyToast(`Saved ${fileName}!`, 'success');
+          }
+        } catch (err) {
+          console.error(err);
+          showNotifyToast('Could not export card image.', 'error');
+        } finally {
+          DOM.shareSaveCardBtn.disabled = false;
+          setShareMenuOpen(false);
+        }
+      });
+    }
+
+    // Open shared anime automatically if ?anime=<slug> is present in URL
+    (function loadInitialDeepLink() {
+      const slug = new URLSearchParams(window.location.search).get('anime');
+      if (!slug) return;
+      const target = slug.trim().toLowerCase();
+      const match = animeList.find(a =>
+        getAnimeSlug(a).toLowerCase() === target ||
+        String(a.id) === target ||
+        (a.name || '').trim().toLowerCase() === target
+      );
+      if (match) {
+        openDetailModal(match.id);
+      }
+    })();
 
     // --- 17. Expose Public API for Admin Mode ---
     // Admin.js (loaded separately) needs to re-render the grid and

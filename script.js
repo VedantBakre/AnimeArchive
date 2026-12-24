@@ -16,6 +16,8 @@ document.addEventListener('DOMContentLoaded', () => {
     currentTrackIndex: 0,
     activeAtmosphere: 'none', // atmosphere id or 'none'
     activeFilter: 'all',     // 'all' | 'movie' | 'series' | 'watched' | 'pending' | 'fav'
+    activeMood: 'all',       // 'all' | 'heartbreak' | 'hype' | 'cozy' | 'mindbending'
+    viewMode: 'grid',        // 'grid' | 'timeline'
     searchQuery: '',
     selectedAnimeIndex: -1,   // index of current anime in active list
     selectedPosterIndex: 0,   // active alternate poster index
@@ -56,8 +58,12 @@ document.addEventListener('DOMContentLoaded', () => {
     searchBox: document.getElementById('search-box'),
     searchClearBtn: document.getElementById('search-clear-btn'),
     filterTabs: document.querySelectorAll('.filter-tab'),
+    moodChips: document.querySelectorAll('.mood-chip'),
     sortSelect: document.getElementById('sort-select'),
+    viewGridBtn: document.getElementById('view-grid-btn'),
+    viewTimelineBtn: document.getElementById('view-timeline-btn'),
     animeGrid: document.getElementById('anime-grid'),
+    animeTimeline: document.getElementById('anime-timeline'),
     noResults: document.getElementById('no-results'),
 
     // Detail Modal
@@ -460,12 +466,40 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { rootMargin: '420px 0px' });
   }
 
-  // --- 5. Grid Rendering & Dynamic Cards ---
+  // --- 5. Grid & Timeline Rendering & Dynamic Cards ---
+  const MOOD_GENRES = {
+    heartbreak: ['drama', 'psychological'],
+    hype: ['action', 'adventure', 'sports', 'sci-fi'],
+    cozy: ['slice of life', 'comedy', 'romance', 'music'],
+    mindbending: ['mystery', 'psychological', 'thriller', 'sci-fi', 'supernatural']
+  };
+
+  const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasFinePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  function hexToRgba(hex, alpha = 0.4) {
+    if (!hex || typeof hex !== 'string') return '';
+    const clean = hex.replace('#', '').trim();
+    if (clean.length !== 6) return '';
+    const r = parseInt(clean.slice(0, 2), 16);
+    const g = parseInt(clean.slice(2, 4), 16);
+    const b = parseInt(clean.slice(4, 6), 16);
+    if ([r, g, b].some(Number.isNaN)) return '';
+    return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+  }
+
   function createAnimeCard(anime, index) {
     const card = document.createElement('div');
     card.className = 'anime-card';
     card.dataset.id = anime.id;
     // Removed inline animation delay; we use IntersectionObserver for scroll-reveal now.
+
+    if (anime.accentColor) {
+      const haloColor = hexToRgba(anime.accentColor, 0.42);
+      if (haloColor) {
+        card.style.setProperty('--card-halo', haloColor);
+      }
+    }
 
     // Lightweight WebP thumbnail for grid cards (fallback to full poster)
     const posterSrc = anime.thumb
@@ -536,6 +570,29 @@ document.addEventListener('DOMContentLoaded', () => {
     card.addEventListener('mouseenter', () => preloadAnimePosters(anime), { once: true });
     card.addEventListener('touchstart', () => preloadAnimePosters(anime), { passive: true, once: true });
 
+    if (!prefersReducedMotion && hasFinePointer) {
+      card.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        const rect = card.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const px = (e.clientX - rect.left) / rect.width;
+        const py = (e.clientY - rect.top) / rect.height;
+        const tiltY = (px - 0.5) * 8;
+        const tiltX = (0.5 - py) * 8;
+        card.style.setProperty('--tilt-x', `${tiltX.toFixed(2)}deg`);
+        card.style.setProperty('--tilt-y', `${tiltY.toFixed(2)}deg`);
+        card.style.setProperty('--glare-x', `${(px * 100).toFixed(1)}%`);
+        card.style.setProperty('--glare-y', `${(py * 100).toFixed(1)}%`);
+      });
+
+      card.addEventListener('pointerleave', () => {
+        card.style.removeProperty('--tilt-x');
+        card.style.removeProperty('--tilt-y');
+        card.style.removeProperty('--glare-x');
+        card.style.removeProperty('--glare-y');
+      });
+    }
+
     card.addEventListener('click', () => openDetailModal(anime.id));
     return card;
   }
@@ -574,11 +631,111 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  function renderTimeline() {
+    if (!DOM.animeTimeline) return;
+    DOM.animeTimeline.innerHTML = '';
+
+    if (filteredAnimeList.length === 0) {
+      DOM.animeTimeline.classList.add('hidden');
+      DOM.noResults.classList.remove('hidden');
+      return;
+    }
+
+    DOM.noResults.classList.add('hidden');
+    DOM.animeTimeline.classList.remove('hidden');
+
+    const groups = new Map();
+    filteredAnimeList.forEach(anime => {
+      const yearKey = anime.year ? String(anime.year) : 'TBA';
+      if (!groups.has(yearKey)) groups.set(yearKey, []);
+      groups.get(yearKey).push(anime);
+    });
+
+    const sortedYears = Array.from(groups.keys()).sort((a, b) => {
+      if (a === 'TBA') return 1;
+      if (b === 'TBA') return -1;
+      return Number(b) - Number(a);
+    });
+
+    const frag = document.createDocumentFragment();
+    sortedYears.forEach(year => {
+      const entries = groups.get(year);
+      const groupEl = document.createElement('section');
+      groupEl.className = 'timeline-year-group';
+
+      const railEl = document.createElement('div');
+      railEl.className = 'timeline-year-rail';
+      railEl.innerHTML = `
+        <span class="timeline-year-pill">${year}</span>
+        <span class="timeline-year-count">${entries.length} ${entries.length === 1 ? 'title' : 'titles'}</span>
+      `;
+
+      const listEl = document.createElement('div');
+      listEl.className = 'timeline-entries-list';
+
+      entries.forEach(anime => {
+        const entry = document.createElement('article');
+        entry.className = 'timeline-entry-card';
+        entry.dataset.id = anime.id;
+
+        if (anime.accentColor) {
+          entry.style.setProperty('--entry-accent', anime.accentColor);
+          const halo = hexToRgba(anime.accentColor, 0.32);
+          if (halo) entry.style.setProperty('--entry-halo', halo);
+        }
+
+        const thumbSrc = anime.thumb
+          || (anime.posters && anime.posters.length > 0 ? anime.posters[0] : 'assets/posters/placeholder.jpg');
+        const ratingText = anime.myRating
+          ? `★ ${anime.myRating}`
+          : (anime.rating ? `MAL ${anime.rating}/10` : '');
+        const metaParts = [
+          anime.type || 'Anime',
+          anime.studio || 'Unknown Studio',
+          (anime.status || '').toLowerCase() === 'watched' ? 'Watched' : 'Plan to Watch'
+        ];
+
+        entry.innerHTML = `
+          <img class="timeline-entry-thumb" src="${thumbSrc}" alt="${anime.name}" loading="lazy" decoding="async">
+          <div class="timeline-entry-body">
+            <div class="timeline-entry-top">
+              <h3 class="timeline-entry-title">${anime.name}${anime.fav ? ' ❤' : ''}</h3>
+              ${ratingText ? `<span class="timeline-entry-rating">${ratingText}</span>` : ''}
+            </div>
+            <div class="timeline-entry-meta">${metaParts.join(' • ')}</div>
+            ${anime.thoughts ? `<div class="timeline-entry-thoughts">“${anime.thoughts}”</div>` : ''}
+          </div>
+        `;
+
+        entry.addEventListener('click', () => openDetailModal(anime.id));
+        listEl.appendChild(entry);
+      });
+
+      groupEl.appendChild(railEl);
+      groupEl.appendChild(listEl);
+      frag.appendChild(groupEl);
+    });
+
+    DOM.animeTimeline.appendChild(frag);
+  }
+
   function renderGrid() {
     if (gridObserver) gridObserver.disconnect();
     if (gridSentinel && sentinelObserver) sentinelObserver.unobserve(gridSentinel);
     DOM.animeGrid.innerHTML = '';
     renderedCount = 0;
+
+    if (state.viewMode === 'timeline' && DOM.animeTimeline) {
+      DOM.animeGrid.classList.add('hidden');
+      renderTimeline();
+      return;
+    }
+
+    if (DOM.animeTimeline) {
+      DOM.animeTimeline.classList.add('hidden');
+      DOM.animeTimeline.innerHTML = '';
+    }
+    DOM.animeGrid.classList.remove('hidden');
 
     if (filteredAnimeList.length === 0) {
       DOM.noResults.classList.remove('hidden');
@@ -603,6 +760,13 @@ document.addEventListener('DOMContentLoaded', () => {
       if (filter === 'watched' && a.status !== 'Watched') return false;
       if (filter === 'pending' && a.status !== 'Pending') return false;
       if (filter === 'fav' && !a.fav) return false;
+
+      // 1.5 Mood / Vibe Filter
+      if (state.activeMood !== 'all') {
+        const moodTargets = MOOD_GENRES[state.activeMood] || [];
+        const genresLower = (a.genres || []).map(g => g.toLowerCase());
+        if (!moodTargets.some(target => genresLower.includes(target))) return false;
+      }
 
       // 2. Query search input match
       if (query !== '') {
@@ -706,6 +870,42 @@ document.addEventListener('DOMContentLoaded', () => {
       filterAndSearch();
     });
   });
+
+  DOM.moodChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const mood = chip.dataset.mood;
+      state.activeMood = state.activeMood === mood ? 'all' : mood;
+      DOM.moodChips.forEach(c => {
+        const active = c.dataset.mood === state.activeMood;
+        c.classList.toggle('active', active);
+        c.setAttribute('aria-pressed', String(active));
+      });
+      filterAndSearch();
+    });
+  });
+
+  function setViewMode(mode) {
+    if (state.viewMode === mode) return;
+    state.viewMode = mode;
+    if (DOM.viewGridBtn) {
+      const isGrid = mode === 'grid';
+      DOM.viewGridBtn.classList.toggle('active', isGrid);
+      DOM.viewGridBtn.setAttribute('aria-pressed', String(isGrid));
+    }
+    if (DOM.viewTimelineBtn) {
+      const isTimeline = mode === 'timeline';
+      DOM.viewTimelineBtn.classList.toggle('active', isTimeline);
+      DOM.viewTimelineBtn.setAttribute('aria-pressed', String(isTimeline));
+    }
+    renderGrid();
+  }
+
+  if (DOM.viewGridBtn) {
+    DOM.viewGridBtn.addEventListener('click', () => setViewMode('grid'));
+  }
+  if (DOM.viewTimelineBtn) {
+    DOM.viewTimelineBtn.addEventListener('click', () => setViewMode('timeline'));
+  }
 
   // --- 7. Detail Popup Modal with Smooth Navigation ---
   function openDetailModal(animeId) {

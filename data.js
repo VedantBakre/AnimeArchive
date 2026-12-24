@@ -144,6 +144,7 @@ const animeList = [
       "assets/posters/your-name/3.jpg"
     ],
     "thumb": "assets/posters/thumbs/your-name.webp",
+    "accentColor": "#3b3b93",
     "status": "Watched",
     "fav": true,
     "recommended": true,
@@ -210,6 +211,7 @@ const animeList = [
       "assets/posters/suzume/2.webp"
     ],
     "thumb": "assets/posters/thumbs/suzume.webp",
+    "accentColor": "#2f99b4",
     "status": "Watched",
     "fav": false,
     "recommended": true,
@@ -269,6 +271,7 @@ const animeList = [
       "assets/posters/i-want-to-eat-your-pancreas/2.webp"
     ],
     "thumb": "assets/posters/thumbs/i-want-to-eat-your-pancreas.webp",
+    "accentColor": "#e08be0",
     "status": "Watched",
     "fav": true,
     "recommended": false,
@@ -329,6 +332,7 @@ const animeList = [
       "assets/posters/weathering-with-you/2.webp"
     ],
     "thumb": "assets/posters/thumbs/weathering-with-you.webp",
+    "accentColor": "#1c719c",
     "status": "Watched",
     "fav": false,
     "recommended": true,
@@ -387,6 +391,7 @@ const animeList = [
       "assets/posters/garden-of-words/1.webp"
     ],
     "thumb": "assets/posters/thumbs/garden-of-words.webp",
+    "accentColor": "#369365",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -447,6 +452,7 @@ const animeList = [
       "assets/posters/horimiya/2.webp"
     ],
     "thumb": "assets/posters/thumbs/horimiya.webp",
+    "accentColor": "#e08b8b",
     "status": "Watched",
     "fav": false,
     "recommended": true,
@@ -511,6 +517,7 @@ const animeList = [
       "assets/posters/demon-slayer/7.webp"
     ],
     "thumb": "assets/posters/thumbs/demon-slayer.webp",
+    "accentColor": "#e08b8b",
     "status": "Watched",
     "fav": false,
     "recommended": true,
@@ -629,6 +636,7 @@ const animeList = [
       "assets/posters/your-lie-in-april/3.webp"
     ],
     "thumb": "assets/posters/thumbs/your-lie-in-april.webp",
+    "accentColor": "#1c5c9c",
     "status": "Watched",
     "fav": true,
     "recommended": true,
@@ -689,6 +697,7 @@ const animeList = [
       "assets/posters/tunnel-to-the-summer/2.webp"
     ],
     "thumb": "assets/posters/thumbs/tunnel-to-the-summer.webp",
+    "accentColor": "#44ace0",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -748,6 +757,7 @@ const animeList = [
       "assets/posters/ride-your-wave/1.webp"
     ],
     "thumb": "assets/posters/thumbs/ride-your-wave.webp",
+    "accentColor": "#28b2e0",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -806,6 +816,7 @@ const animeList = [
       "assets/posters/5cm-per-sec/1.webp"
     ],
     "thumb": "assets/posters/thumbs/5cm-per-sec.webp",
+    "accentColor": "#363693",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -869,6 +880,7 @@ const animeList = [
       "assets/posters/bunny-girl-senpai/5.webp"
     ],
     "thumb": "assets/posters/thumbs/bunny-girl-senpai.webp",
+    "accentColor": "#1a1a93",
     "status": "Watched",
     "fav": true,
     "recommended": false,
@@ -978,6 +990,7 @@ const animeList = [
       "assets/posters/dress-up-darling/2.webp"
     ],
     "thumb": "assets/posters/thumbs/dress-up-darling.webp",
+    "accentColor": "#e05e44",
     "status": "Watched",
     "fav": false,
     "recommended": true,
@@ -1037,6 +1050,7 @@ const animeList = [
       "assets/posters/forest-of-fireflies/1.webp"
     ],
     "thumb": "assets/posters/thumbs/forest-of-fireflies.webp",
+    "accentColor": "#769358",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -1098,6 +1112,7 @@ const animeList = [
       "assets/posters/dandadan/2.webp"
     ],
     "thumb": "assets/posters/thumbs/dandadan.webp",
+    "accentColor": "#9c1c1c",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -1158,6 +1173,7 @@ const animeList = [
       "assets/posters/cosmic-princess-kaguya/2.webp"
     ],
     "thumb": "assets/posters/thumbs/cosmic-princess-kaguya.webp",
+    "accentColor": "#cc7e7e",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -1216,6 +1232,7 @@ const animeList = [
       "assets/posters/to-every-you-ive-loved-before/1.webp"
     ],
     "thumb": "assets/posters/thumbs/to-every-you-ive-loved-before.webp",
+    "accentColor": "#8bc3e0",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -1274,6 +1291,7 @@ const animeList = [
       "assets/posters/to-me-the-one-who-loved-you/1.webp"
     ],
     "thumb": "assets/posters/thumbs/to-me-the-one-who-loved-you.webp",
+    "accentColor": "#935b5b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1335,6 +1353,7 @@ const animeList = [
       "assets/posters/cyberpunk-edgerunners/3.webp"
     ],
     "thumb": "assets/posters/thumbs/cyberpunk-edgerunners.webp",
+    "accentColor": "#1a7593",
     "status": "Watched",
     "fav": false,
     "recommended": true,
@@ -1397,6 +1416,7 @@ const animeList = [
       "assets/posters/arcane/2.webp"
     ],
     "thumb": "assets/posters/thumbs/arcane.webp",
+    "accentColor": "#935252",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -1444,6 +1464,7 @@ const animeList = [
       "assets/posters/silent-voice/2.webp"
     ],
     "thumb": "assets/posters/thumbs/silent-voice.webp",
+    "accentColor": "#5ec6e0",
     "status": "Watched",
     "fav": true,
     "recommended": true,
@@ -1501,6 +1522,7 @@ const animeList = [
       "assets/posters/graves-of-the-fireflies/1.webp"
     ],
     "thumb": "assets/posters/thumbs/graves-of-the-fireflies.webp",
+    "accentColor": "#931a1a",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1560,6 +1582,7 @@ const animeList = [
       "assets/posters/anthem-of-the-heart/2.webp"
     ],
     "thumb": "assets/posters/thumbs/anthem-of-the-heart.webp",
+    "accentColor": "#935b5b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1608,6 +1631,7 @@ const animeList = [
       "assets/posters/attack-on-titan/1.webp"
     ],
     "thumb": "assets/posters/thumbs/attack-on-titan.webp",
+    "accentColor": "#93431a",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1724,6 +1748,7 @@ const animeList = [
       "assets/posters/lull-in-the-sea/1.webp"
     ],
     "thumb": "assets/posters/thumbs/lull-in-the-sea.webp",
+    "accentColor": "#28cde0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1783,6 +1808,7 @@ const animeList = [
       "assets/posters/hyouka/2.webp"
     ],
     "thumb": "assets/posters/thumbs/hyouka.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1843,6 +1869,7 @@ const animeList = [
       "assets/posters/darling-in-the-franxx/1.webp"
     ],
     "thumb": "assets/posters/thumbs/darling-in-the-franxx.webp",
+    "accentColor": "#e02828",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1902,6 +1929,7 @@ const animeList = [
       "assets/posters/re-zero/1.webp"
     ],
     "thumb": "assets/posters/thumbs/re-zero.webp",
+    "accentColor": "#935b93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -1990,6 +2018,7 @@ const animeList = [
       "assets/posters/fireworks/1.webp"
     ],
     "thumb": "assets/posters/thumbs/fireworks.webp",
+    "accentColor": "#8bb5e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2049,6 +2078,7 @@ const animeList = [
       "assets/posters/hello-world/1.webp"
     ],
     "thumb": "assets/posters/thumbs/hello-world.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2107,6 +2137,7 @@ const animeList = [
       "assets/posters/summer-ghost/1.webp"
     ],
     "thumb": "assets/posters/thumbs/summer-ghost.webp",
+    "accentColor": "#363693",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2165,6 +2196,7 @@ const animeList = [
       "assets/posters/look-back/1.webp"
     ],
     "thumb": "assets/posters/thumbs/look-back.webp",
+    "accentColor": "#935b5b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2225,6 +2257,7 @@ const animeList = [
       "assets/posters/vinland-saga/2.webp"
     ],
     "thumb": "assets/posters/thumbs/vinland-saga.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2283,6 +2316,7 @@ const animeList = [
       "assets/posters/death-note/1.webp"
     ],
     "thumb": "assets/posters/thumbs/death-note.webp",
+    "accentColor": "#1a5793",
     "status": "Pending",
     "fav": false,
     "recommended": true,
@@ -2343,6 +2377,7 @@ const animeList = [
       "assets/posters/clannad/2.webp"
     ],
     "thumb": "assets/posters/thumbs/clannad.webp",
+    "accentColor": "#1a1a93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2401,6 +2436,7 @@ const animeList = [
       "assets/posters/insomniacs-after-school/1.webp"
     ],
     "thumb": "assets/posters/thumbs/insomniacs-after-school.webp",
+    "accentColor": "#1a3893",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2461,6 +2497,7 @@ const animeList = [
       "assets/posters/the-apothecary-diaries/2.webp"
     ],
     "thumb": "assets/posters/thumbs/the-apothecary-diaries.webp",
+    "accentColor": "#8be0e0",
     "status": "Watched",
     "fav": true,
     "recommended": true,
@@ -2519,6 +2556,7 @@ const animeList = [
       "assets/posters/jujutsu-kaisen/1.webp"
     ],
     "thumb": "assets/posters/thumbs/jujutsu-kaisen.webp",
+    "accentColor": "#931a1a",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2610,6 +2648,7 @@ const animeList = [
       "assets/posters/anohana/1.webp"
     ],
     "thumb": "assets/posters/thumbs/anohana.webp",
+    "accentColor": "#2035b4",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2656,6 +2695,7 @@ const animeList = [
       "assets/posters/days-to-the-wedding/1.webp"
     ],
     "thumb": "assets/posters/thumbs/days-to-the-wedding.webp",
+    "accentColor": "#28b2e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2715,6 +2755,7 @@ const animeList = [
       "assets/posters/blue-box/2.webp"
     ],
     "thumb": "assets/posters/thumbs/blue-box.webp",
+    "accentColor": "#5b5b93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2774,6 +2815,7 @@ const animeList = [
       "assets/posters/the-angel-next-door-spoils-me-rotten/2.webp"
     ],
     "thumb": "assets/posters/thumbs/the-angel-next-door-spoils-me-rotten.webp",
+    "accentColor": "#8be0e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2832,6 +2874,7 @@ const animeList = [
       "assets/posters/the-dangers-in-my-heart/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-dangers-in-my-heart.webp",
+    "accentColor": "#cc7e7e",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2890,6 +2933,7 @@ const animeList = [
       "assets/posters/more-than-a-married-couple-but-not-lovers/1.webp"
     ],
     "thumb": "assets/posters/thumbs/more-than-a-married-couple-but-not-lovers.webp",
+    "accentColor": "#5399e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -2949,6 +2993,7 @@ const animeList = [
       "assets/posters/kaguya-sama-love-is-war/2.webp"
     ],
     "thumb": "assets/posters/thumbs/kaguya-sama-love-is-war.webp",
+    "accentColor": "#935b5b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3049,6 +3094,7 @@ const animeList = [
       "assets/posters/toradora/1.webp"
     ],
     "thumb": "assets/posters/thumbs/toradora.webp",
+    "accentColor": "#e08ba7",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3108,6 +3154,7 @@ const animeList = [
       "assets/posters/erased/1.webp"
     ],
     "thumb": "assets/posters/thumbs/erased.webp",
+    "accentColor": "#935252",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3166,6 +3213,7 @@ const animeList = [
       "assets/posters/classroom-of-the-elite/1.webp"
     ],
     "thumb": "assets/posters/thumbs/classroom-of-the-elite.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3224,6 +3272,7 @@ const animeList = [
       "assets/posters/spy-family/1.webp"
     ],
     "thumb": "assets/posters/thumbs/spy-family.webp",
+    "accentColor": "#2884e0",
     "status": "Pending",
     "fav": false,
     "recommended": true,
@@ -3282,6 +3331,7 @@ const animeList = [
       "assets/posters/alya-sometimes-hides-her-feelings-in-russian/1.webp"
     ],
     "thumb": "assets/posters/thumbs/alya-sometimes-hides-her-feelings-in-russian.webp",
+    "accentColor": "#e08b8b",
     "status": "Watched",
     "fav": false,
     "recommended": false,
@@ -3340,6 +3390,7 @@ const animeList = [
       "assets/posters/the-fragrant-flower-blooms-with-dignity/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-fragrant-flower-blooms-with-dignity.webp",
+    "accentColor": "#6a99e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3400,6 +3451,7 @@ const animeList = [
       "assets/posters/howl's-moving-castle/2.webp"
     ],
     "thumb": "assets/posters/thumbs/howl's-moving-castle.webp",
+    "accentColor": "#2484cc",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3459,6 +3511,7 @@ const animeList = [
       "assets/posters/chainsaw-man/1.webp"
     ],
     "thumb": "assets/posters/thumbs/chainsaw-man.webp",
+    "accentColor": "#3b5893",
     "status": "Watched",
     "fav": false,
     "recommended": true,
@@ -3542,6 +3595,7 @@ const animeList = [
       "assets/posters/too-many-losing-heroines/1.webp"
     ],
     "thumb": "assets/posters/thumbs/too-many-losing-heroines.webp",
+    "accentColor": "#206ab4",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3600,6 +3654,7 @@ const animeList = [
       "assets/posters/josee-the-tiger-and-the-fish/1.webp"
     ],
     "thumb": "assets/posters/thumbs/josee-the-tiger-and-the-fish.webp",
+    "accentColor": "#8be0e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3660,6 +3715,7 @@ const animeList = [
       "assets/posters/takopi's-original-sin/2.webp"
     ],
     "thumb": "assets/posters/thumbs/takopi's-original-sin.webp",
+    "accentColor": "#935b5b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3718,6 +3774,7 @@ const animeList = [
       "assets/posters/love-unseen-beneath-the-clear-night-sky/1.webp"
     ],
     "thumb": "assets/posters/thumbs/love-unseen-beneath-the-clear-night-sky.webp",
+    "accentColor": "#8bb5e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3777,6 +3834,7 @@ const animeList = [
       "assets/posters/oh-boy-was-i-wrong-about-her/1.webp"
     ],
     "thumb": "assets/posters/thumbs/oh-boy-was-i-wrong-about-her.webp",
+    "accentColor": "#246ccc",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3836,6 +3894,7 @@ const animeList = [
       "assets/posters/i-want-to-love-you-till-your-dying-day/1.webp"
     ],
     "thumb": "assets/posters/thumbs/i-want-to-love-you-till-your-dying-day.webp",
+    "accentColor": "#9c609c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3894,6 +3953,7 @@ const animeList = [
       "assets/posters/i-want-to-end-this-love-game/1.webp"
     ],
     "thumb": "assets/posters/thumbs/i-want-to-end-this-love-game.webp",
+    "accentColor": "#e0e08b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -3952,6 +4012,7 @@ const animeList = [
       "assets/posters/lycoris-recoil/1.webp"
     ],
     "thumb": "assets/posters/thumbs/lycoris-recoil.webp",
+    "accentColor": "#62b1cc",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4010,6 +4071,7 @@ const animeList = [
       "assets/posters/wind-breaker/1.webp"
     ],
     "thumb": "assets/posters/thumbs/wind-breaker.webp",
+    "accentColor": "#1a9357",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4069,6 +4131,7 @@ const animeList = [
       "assets/posters/colorful/1.webp"
     ],
     "thumb": "assets/posters/thumbs/colorful.webp",
+    "accentColor": "#8b8be0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4128,6 +4191,7 @@ const animeList = [
       "assets/posters/86-eighty-six/1.webp"
     ],
     "thumb": "assets/posters/thumbs/86-eighty-six.webp",
+    "accentColor": "#935b93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4176,6 +4240,7 @@ const animeList = [
       "assets/posters/fruits-basket-2019/1.webp"
     ],
     "thumb": "assets/posters/thumbs/fruits-basket-2019.webp",
+    "accentColor": "#cca57e",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4235,6 +4300,7 @@ const animeList = [
       "assets/posters/golden-time/1.webp"
     ],
     "thumb": "assets/posters/thumbs/golden-time.webp",
+    "accentColor": "#2896e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4294,6 +4360,7 @@ const animeList = [
       "assets/posters/spirited-away/1.webp"
     ],
     "thumb": "assets/posters/thumbs/spirited-away.webp",
+    "accentColor": "#cc6248",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4353,6 +4420,7 @@ const animeList = [
       "assets/posters/hells-paradise/1.webp"
     ],
     "thumb": "assets/posters/thumbs/hells-paradise.webp",
+    "accentColor": "#7e7ecc",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4412,6 +4480,7 @@ const animeList = [
       "assets/posters/wolf-children/1.webp"
     ],
     "thumb": "assets/posters/thumbs/wolf-children.webp",
+    "accentColor": "#8be0e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4471,6 +4540,7 @@ const animeList = [
       "assets/posters/tokyo-ghoul/1.webp"
     ],
     "thumb": "assets/posters/thumbs/tokyo-ghoul.webp",
+    "accentColor": "#1a9393",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4530,6 +4600,7 @@ const animeList = [
       "assets/posters/one-punch-man/1.webp"
     ],
     "thumb": "assets/posters/thumbs/one-punch-man.webp",
+    "accentColor": "#931a1a",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4589,6 +4660,7 @@ const animeList = [
       "assets/posters/solo-leveling/1.webp"
     ],
     "thumb": "assets/posters/thumbs/solo-leveling.webp",
+    "accentColor": "#4b6f93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4648,6 +4720,7 @@ const animeList = [
       "assets/posters/hunter-x-hunter/1.webp"
     ],
     "thumb": "assets/posters/thumbs/hunter-x-hunter.webp",
+    "accentColor": "#935858",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4708,6 +4781,7 @@ const animeList = [
       "assets/posters/fullmetal-alchemist-brotherhood/1.webp"
     ],
     "thumb": "assets/posters/thumbs/fullmetal-alchemist-brotherhood.webp",
+    "accentColor": "#935252",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4767,6 +4841,7 @@ const animeList = [
       "assets/posters/frieren/dqZENchTd7lp5zht7BdlqM7RBhD.webp"
     ],
     "thumb": "assets/posters/thumbs/frieren.webp",
+    "accentColor": "#82c8e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4824,6 +4899,7 @@ const animeList = [
       "assets/posters/haikyuu/1.webp"
     ],
     "thumb": "assets/posters/thumbs/haikyuu.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4882,6 +4958,7 @@ const animeList = [
       "assets/posters/shikimoris-not-just-a-cutie/1.webp"
     ],
     "thumb": "assets/posters/thumbs/shikimoris-not-just-a-cutie.webp",
+    "accentColor": "#936536",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4940,6 +5017,7 @@ const animeList = [
       "assets/posters/saekano/1.webp"
     ],
     "thumb": "assets/posters/thumbs/saekano.webp",
+    "accentColor": "#935b5b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -4999,6 +5077,7 @@ const animeList = [
       "assets/posters/date-a-live/1.webp"
     ],
     "thumb": "assets/posters/thumbs/date-a-live.webp",
+    "accentColor": "#6297cc",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5059,6 +5138,7 @@ const animeList = [
       "assets/posters/the-daily-life-of-the-immortal-king/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-daily-life-of-the-immortal-king.webp",
+    "accentColor": "#366593",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5118,6 +5198,7 @@ const animeList = [
       "assets/posters/food-for-the-soul/1.webp"
     ],
     "thumb": "assets/posters/thumbs/food-for-the-soul.webp",
+    "accentColor": "#e0b58b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5176,6 +5257,7 @@ const animeList = [
       "assets/posters/can-a-boy-girl-friendship-survive/1.webp"
     ],
     "thumb": "assets/posters/thumbs/can-a-boy-girl-friendship-survive.webp",
+    "accentColor": "#5b5b93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5235,6 +5317,7 @@ const animeList = [
       "assets/posters/botan-kamiina-fully-blossoms-when-drunk/1.webp"
     ],
     "thumb": "assets/posters/thumbs/botan-kamiina-fully-blossoms-when-drunk.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5293,6 +5376,7 @@ const animeList = [
       "assets/posters/pseudo-harem/1.webp"
     ],
     "thumb": "assets/posters/thumbs/pseudo-harem.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5352,6 +5436,7 @@ const animeList = [
       "assets/posters/love-chunibyo-and-other-delusions/1.webp"
     ],
     "thumb": "assets/posters/thumbs/love-chunibyo-and-other-delusions.webp",
+    "accentColor": "#1a1a93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5410,6 +5495,7 @@ const animeList = [
       "assets/posters/i-made-friends-with-the-second-prettiest-girl/1.webp"
     ],
     "thumb": "assets/posters/thumbs/i-made-friends-with-the-second-prettiest-girl.webp",
+    "accentColor": "#60609c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5468,6 +5554,7 @@ const animeList = [
       "assets/posters/young-ladies-dont-play-fighting-games/1.webp"
     ],
     "thumb": "assets/posters/thumbs/young-ladies-dont-play-fighting-games.webp",
+    "accentColor": "#e078ac",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5526,6 +5613,7 @@ const animeList = [
       "assets/posters/nisekoi/1.webp"
     ],
     "thumb": "assets/posters/thumbs/nisekoi.webp",
+    "accentColor": "#e0c38b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5585,6 +5673,7 @@ const animeList = [
       "assets/posters/her-blue-sky/1.webp"
     ],
     "thumb": "assets/posters/thumbs/her-blue-sky.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5644,6 +5733,7 @@ const animeList = [
       "assets/posters/the-place-promised-in-our-early-days/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-place-promised-in-our-early-days.webp",
+    "accentColor": "#4c9c9c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5703,6 +5793,7 @@ const animeList = [
       "assets/posters/relife/1.webp"
     ],
     "thumb": "assets/posters/thumbs/relife.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5761,6 +5852,7 @@ const animeList = [
       "assets/posters/whisper-of-the-heart/1.webp"
     ],
     "thumb": "assets/posters/thumbs/whisper-of-the-heart.webp",
+    "accentColor": "#2f64b4",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5821,6 +5913,7 @@ const animeList = [
       "assets/posters/girl-who-leapt-through-time/1.webp"
     ],
     "thumb": "assets/posters/thumbs/girl-who-leapt-through-time.webp",
+    "accentColor": "#204ab4",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5879,6 +5972,7 @@ const animeList = [
       "assets/posters/akame-ga-kill/1.webp"
     ],
     "thumb": "assets/posters/thumbs/akame-ga-kill.webp",
+    "accentColor": "#931a1a",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5937,6 +6031,7 @@ const animeList = [
       "assets/posters/eldlive/1.webp"
     ],
     "thumb": "assets/posters/thumbs/eldlive.webp",
+    "accentColor": "#279393",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -5985,6 +6080,7 @@ const animeList = [
       "assets/posters/kizumonogatari/2.webp"
     ],
     "thumb": "assets/posters/thumbs/kizumonogatari.webp",
+    "accentColor": "#9c1c1c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6044,6 +6140,7 @@ const animeList = [
       "assets/posters/beyond-the-boundary/1.webp"
     ],
     "thumb": "assets/posters/thumbs/beyond-the-boundary.webp",
+    "accentColor": "#e09278",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6102,6 +6199,7 @@ const animeList = [
       "assets/posters/k-on/1.webp"
     ],
     "thumb": "assets/posters/thumbs/k-on.webp",
+    "accentColor": "#28a3e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6160,6 +6258,7 @@ const animeList = [
       "assets/posters/kimi-ni-todoke/1.webp"
     ],
     "thumb": "assets/posters/thumbs/kimi-ni-todoke.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6219,6 +6318,7 @@ const animeList = [
       "assets/posters/your-letter/1.webp"
     ],
     "thumb": "assets/posters/thumbs/your-letter.webp",
+    "accentColor": "#589393",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6277,6 +6377,7 @@ const animeList = [
       "assets/posters/sakura-quest/1.webp"
     ],
     "thumb": "assets/posters/thumbs/sakura-quest.webp",
+    "accentColor": "#b4b44a",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6335,6 +6436,7 @@ const animeList = [
       "assets/posters/we-never-learn/1.webp"
     ],
     "thumb": "assets/posters/thumbs/we-never-learn.webp",
+    "accentColor": "#8be0e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6394,6 +6496,7 @@ const animeList = [
       "assets/posters/angel-beats/1.webp"
     ],
     "thumb": "assets/posters/thumbs/angel-beats.webp",
+    "accentColor": "#7c7ccc",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6453,6 +6556,7 @@ const animeList = [
       "assets/posters/to-your-eternity/1.webp"
     ],
     "thumb": "assets/posters/thumbs/to-your-eternity.webp",
+    "accentColor": "#931a1a",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6511,6 +6615,7 @@ const animeList = [
       "assets/posters/you-fireworks-and-our-promise/1.webp"
     ],
     "thumb": "assets/posters/thumbs/you-fireworks-and-our-promise.webp",
+    "accentColor": "#4897cc",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6563,6 +6668,7 @@ const animeList = [
       "assets/posters/the-dreaming-boy-is-a-realist/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-dreaming-boy-is-a-realist.webp",
+    "accentColor": "#8be0e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6622,6 +6728,7 @@ const animeList = [
       "assets/posters/patema-inverted/1.webp"
     ],
     "thumb": "assets/posters/thumbs/patema-inverted.webp",
+    "accentColor": "#2f7fb4",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6681,6 +6788,7 @@ const animeList = [
       "assets/posters/grand-blue-dreaming/1.jpg"
     ],
     "thumb": "assets/posters/thumbs/grand-blue-dreaming.webp",
+    "accentColor": "#1c319c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6741,6 +6849,7 @@ const animeList = [
       "assets/posters/iroduku-the-world-in-colours/1.webp"
     ],
     "thumb": "assets/posters/thumbs/iroduku-the-world-in-colours.webp",
+    "accentColor": "#8be0e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6787,6 +6896,7 @@ const animeList = [
       "assets/posters/adachi-and-shimamura/1.webp"
     ],
     "thumb": "assets/posters/thumbs/adachi-and-shimamura.webp",
+    "accentColor": "#7e609c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6846,6 +6956,7 @@ const animeList = [
       "assets/posters/teasing-master-takagi-san/1.webp"
     ],
     "thumb": "assets/posters/thumbs/teasing-master-takagi-san.webp",
+    "accentColor": "#4b6f93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6906,6 +7017,7 @@ const animeList = [
       "assets/posters/black-bullet/1.webp"
     ],
     "thumb": "assets/posters/thumbs/black-bullet.webp",
+    "accentColor": "#525293",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -6965,6 +7077,7 @@ const animeList = [
       "assets/posters/to-you-in-the-beyond/2.webp"
     ],
     "thumb": "assets/posters/thumbs/to-you-in-the-beyond.webp",
+    "accentColor": "#1c5c9c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7013,6 +7126,7 @@ const animeList = [
       "assets/posters/future-diary/1.webp"
     ],
     "thumb": "assets/posters/thumbs/future-diary.webp",
+    "accentColor": "#934b93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7073,6 +7187,7 @@ const animeList = [
       "assets/posters/vivid-strike/1.webp"
     ],
     "thumb": "assets/posters/thumbs/vivid-strike.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7132,6 +7247,7 @@ const animeList = [
       "assets/posters/you-and-i-are-polar-opposites/1.webp"
     ],
     "thumb": "assets/posters/thumbs/you-and-i-are-polar-opposites.webp",
+    "accentColor": "#e05399",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7190,6 +7306,7 @@ const animeList = [
       "assets/posters/gals-cant-be-kind-to-otaku/1.webp"
     ],
     "thumb": "assets/posters/thumbs/gals-cant-be-kind-to-otaku.webp",
+    "accentColor": "#b4916f",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7249,6 +7366,7 @@ const animeList = [
       "assets/posters/wotakoi-love-is-hard-for-otaku/1.webp"
     ],
     "thumb": "assets/posters/thumbs/wotakoi-love-is-hard-for-otaku.webp",
+    "accentColor": "#b46f6f",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7309,6 +7427,7 @@ const animeList = [
       "assets/posters/the-magical-girl-and-the-evil-lieutenant/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-magical-girl-and-the-evil-lieutenant.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7367,6 +7486,7 @@ const animeList = [
       "assets/posters/himouto-umaru-chan/1.webp"
     ],
     "thumb": "assets/posters/thumbs/himouto-umaru-chan.webp",
+    "accentColor": "#e07844",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7425,6 +7545,7 @@ const animeList = [
       "assets/posters/rich-girl-caretaker/1.webp"
     ],
     "thumb": "assets/posters/thumbs/rich-girl-caretaker.webp",
+    "accentColor": "#e0925e",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7472,6 +7593,7 @@ const animeList = [
       "assets/posters/sound-euphonium/1.webp"
     ],
     "thumb": "assets/posters/thumbs/sound-euphonium.webp",
+    "accentColor": "#44c6e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7530,6 +7652,7 @@ const animeList = [
       "assets/posters/tamako-market/1.webp"
     ],
     "thumb": "assets/posters/thumbs/tamako-market.webp",
+    "accentColor": "#8bb5e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7588,6 +7711,7 @@ const animeList = [
       "assets/posters/a-galaxy-next-door/1.webp"
     ],
     "thumb": "assets/posters/thumbs/a-galaxy-next-door.webp",
+    "accentColor": "#5b5b93",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7648,6 +7772,7 @@ const animeList = [
       "assets/posters/my-teen-romantic-comedy-snafu/1.webp"
     ],
     "thumb": "assets/posters/thumbs/my-teen-romantic-comedy-snafu.webp",
+    "accentColor": "#9c6060",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7708,6 +7833,7 @@ const animeList = [
       "assets/posters/the-quintessential-quintuplets/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-quintessential-quintuplets.webp",
+    "accentColor": "#44ace0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7767,6 +7893,7 @@ const animeList = [
       "assets/posters/higehiro/1.webp"
     ],
     "thumb": "assets/posters/thumbs/higehiro.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7825,6 +7952,7 @@ const animeList = [
       "assets/posters/a-condition-called-love/1.webp"
     ],
     "thumb": "assets/posters/thumbs/a-condition-called-love.webp",
+    "accentColor": "#4c819c",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7883,6 +8011,7 @@ const animeList = [
       "assets/posters/the-girl-i-like-forgot-her-glasses/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-girl-i-like-forgot-her-glasses.webp",
+    "accentColor": "#936536",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -7942,6 +8071,7 @@ const animeList = [
       "assets/posters/komi-cant-communicate/1.webp"
     ],
     "thumb": "assets/posters/thumbs/komi-cant-communicate.webp",
+    "accentColor": "#585893",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8001,6 +8131,7 @@ const animeList = [
       "assets/posters/tonikawa-over-the-moon-for-you/1.webp"
     ],
     "thumb": "assets/posters/thumbs/tonikawa-over-the-moon-for-you.webp",
+    "accentColor": "#8b8be0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8060,6 +8191,7 @@ const animeList = [
       "assets/posters/orange/1.webp"
     ],
     "thumb": "assets/posters/thumbs/orange.webp",
+    "accentColor": "#27936f",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8118,6 +8250,7 @@ const animeList = [
       "assets/posters/magical-warfare/1.webp"
     ],
     "thumb": "assets/posters/thumbs/magical-warfare.webp",
+    "accentColor": "#9c1c31",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8176,6 +8309,7 @@ const animeList = [
       "assets/posters/tune-in-to-the-midnight-heart/1.webp"
     ],
     "thumb": "assets/posters/thumbs/tune-in-to-the-midnight-heart.webp",
+    "accentColor": "#b47f64",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8235,6 +8369,7 @@ const animeList = [
       "assets/posters/how-to-love-your-elf-bride/1.webp"
     ],
     "thumb": "assets/posters/thumbs/how-to-love-your-elf-bride.webp",
+    "accentColor": "#e0b58b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8295,6 +8430,7 @@ const animeList = [
       "assets/posters/2-5-dimensional-seduction/1.webp"
     ],
     "thumb": "assets/posters/thumbs/2-5-dimensional-seduction.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8353,6 +8489,7 @@ const animeList = [
       "assets/posters/a-sign-of-affection/1.webp"
     ],
     "thumb": "assets/posters/thumbs/a-sign-of-affection.webp",
+    "accentColor": "#e0b58b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8412,6 +8549,7 @@ const animeList = [
       "assets/posters/always-a-catch/1.webp"
     ],
     "thumb": "assets/posters/thumbs/always-a-catch.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8470,6 +8608,7 @@ const animeList = [
       "assets/posters/in-the-clear-moonlit-dusk/1.webp"
     ],
     "thumb": "assets/posters/thumbs/in-the-clear-moonlit-dusk.webp",
+    "accentColor": "#8b8be0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8528,6 +8667,7 @@ const animeList = [
       "assets/posters/firefly-wedding/1.webp"
     ],
     "thumb": "assets/posters/thumbs/firefly-wedding.webp",
+    "accentColor": "#1a5793",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8585,6 +8725,7 @@ const animeList = [
       "assets/posters/barakamon/1.webp"
     ],
     "thumb": "assets/posters/thumbs/barakamon.webp",
+    "accentColor": "#4492e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8643,6 +8784,7 @@ const animeList = [
       "assets/posters/march-comes-in-like-a-lion/1.webp"
     ],
     "thumb": "assets/posters/thumbs/march-comes-in-like-a-lion.webp",
+    "accentColor": "#e08b8b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8703,6 +8845,7 @@ const animeList = [
       "assets/posters/mushishi/1.webp"
     ],
     "thumb": "assets/posters/thumbs/mushishi.webp",
+    "accentColor": "#5b935b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8762,6 +8905,7 @@ const animeList = [
       "assets/posters/a-place-further-than-the-universe/1.webp"
     ],
     "thumb": "assets/posters/thumbs/a-place-further-than-the-universe.webp",
+    "accentColor": "#e06528",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8822,6 +8966,7 @@ const animeList = [
       "assets/posters/the-tatami-galaxy/1.webp"
     ],
     "thumb": "assets/posters/thumbs/the-tatami-galaxy.webp",
+    "accentColor": "#e0b58b",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8881,6 +9026,7 @@ const animeList = [
       "assets/posters/hokkaido-gals-are-super-adorable/1.webp"
     ],
     "thumb": "assets/posters/thumbs/hokkaido-gals-are-super-adorable.webp",
+    "accentColor": "#8b8be0",
     "status": "Pending",
     "fav": false,
     "recommended": false,
@@ -8938,6 +9084,7 @@ const animeList = [
       "assets/posters/dreaming-of-a-whale/1.webp"
     ],
     "thumb": "assets/posters/thumbs/dreaming-of-a-whale.webp",
+    "accentColor": "#8be0e0",
     "status": "Pending",
     "fav": false,
     "recommended": false,

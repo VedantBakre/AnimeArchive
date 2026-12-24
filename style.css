@@ -757,10 +757,25 @@ body {
   transform: translateY(0);
 }
 
-/* Card hover animations: card lifts, poster zooms, shadow grows/softens */
+/* Card hover animations: poster-sampled halo + subtle 3D tilt */
 .anime-card.revealed:hover {
-  transform: translateY(-8px);
-  box-shadow: var(--shadow-card-hover);
+  transform: perspective(850px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-8px);
+  box-shadow: 0 18px 38px -8px var(--card-halo, rgba(176, 137, 104, 0.35)), var(--shadow-card-hover);
+}
+
+.anime-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 30%), rgba(255, 255, 255, 0.16) 0%, transparent 62%);
+  transition: opacity 0.25s ease;
+}
+
+.anime-card.revealed:hover::after {
+  opacity: 1;
 }
 
 .grid-load-sentinel {
@@ -3998,6 +4013,235 @@ textarea.admin-input {
   background-color: var(--accent-color);
   color: var(--bg-color);
   border-color: var(--accent-color);
+}
+
+/* --- View Mode Toggle & Mood Filter Chips --- */
+.view-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--border-radius-md);
+  background-color: var(--surface-color);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.view-toggle-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: calc(var(--border-radius-md) - 4px);
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.view-toggle-btn:hover {
+  color: var(--accent-color);
+}
+
+.view-toggle-btn.active {
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+}
+
+.mood-filter-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: -10px;
+}
+
+.mood-row-label {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  margin-right: 4px;
+}
+
+.mood-chip {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background-color: var(--surface-color);
+  color: var(--text-secondary);
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.mood-chip:hover {
+  border-color: var(--accent-color);
+  color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+.mood-chip.active {
+  background-color: var(--accent-light);
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+  box-shadow: 0 2px 10px rgba(176, 137, 104, 0.2);
+}
+
+/* --- Year-by-Year Timeline View --- */
+.anime-timeline {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 0 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.timeline-year-group {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 20px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.timeline-year-rail {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-year-pill {
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  box-shadow: 0 4px 12px var(--accent-light);
+}
+
+.timeline-year-count {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-top: 6px;
+}
+
+.timeline-entries-list {
+  position: relative;
+  padding-left: 22px;
+  border-left: 2px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.timeline-entry-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  border-radius: var(--border-radius-md);
+  background-color: var(--card-color);
+  border: 1px solid var(--glass-border);
+  border-left: 4px solid var(--entry-accent, var(--accent-color));
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.timeline-entry-card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 10px 24px -6px var(--entry-halo, rgba(176, 137, 104, 0.28));
+}
+
+.timeline-entry-thumb {
+  width: 56px;
+  height: 82px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.timeline-entry-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.timeline-entry-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.timeline-entry-title {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.timeline-entry-rating {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background-color: var(--accent-light);
+  color: var(--accent-color);
+  flex-shrink: 0;
+}
+
+.timeline-entry-meta {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.timeline-entry-thoughts {
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  font-style: italic;
+  color: var(--text-primary);
+  opacity: 0.88;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 640px) {
+  .timeline-year-group {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .timeline-year-rail {
+    position: static;
+    flex-direction: row;
+    gap: 10px;
+  }
+  .timeline-year-count {
+    margin-top: 0;
+  }
 }
 
 @media (max-width: 1080px) {

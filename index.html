@@ -200,6 +200,26 @@
             <option value="alpha">Alphabetical (A to Z)</option>
             <option value="favorites">Favorites First</option>
           </select>
+          <div id="view-mode-toggle" class="view-mode-toggle" role="group" aria-label="View layout">
+            <button id="view-grid-btn" class="view-toggle-btn active" type="button" title="Grid View" aria-label="Grid View">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </button>
+            <button id="view-timeline-btn" class="view-toggle-btn" type="button" title="Timeline View" aria-label="Timeline View">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="8" y1="6" x2="21" y2="6"></line>
+                <line x1="8" y1="12" x2="21" y2="12"></line>
+                <line x1="8" y1="18" x2="21" y2="18"></line>
+                <circle cx="4" cy="6" r="1.5" fill="currentColor"></circle>
+                <circle cx="4" cy="12" r="1.5" fill="currentColor"></circle>
+                <circle cx="4" cy="18" r="1.5" fill="currentColor"></circle>
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -211,6 +231,13 @@
         <button class="filter-tab" data-filter="pending">Plan to Watch</button>
         <button class="filter-tab" data-filter="fav">❤ Favorites</button>
         <button class="filter-tab surprise-me-btn" id="surprise-me-btn">🎲 Surprise Me</button>
+      </div>
+      <div class="mood-filter-row" aria-label="Filter by mood">
+        <span class="mood-row-label">Mood:</span>
+        <button class="mood-chip" type="button" data-mood="heartbreak">💔 Heartbreak</button>
+        <button class="mood-chip" type="button" data-mood="hype">🔥 Hype</button>
+        <button class="mood-chip" type="button" data-mood="cozy">☕ Cozy</button>
+        <button class="mood-chip" type="button" data-mood="mindbending">🌀 Mind-Bending</button>
       </div>
       <div id="filter-count" class="filter-count"></div>
     </section>
@@ -284,6 +311,7 @@
           </div>
         </div>
       </div>
+      <div id="anime-timeline" class="anime-timeline hidden"></div>
       <noscript>
         <div class="noscript-banner">
           <p><strong>JavaScript is required</strong> to explore the interactive anime archive, search collections, play

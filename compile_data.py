@@ -2,6 +2,7 @@ import openpyxl
 import json
 import os
 import re
+import colorsys
 
 try:
     from PIL import Image, ImageOps
@@ -43,6 +44,44 @@ def generate_thumb(posters, folder_name, max_width=420):
                 im = im.resize((max_width, new_h), Image.Resampling.LANCZOS)
             im.save(thumb_rel, 'WEBP', quality=80, method=4)
         return thumb_rel
+    except Exception:
+        return None
+
+def extract_dominant_color(thumb_rel, posters):
+    """Extract a vibrant dominant hex color from the poster for card hover halo."""
+    if not HAS_PIL:
+        return None
+    src = thumb_rel if (thumb_rel and os.path.isfile(thumb_rel)) else (posters[0] if posters and os.path.isfile(posters[0]) else None)
+    if not src:
+        return None
+    try:
+        with Image.open(src) as im:
+            small = im.convert('RGB').resize((32, 32), Image.Resampling.BILINEAR)
+            pixels = list(small.getdata())
+        best_score = -1.0
+        best_rgb = (176, 137, 104)
+        buckets = {}
+        for r, g, b in pixels:
+            # Skip near-black and near-white pixels
+            if max(r, g, b) < 40 or min(r, g, b) > 232:
+                continue
+            key = (r // 24, g // 24, b // 24)
+            buckets[key] = buckets.get(key, 0) + 1
+        for key, count in buckets.items():
+            r = min(255, key[0] * 24 + 12)
+            g = min(255, key[1] * 24 + 12)
+            b = min(255, key[2] * 24 + 12)
+            _, s, v = colorsys.rgb_to_hsv(r / 255.0, g / 255.0, b / 255.0)
+            score = count * (0.45 + s * 1.4) * (0.5 + 0.5 * v)
+            if score > best_score:
+                best_score = score
+                best_rgb = (r, g, b)
+        # Ensure pleasant saturation & brightness for glow
+        h, s, v = colorsys.rgb_to_hsv(best_rgb[0] / 255.0, best_rgb[1] / 255.0, best_rgb[2] / 255.0)
+        s = max(0.38, min(0.82, s * 1.1))
+        v = max(0.58, min(0.88, v))
+        nr, ng, nb = colorsys.hsv_to_rgb(h, s, v)
+        return f"#{int(nr * 255):02x}{int(ng * 255):02x}{int(nb * 255):02x}"
     except Exception:
         return None
 
@@ -369,6 +408,7 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
     except (ValueError, TypeError):
         final_seasons = raw_seasons or (tv_count if tv_count > 0 else 1)
 
+    thumb_rel = generate_thumb(posters, folder_name)
     anime_entries.append({
         "id": entry_id,
         "name": name,
@@ -387,7 +427,8 @@ for row_idx, r in enumerate(rows[1:], start=2):  # row_idx = Excel row number
         "genres": genres,
         "folderName": folder_name,
         "posters": posters,
-        "thumb": generate_thumb(posters, folder_name),
+        "thumb": thumb_rel,
+        "accentColor": extract_dominant_color(thumb_rel, posters),
         "status": final_status,
         "fav": fav,
         "recommended": recommended,
@@ -528,6 +569,7 @@ if orphan_entries_from_js:
             "folderName": folder_name,
             "posters": posters if posters else orphan.get('posters', []),
             "thumb": generate_thumb(posters if posters else orphan.get('posters', []), folder_name),
+            "accentColor": extract_dominant_color(None, posters if posters else orphan.get('posters', [])) or orphan.get('accentColor'),
             "status": orphan.get('status'),
             "fav": orphan.get('fav', False),
             "recommended": orphan.get('recommended', False),

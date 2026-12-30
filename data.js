@@ -704,6 +704,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/23273",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/your-lie-in-april-2016",
+        "note": null
       }
     ]
   },

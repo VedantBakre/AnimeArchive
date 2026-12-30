@@ -243,6 +243,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/50594",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/suzume-2022",
+        "note": null
       }
     ]
   },
@@ -302,6 +308,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/36098",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/i-want-to-eat-your-pancreas-2018",
         "note": null
       }
     ]
@@ -364,6 +376,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/38826",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/weathering-with-you-2019",
+        "note": null
       }
     ]
   },
@@ -422,6 +440,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/16782",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/garden-of-words-2013",
         "note": null
       }
     ]
@@ -483,6 +507,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/42897",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/horimiya-2021",
         "note": null
       }
     ]
@@ -605,6 +635,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/38000",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/demon-slayer-2019",
         "note": null
       }
     ]
@@ -729,6 +765,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/50593",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/tunnel-to-the-summer-2022",
+        "note": null
       }
     ]
   },
@@ -789,6 +831,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/38594",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/ride-your-wave-2019",
+        "note": null
       }
     ]
   },
@@ -847,6 +895,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/1689",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/5cm-per-second-2007",
         "note": null
       }
     ]
@@ -961,6 +1015,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/37450",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/rascal-does-not-dream-of-bunny-girl-senpai-2018",
+        "note": null
       }
     ]
   },
@@ -1022,6 +1082,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/48736",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/my-dress-up-darling-2022",
+        "note": null
       }
     ]
   },
@@ -1081,6 +1147,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/10408",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/to-the-forest-of-firefly-lights-2011",
         "note": null
       }
     ]
@@ -1144,6 +1216,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/57334",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/dan-da-dan-2024",
+        "note": null
       }
     ]
   },
@@ -1205,6 +1283,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/62896",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/cosmic-princess-kaguya-2026",
+        "note": null
       }
     ]
   },
@@ -1264,6 +1348,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/49834",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/to-every-you-ive-loved-before-2022",
+        "note": null
       }
     ]
   },
@@ -1322,6 +1412,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/49835",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/to-me-the-one-who-loved-you-2022",
         "note": null
       }
     ]
@@ -1385,6 +1481,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/42310",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/cyberpunk-edgerunners-2022",
+        "note": null
       }
     ]
   },
@@ -1435,6 +1537,12 @@ const animeList = [
         "platform": "IMDb",
         "title": "IMDb",
         "url": "https://www.imdb.com/title/tt11126994/",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/arcane-2021",
         "note": null
       }
     ]
@@ -1496,6 +1604,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/28851",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/a-silent-voice-2016",
+        "note": null
       }
     ]
   },
@@ -1554,6 +1668,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/578",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/grave-of-the-fireflies-1988",
+        "note": null
       }
     ]
   },
@@ -1601,6 +1721,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/28725",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-anthem-of-the-heart-2015",
         "note": null
       }
     ]
@@ -1719,6 +1845,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/16498",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/attack-on-titan-2013",
         "note": null
       }
     ]
@@ -1840,6 +1972,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/12189",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/hyouka-2012",
+        "note": null
       }
     ]
   },
@@ -1900,6 +2038,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/35849",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/darling-in-the-franxx-2018",
         "note": null
       }
     ]
@@ -1990,6 +2134,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/31240",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/re-zero-2016",
+        "note": null
       }
     ]
   },
@@ -2049,6 +2199,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/34498",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/fireworks-2017",
         "note": null
       }
     ]
@@ -2110,6 +2266,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/38816",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/hello-world-2019",
+        "note": null
       }
     ]
   },
@@ -2169,6 +2331,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/48171",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/summer-ghost-2021",
+        "note": null
       }
     ]
   },
@@ -2227,6 +2395,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/58125",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/look-back-2024",
         "note": null
       }
     ]
@@ -2289,6 +2463,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/37521",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/vinland-saga-2019",
+        "note": null
       }
     ]
   },
@@ -2347,6 +2527,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/1535",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/death-note-2006",
         "note": null
       }
     ]
@@ -2409,6 +2595,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/2167",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/clannad-2007",
+        "note": null
       }
     ]
   },
@@ -2467,6 +2659,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/50796",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/insomniacs-after-school-2023",
         "note": null
       }
     ]
@@ -2528,6 +2726,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/54492",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-apothecary-diaries-2023",
         "note": null
       }
     ]
@@ -2621,6 +2825,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/40748",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/jujutsu-kaisen-2020",
+        "note": null
       }
     ]
   },
@@ -2667,6 +2877,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/9989",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/anohana-2011",
         "note": null
       }
     ]
@@ -2726,6 +2942,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/55887",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/365-days-to-the-wedding-2024",
         "note": null
       }
     ]
@@ -2787,6 +3009,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/57181",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/blue-box-2024",
+        "note": null
       }
     ]
   },
@@ -2847,6 +3075,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/50739",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-angel-next-door-spoils-me-rotten-2023",
+        "note": null
       }
     ]
   },
@@ -2906,6 +3140,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/52578",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-dangers-in-my-heart-2023",
+        "note": null
       }
     ]
   },
@@ -2964,6 +3204,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/50425",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/more-than-a-married-couple-but-not-lovers-2022",
         "note": null
       }
     ]
@@ -3066,6 +3312,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/37999",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/kaguya-sama-love-is-war-2019",
+        "note": null
       }
     ]
   },
@@ -3125,6 +3377,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/4224",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/toradora-2008",
         "note": null
       }
     ]
@@ -3186,6 +3444,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/31043",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/erased-2016",
+        "note": null
       }
     ]
   },
@@ -3244,6 +3508,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/35507",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/classroom-of-the-elite-2017",
         "note": null
       }
     ]
@@ -3304,6 +3574,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/50265",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/spy-family-2022",
+        "note": null
       }
     ]
   },
@@ -3363,6 +3639,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/54744",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/alya-sometimes-hides-her-feelings-in-russian-2024",
+        "note": null
       }
     ]
   },
@@ -3421,6 +3703,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/59845",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-fragrant-flower-blooms-with-dignity-2026",
         "note": null
       }
     ]
@@ -3482,6 +3770,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/431",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/howls-moving-castle-2004",
         "note": null
       }
     ]
@@ -3568,6 +3862,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/44511",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/chainsaw-man-2022",
+        "note": null
       }
     ]
   },
@@ -3627,6 +3927,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/57524",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/too-many-losing-heroines-2024",
+        "note": null
       }
     ]
   },
@@ -3685,6 +3991,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/40787",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/josee-the-tiger-and-the-fish-2020",
         "note": null
       }
     ]
@@ -3747,6 +4059,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/60489",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/takopis-original-sin-2026",
+        "note": null
       }
     ]
   },
@@ -3805,6 +4123,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/62936",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/love-unseen-beneath-the-clear-night-sky-2026",
         "note": null
       }
     ]
@@ -3866,6 +4190,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/56735",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/oh-boy-was-i-wrong-about-her-2026",
+        "note": null
       }
     ]
   },
@@ -3926,6 +4256,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/61126",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/i-want-to-love-you-till-your-dying-day-2026",
+        "note": null
       }
     ]
   },
@@ -3984,6 +4320,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/61839",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/i-want-to-end-this-love-game-2026",
         "note": null
       }
     ]
@@ -4044,6 +4386,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/50709",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/lycoris-recoil-2022",
+        "note": null
       }
     ]
   },
@@ -4102,6 +4450,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/54900",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/wind-breaker-2024",
         "note": null
       }
     ]
@@ -4163,6 +4517,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/8142",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/colorful-2010",
+        "note": null
       }
     ]
   },
@@ -4210,6 +4570,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/41457",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/86-eighty-six-2021",
         "note": null
       }
     ]
@@ -4272,6 +4638,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/38680",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/fruits-basket-2019",
+        "note": null
       }
     ]
   },
@@ -4331,6 +4703,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/17895",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/golden-time-2013",
         "note": null
       }
     ]
@@ -4392,6 +4770,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/199",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/spirited-away-2001",
+        "note": null
       }
     ]
   },
@@ -4451,6 +4835,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/46569",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/hells-paradise-2023",
         "note": null
       }
     ]
@@ -4512,6 +4902,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/12355",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/wolf-children-2012",
+        "note": null
       }
     ]
   },
@@ -4571,6 +4967,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/22319",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/tokyo-ghoul-2014",
         "note": null
       }
     ]
@@ -4632,6 +5034,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/30276",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/one-punch-man-2015",
+        "note": null
       }
     ]
   },
@@ -4692,6 +5100,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/52299",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/solo-leveling-2024",
+        "note": null
       }
     ]
   },
@@ -4751,6 +5165,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/11061",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/hunter-hunter-2011",
         "note": null
       }
     ]
@@ -4813,6 +5233,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/5114",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/fullmetal-alchemist-brotherhood-2009",
+        "note": null
       }
     ]
   },
@@ -4873,6 +5299,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/52991",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/frieren-beyond-journeys-end-2023",
+        "note": null
       }
     ]
   },
@@ -4930,6 +5362,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/20583",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/haikyu-2014",
         "note": null
       }
     ]
@@ -4990,6 +5428,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/45613",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/shikimoris-not-just-a-cutie-2022",
+        "note": null
       }
     ]
   },
@@ -5048,6 +5492,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/23277",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/saekano-how-to-raise-a-boring-girlfriend-2015",
         "note": null
       }
     ]
@@ -5108,6 +5558,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/15583",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/date-a-live-2013",
         "note": null
       }
     ]
@@ -5170,6 +5626,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/41094",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-daily-life-of-the-immortal-king-2020",
+        "note": null
       }
     ]
   },
@@ -5230,6 +5692,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/60658",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/food-for-the-soul-2025",
+        "note": null
       }
     ]
   },
@@ -5288,6 +5756,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/52709",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/can-a-boy-girl-friendship-survive-no-it-cant-2025",
         "note": null
       }
     ]
@@ -5408,6 +5882,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/54968",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/pseudo-harem-2024",
+        "note": null
       }
     ]
   },
@@ -5467,6 +5947,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/14741",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/love-chunibyo-and-other-delusions-2012",
         "note": null
       }
     ]
@@ -5645,6 +6131,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/18897",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/nisekoi-false-love-2014",
+        "note": null
       }
     ]
   },
@@ -5704,6 +6196,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/39569",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/her-blue-sky-2019",
         "note": null
       }
     ]
@@ -5765,6 +6263,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/433",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-place-promised-in-our-early-days-2004",
+        "note": null
       }
     ]
   },
@@ -5825,6 +6329,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/30015",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/relife-2016",
+        "note": null
       }
     ]
   },
@@ -5883,6 +6393,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/585",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/whisper-of-the-heart-1995",
         "note": null
       }
     ]
@@ -5945,6 +6461,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/2236",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-girl-who-leapt-through-time-2006",
+        "note": null
       }
     ]
   },
@@ -6004,6 +6526,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/22199",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/akame-ga-kill-2014",
+        "note": null
       }
     ]
   },
@@ -6050,6 +6578,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/32878",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/eldlive-2017",
         "note": null
       }
     ]
@@ -6172,6 +6706,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/18153",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/beyond-the-boundary-2013",
+        "note": null
       }
     ]
   },
@@ -6230,6 +6770,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/5680",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/k-on-2009",
         "note": null
       }
     ]
@@ -6350,6 +6896,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/60020",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/your-letter-2024",
+        "note": null
       }
     ]
   },
@@ -6409,6 +6961,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/34494",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/sakura-quest-2017",
+        "note": null
       }
     ]
   },
@@ -6467,6 +7025,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/38186",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/we-never-learn-bokuben-2019",
         "note": null
       }
     ]
@@ -6528,6 +7092,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/6547",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/angel-beats-2010",
+        "note": null
       }
     ]
   },
@@ -6587,6 +7157,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/41025",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/to-your-eternity-2021",
         "note": null
       }
     ]
@@ -6700,6 +7276,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/53632",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/the-dreaming-boy-is-a-realist-2023",
+        "note": null
       }
     ]
   },
@@ -6759,6 +7341,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/12477",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/patema-inverted-2013",
         "note": null
       }
     ]
@@ -6928,6 +7516,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/39790",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/adachi-and-shimamura-2020",
+        "note": null
       }
     ]
   },
@@ -6987,6 +7581,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/35860",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/teasing-master-takagi-san-2018",
         "note": null
       }
     ]
@@ -7048,6 +7648,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/20787",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/black-bullet-2014",
         "note": null
       }
     ]
@@ -7157,6 +7763,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/10620",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/future-diary-2011",
         "note": null
       }
     ]
@@ -7279,6 +7891,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/60371",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/you-and-i-are-polar-opposites-2026",
+        "note": null
       }
     ]
   },
@@ -7337,6 +7955,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/62604",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/gals-cant-be-kind-to-otaku-2026",
         "note": null
       }
     ]
@@ -7397,6 +8021,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/35968",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/wotakoi-love-is-hard-for-otaku-2018",
         "note": null
       }
     ]
@@ -7518,6 +8148,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/28825",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/himouto-umaru-chan-2015",
+        "note": null
       }
     ]
   },
@@ -7625,6 +8261,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/27989",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/sound-euphonium-2015",
+        "note": null
       }
     ]
   },
@@ -7684,6 +8326,12 @@ const animeList = [
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/16417",
         "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/tamako-market-2013",
+        "note": null
       }
     ]
   },
@@ -7742,6 +8390,12 @@ const animeList = [
         "platform": "MyAnimeList",
         "title": "MyAnimeList",
         "url": "https://myanimelist.net/anime/51705",
+        "note": null
+      },
+      {
+        "platform": "Moctale",
+        "title": "Moctale",
+        "url": "https://www.moctale.in/content/a-galaxy-next-door-2023",
         "note": null
       }
     ]

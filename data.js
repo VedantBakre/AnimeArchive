@@ -139,7 +139,9 @@ const animeList = [
     ],
     "folderName": "your-name",
     "posters": [
-      "assets/posters/your-name/1.webp"
+      "assets/posters/your-name/1.webp",
+      "assets/posters/your-name/2.jpg",
+      "assets/posters/your-name/3.jpg"
     ],
     "thumb": "assets/posters/thumbs/your-name.webp",
     "accentColor": "#3b3b93",
@@ -666,6 +668,7 @@ const animeList = [
     "folderName": "your-lie-in-april",
     "posters": [
       "assets/posters/your-lie-in-april/1.webp",
+      "assets/posters/your-lie-in-april/2.jpg",
       "assets/posters/your-lie-in-april/3.webp"
     ],
     "thumb": "assets/posters/thumbs/your-lie-in-april.webp",
@@ -7375,9 +7378,11 @@ const animeList = [
       "Sports"
     ],
     "folderName": "grand-blue-dreaming",
-    "posters": [],
-    "thumb": null,
-    "accentColor": null,
+    "posters": [
+      "assets/posters/grand-blue-dreaming/1.jpg"
+    ],
+    "thumb": "assets/posters/thumbs/grand-blue-dreaming.webp",
+    "accentColor": "#1c319c",
     "status": "Pending",
     "fav": false,
     "recommended": false,

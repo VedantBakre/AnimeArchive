@@ -95,7 +95,13 @@ document.addEventListener('DOMContentLoaded', () => {
     modalMetaStudio: document.getElementById('modal-meta-studio'),
     modalMetaDirector: document.getElementById('modal-meta-director'),
     modalGenresContainer: document.getElementById('modal-genres-container'),
+    modalThoughtsBubble: document.getElementById('modal-thoughts-bubble'),
     modalThoughtsText: document.getElementById('modal-thoughts-text'),
+    modalThoughtsMore: document.getElementById('modal-thoughts-more'),
+    thoughtsReaderOverlay: document.getElementById('thoughts-reader-overlay'),
+    thoughtsReaderTitle: document.getElementById('thoughts-reader-title'),
+    thoughtsReaderBody: document.getElementById('thoughts-reader-body'),
+    thoughtsReaderClose: document.getElementById('thoughts-reader-close'),
     modalPosterActions: document.getElementById('modal-poster-actions'),
     modalReadDescBtn: document.getElementById('modal-read-desc-btn'),
     modalWatchGuideBtn: document.getElementById('modal-watch-guide-btn'),
@@ -995,7 +1001,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 3200);
   }
 
+  function openThoughtsReader() {
+    if (!DOM.thoughtsReaderOverlay || !DOM.modalThoughtsBubble?.classList.contains('is-expandable')) return;
+    const anime = filteredAnimeList[state.selectedAnimeIndex];
+    if (!anime || !anime.feedback) return;
+    if (DOM.thoughtsReaderTitle) DOM.thoughtsReaderTitle.textContent = anime.name || 'My Thoughts';
+    if (DOM.thoughtsReaderBody) DOM.thoughtsReaderBody.textContent = `"${anime.feedback}"`;
+    DOM.thoughtsReaderOverlay.classList.remove('hidden');
+    requestAnimationFrame(() => {
+      DOM.thoughtsReaderOverlay.classList.add('open');
+    });
+  }
+
+  function closeThoughtsReader() {
+    if (!DOM.thoughtsReaderOverlay) return;
+    DOM.thoughtsReaderOverlay.classList.remove('open');
+    DOM.thoughtsReaderOverlay.classList.add('hidden');
+  }
+
   function closeDetailModal() {
+    closeThoughtsReader();
     DOM.detailModal.classList.remove('active');
     setCompanionPanelOpen(false);
     setShareMenuOpen(false);
@@ -1336,8 +1361,26 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // Thoughts (Personal Feedback)
+    // Thoughts (Personal Feedback) — clamped to 3 lines on card, expandable into floating reader
     DOM.modalThoughtsText.textContent = anime.feedback ? `"${anime.feedback}"` : '"No thoughts recorded yet."';
+    if (DOM.modalThoughtsBubble && DOM.modalThoughtsMore) {
+      DOM.modalThoughtsBubble.classList.remove('is-expandable');
+      DOM.modalThoughtsBubble.removeAttribute('role');
+      DOM.modalThoughtsBubble.removeAttribute('tabindex');
+      DOM.modalThoughtsMore.classList.add('hidden');
+
+      if (anime.feedback) {
+        requestAnimationFrame(() => {
+          const isOverflowing = DOM.modalThoughtsText.scrollHeight > DOM.modalThoughtsText.clientHeight + 2;
+          if (isOverflowing) {
+            DOM.modalThoughtsBubble.classList.add('is-expandable');
+            DOM.modalThoughtsBubble.setAttribute('role', 'button');
+            DOM.modalThoughtsBubble.setAttribute('tabindex', '0');
+            DOM.modalThoughtsMore.classList.remove('hidden');
+          }
+        });
+      }
+    }
 
     // Set up posters gallery
     updatePosterGallery();
@@ -1437,7 +1480,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function switchAnimeEntry(direction) {
     if (filteredAnimeList.length <= 1 || isSwitchingAnime) return;
     isSwitchingAnime = true;
-    setCompanionPanelOpen(false);
+    closeThoughtsReader();
+    setShareMenuOpen(false);
 
     const modalBody = DOM.detailModal.querySelector('.modal-body-layout');
     const exitClass = direction === 'next' ? 'slide-out-left' : 'slide-out-right';
@@ -1577,6 +1621,24 @@ document.addEventListener('DOMContentLoaded', () => {
   DOM.descCloseBtn.addEventListener('click', () => {
     setCompanionPanelOpen(false);
   });
+
+  if (DOM.modalThoughtsBubble) {
+    DOM.modalThoughtsBubble.addEventListener('click', openThoughtsReader);
+    DOM.modalThoughtsBubble.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openThoughtsReader();
+      }
+    });
+  }
+  if (DOM.thoughtsReaderClose) {
+    DOM.thoughtsReaderClose.addEventListener('click', closeThoughtsReader);
+  }
+  if (DOM.thoughtsReaderOverlay) {
+    DOM.thoughtsReaderOverlay.addEventListener('click', (e) => {
+      if (e.target === DOM.thoughtsReaderOverlay) closeThoughtsReader();
+    });
+  }
 
   DOM.posterPrevBtn.addEventListener('click', prevPoster);
   DOM.posterNextBtn.addEventListener('click', nextPoster);
@@ -2324,10 +2386,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const activeTag = document.activeElement ? document.activeElement.tagName : '';
     const isInputActive = ['INPUT', 'SELECT', 'TEXTAREA'].includes(activeTag);
 
-    // ESC: close detail popup, shortcuts modal, exit atmosphere, or clear active search
+    // ESC: close shortcuts modal, thoughts reader, detail popup, exit atmosphere, or clear active search
     if (e.key === 'Escape') {
       if (DOM.shortcutsModal.classList.contains('active')) {
         closeShortcutsModal();
+      } else if (DOM.thoughtsReaderOverlay && DOM.thoughtsReaderOverlay.classList.contains('open')) {
+        closeThoughtsReader();
       } else if (DOM.detailModal.classList.contains('active')) {
         closeDetailModal();
       } else if (state.activeAtmosphere !== 'none') {
